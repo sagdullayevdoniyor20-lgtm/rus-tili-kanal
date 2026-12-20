@@ -10803,5 +10803,5460 @@
     "e": "подождать — kutmoq"
    }
   ]
+ },
+ {
+  "id": 61,
+  "ru": "Зима",
+  "uz": "Qiş",
+  "tag": "зима",
+  "color": "#E3F2FD",
+  "accent": "#1565C0",
+  "words": [
+   [
+    "❄️",
+    "снег",
+    "qor"
+   ],
+   [
+    "🧊",
+    "лёд",
+    "muz"
+   ],
+   [
+    "🥶",
+    "холодно",
+    "sovuq"
+   ],
+   [
+    "⛄",
+    "снеговик",
+    "qor odam"
+   ],
+   [
+    "🧣",
+    "шарф",
+    "şarf"
+   ],
+   [
+    "🧤",
+    "перчатки",
+    "qölqop"
+   ],
+   [
+    "🧥",
+    "пальто",
+    "palto"
+   ],
+   [
+    "🎿",
+    "лыжи",
+    "çanği"
+   ],
+   [
+    "⛸",
+    "коньки",
+    "konki"
+   ],
+   [
+    "🛷",
+    "санки",
+    "çana"
+   ],
+   [
+    "🌨",
+    "снегопад",
+    "qor yoğişi"
+   ],
+   [
+    "🌡",
+    "мороз",
+    "ayoz"
+   ],
+   [
+    "☕",
+    "горячий чай",
+    "issiq çoy"
+   ],
+   [
+    "🎄",
+    "ёлка",
+    "arça"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Зимой идёт снег» nima degani?",
+    "o": [
+     "Qişda qor yoğadi",
+     "Yozda qor yoğadi",
+     "Qişda yomğir yoğadi",
+     "Qişda quyoş çiqadi"
+    ],
+    "e": "зимой — qişda, идёт снег — qor yoğadi"
+   },
+   {
+    "q": "«Сегодня очень холодно» nima degani?",
+    "o": [
+     "Bugun juda sovuq",
+     "Bugun juda issiq",
+     "Keça juda sovuq edi",
+     "Bugun biroz sovuq"
+    ],
+    "e": "очень — juda, холодно — sovuq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Надень ___, на улице мороз» (palto)",
+    "o": [
+     "пальто",
+     "шорты",
+     "майку",
+     "сандалии"
+    ],
+    "e": "пальто — özgarmaydigan söz, ayozda palto kiyiladi"
+   },
+   {
+    "q": "«Дети лепят снеговика» nima degani?",
+    "o": [
+     "Bolalar qor odam yasayapti",
+     "Bolalar arça bezayapti",
+     "Bolalar çana uçyapti",
+     "Bolalar qor tozalayapti"
+    ],
+    "e": "лепить — yasamoq, снеговик — qor odam"
+   },
+   {
+    "q": "«Menda qölqop yöq» — rusçasi qanday?",
+    "o": [
+     "У меня нет перчаток",
+     "У меня есть перчатки",
+     "У меня нет шарфа",
+     "Я нет перчаток"
+    ],
+    "e": "нет dan keyin: перчатки → перчаток"
+   },
+   {
+    "q": "«На озере толстый лёд» nima degani?",
+    "o": [
+     "Költa qalin muz bor",
+     "Költa yupqa muz bor",
+     "Dengizda qalin muz bor",
+     "Költa qor yöq"
+    ],
+    "e": "озеро — köl, толстый — qalin"
+   },
+   {
+    "q": "Böş joyni töldiring: «Зимой мы катаемся на ___» (çanğida)",
+    "o": [
+     "лыжах",
+     "лыжи",
+     "лыжами",
+     "лыжа"
+    ],
+    "e": "кататься на ... → на лыжах"
+   },
+   {
+    "q": "«Новогодняя ёлка» nima degani?",
+    "o": [
+     "Yangi yil arçasi",
+     "Yangi yil sovğasi",
+     "Qişki ayoz",
+     "Qor odam"
+    ],
+    "e": "новогодний — yangi yilga oid, ёлка — arça"
+   },
+   {
+    "q": "«Qişda kunlar qisqa» — rusçasi qanday?",
+    "o": [
+     "Зимой дни короткие",
+     "Зимой дни длинные",
+     "Летом дни короткие",
+     "Зимой ночи короткие"
+    ],
+    "e": "короткий — qisqa, длинный — uzun"
+   },
+   {
+    "q": "«Выпей горячего чая!» nima degani?",
+    "o": [
+     "Issiq çoy iç!",
+     "Sovuq çoy iç!",
+     "Issiq suv iç!",
+     "Çoy damla!"
+    ],
+    "e": "горячий — issiq (ovqat, içimlik), выпей — iç"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "ru": "Внешность",
+  "uz": "Taşqi köriniş",
+  "tag": "внешность",
+  "color": "#FCE4EC",
+  "accent": "#AD1457",
+  "words": [
+   [
+    "👱",
+    "волосы",
+    "soç"
+   ],
+   [
+    "👀",
+    "глаза",
+    "közlar"
+   ],
+   [
+    "👃",
+    "нос",
+    "burun"
+   ],
+   [
+    "👄",
+    "губы",
+    "lablar"
+   ],
+   [
+    "🧔",
+    "борода",
+    "soqol"
+   ],
+   [
+    "🦒",
+    "высокий",
+    "baland böyli"
+   ],
+   [
+    "🐭",
+    "невысокий",
+    "past böyli"
+   ],
+   [
+    "🧒",
+    "молодой",
+    "yoş"
+   ],
+   [
+    "👴",
+    "пожилой",
+    "keksa"
+   ],
+   [
+    "😍",
+    "красивый",
+    "çiroyli"
+   ],
+   [
+    "👓",
+    "очки",
+    "közoynak"
+   ],
+   [
+    "🌀",
+    "кудрявый",
+    "jingalak"
+   ],
+   [
+    "🙂",
+    "улыбка",
+    "tabassum"
+   ],
+   [
+    "🪞",
+    "зеркало",
+    "közgu"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«У неё длинные волосы» nima degani?",
+    "o": [
+     "Uning soçi uzun",
+     "Uning soçi qisqa",
+     "Uning közlari katta",
+     "Uning soçi qora"
+    ],
+    "e": "длинный — uzun; волосы — köplik"
+   },
+   {
+    "q": "«Он высокий и худой» nima degani?",
+    "o": [
+     "U baland böyli va oriq",
+     "U past böyli va töla",
+     "U baland böyli va töla",
+     "U yoş va çiroyli"
+    ],
+    "e": "худой — oriq, полный — töla"
+   },
+   {
+    "q": "Böş joyni töldiring: «У меня карие ___» (közlar)",
+    "o": [
+     "глаза",
+     "глаз",
+     "глазами",
+     "глазу"
+    ],
+    "e": "карие глаза — jigarrang közlar"
+   },
+   {
+    "q": "«Мой дедушка носит очки» nima degani?",
+    "o": [
+     "Bobom közoynak taqadi",
+     "Bobom soqol qöyadi",
+     "Bobom kitob öqiydi",
+     "Buvim közoynak taqadi"
+    ],
+    "e": "носить очки — közoynak taqmoq"
+   },
+   {
+    "q": "«U juda çiroyli qiz» — rusçasi qanday?",
+    "o": [
+     "Она очень красивая девушка",
+     "Она очень красивый девушка",
+     "Он очень красивая девушка",
+     "Она очень красиво девушка"
+    ],
+    "e": "девушка — ayol jinsi → красивая"
+   },
+   {
+    "q": "«Как он выглядит?» nima degani?",
+    "o": [
+     "U qanday körinişda?",
+     "U qayerda?",
+     "U kim?",
+     "U neça yoşda?"
+    ],
+    "e": "выглядеть — körinmoq (taşqi köriniş)"
+   },
+   {
+    "q": "Böş joyni töldiring: «У папы есть ___» (soqol)",
+    "o": [
+     "борода",
+     "бороду",
+     "бороды",
+     "бородой"
+    ],
+    "e": "у кого есть ... → борода (özgarmaydi)"
+   },
+   {
+    "q": "«Она всегда с улыбкой» nima degani?",
+    "o": [
+     "U doim tabassum bilan",
+     "U doim xafa",
+     "U doim közoynakda",
+     "U heç qaçon kulmaydi"
+    ],
+    "e": "с улыбкой — tabassum bilan"
+   },
+   {
+    "q": "«Он молодой, ему 20 лет» nima degani?",
+    "o": [
+     "U yoş, u 20 yoşda",
+     "U keksa, u 20 yoşda",
+     "U yoş, u 12 yoşda",
+     "U yoş, u 25 yoşda"
+    ],
+    "e": "ему 20 лет — u 20 yoşda"
+   },
+   {
+    "q": "«Kim bu soçi jingalak bola?» — rusçasi qanday?",
+    "o": [
+     "Кто этот кудрявый мальчик?",
+     "Кто этот лысый мальчик?",
+     "Кто этот высокий мальчик?",
+     "Где этот кудрявый мальчик?"
+    ],
+    "e": "кудрявый — jingalak soçli"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "ru": "Знакомство",
+  "uz": "Tanişuv",
+  "tag": "знакомство",
+  "color": "#FFF3E0",
+  "accent": "#E65100",
+  "words": [
+   [
+    "👋",
+    "привет",
+    "salom"
+   ],
+   [
+    "🤝",
+    "познакомиться",
+    "tanişmoq"
+   ],
+   [
+    "📛",
+    "имя",
+    "ism"
+   ],
+   [
+    "📇",
+    "фамилия",
+    "familiya"
+   ],
+   [
+    "🎂",
+    "возраст",
+    "yoş"
+   ],
+   [
+    "🧭",
+    "откуда?",
+    "qayerdan?"
+   ],
+   [
+    "🌍",
+    "страна",
+    "mamlakat"
+   ],
+   [
+    "🏙",
+    "родной город",
+    "tuğilgan şahar"
+   ],
+   [
+    "💼",
+    "профессия",
+    "kasb"
+   ],
+   [
+    "📞",
+    "номер телефона",
+    "telefon raqami"
+   ],
+   [
+    "😊",
+    "очень приятно",
+    "tanişganimdan xursandman"
+   ],
+   [
+    "💬",
+    "говорить",
+    "gapirmoq"
+   ],
+   [
+    "🗣",
+    "язык",
+    "til"
+   ],
+   [
+    "👫",
+    "друг",
+    "döst"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Как вас зовут?» nima degani?",
+    "o": [
+     "Ismingiz nima?",
+     "Neça yoşdasiz?",
+     "Qayerdansiz?",
+     "Qayerda işlaysiz?"
+    ],
+    "e": "как вас зовут — ismingiz nima"
+   },
+   {
+    "q": "«Меня зовут Алишер» nima degani?",
+    "o": [
+     "Mening ismim Alişer",
+     "Men Alişerni çaqiraman",
+     "Alişer meni çaqiryapti",
+     "Alişer mening döstim"
+    ],
+    "e": "меня зовут — mening ismim"
+   },
+   {
+    "q": "Böş joyni töldiring: «Очень ___!» (tanişganimdan xursandman)",
+    "o": [
+     "приятно",
+     "приятный",
+     "приятная",
+     "приятен"
+    ],
+    "e": "очень приятно — tanişganimdan xursandman"
+   },
+   {
+    "q": "«Откуда вы?» nima degani?",
+    "o": [
+     "Qayerdansiz?",
+     "Qayerga ketyapsiz?",
+     "Qaçon keldingiz?",
+     "Kimsiz?"
+    ],
+    "e": "откуда — qayerdan"
+   },
+   {
+    "q": "«Men Toşkentdanman» — rusçasi qanday?",
+    "o": [
+     "Я из Ташкента",
+     "Я в Ташкенте",
+     "Я в Ташкент",
+     "Я из Ташкент"
+    ],
+    "e": "из + ...a: из Ташкента"
+   },
+   {
+    "q": "«Сколько вам лет?» nima degani?",
+    "o": [
+     "Neça yoşdasiz?",
+     "Qança turadi?",
+     "Soat neça?",
+     "Neça kişisiz?"
+    ],
+    "e": "сколько лет — neça yoş"
+   },
+   {
+    "q": "«Кем вы работаете?» nima degani?",
+    "o": [
+     "Kim bölib işlaysiz?",
+     "Qayerda işlaysiz?",
+     "Qaçon işlaysiz?",
+     "Kim bilan işlaysiz?"
+    ],
+    "e": "кем — kim bölib"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я говорю по-узбекски и ___» (rusça)",
+    "o": [
+     "по-русски",
+     "русский",
+     "по-русскому",
+     "русски"
+    ],
+    "e": "говорить по-русски — rusça gapirmoq"
+   },
+   {
+    "q": "«Давайте познакомимся!» nima degani?",
+    "o": [
+     "Keling, tanişaylik!",
+     "Keling, xayrlaşaylik!",
+     "Keling, ovqatlanaylik!",
+     "Keling, öynaylik!"
+    ],
+    "e": "познакомиться — tanişmoq"
+   },
+   {
+    "q": "«Bu mening döstim Sardor» — rusçasi qanday?",
+    "o": [
+     "Это мой друг Сардор",
+     "Это моя друг Сардор",
+     "Это мой подруга Сардор",
+     "Это мои друг Сардор"
+    ],
+    "e": "друг — erkak jinsi → мой"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "ru": "Посуда",
+  "uz": "Idiş-tovoq",
+  "tag": "посуда",
+  "color": "#E0F7FA",
+  "accent": "#00838F",
+  "words": [
+   [
+    "🍽",
+    "тарелка",
+    "likopça"
+   ],
+   [
+    "🥣",
+    "миска",
+    "kosa"
+   ],
+   [
+    "☕",
+    "чашка",
+    "finjon"
+   ],
+   [
+    "🥛",
+    "стакан",
+    "stakan"
+   ],
+   [
+    "🥄",
+    "ложка",
+    "qoşiq"
+   ],
+   [
+    "🍴",
+    "вилка",
+    "sançqi"
+   ],
+   [
+    "🔪",
+    "нож",
+    "piçoq"
+   ],
+   [
+    "🍳",
+    "сковорода",
+    "tova"
+   ],
+   [
+    "🍲",
+    "кастрюля",
+    "kastryul"
+   ],
+   [
+    "🫖",
+    "чайник",
+    "çoynak"
+   ],
+   [
+    "🧂",
+    "солонка",
+    "tuzdon"
+   ],
+   [
+    "🍶",
+    "кувшин",
+    "köza"
+   ],
+   [
+    "🧽",
+    "губка",
+    "gubka"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Дай мне, пожалуйста, ложку» nima degani?",
+    "o": [
+     "Iltimos, menga qoşiq ber",
+     "Iltimos, menga piçoq ber",
+     "Iltimos, menga sançqi ber",
+     "Iltimos, menga likopça ber"
+    ],
+    "e": "дай что? — ложка → ложку"
+   },
+   {
+    "q": "«Суп в тарелке» nima degani?",
+    "o": [
+     "Şörva likopçada",
+     "Şörva qozonda",
+     "Şörva stakanda",
+     "Şörva yöq"
+    ],
+    "e": "в тарелке — likopçada"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я пью чай из ___» (finjondan)",
+    "o": [
+     "чашки",
+     "чашка",
+     "чашку",
+     "чашкой"
+    ],
+    "e": "из + ...и: из чашки"
+   },
+   {
+    "q": "«Нож очень острый» nima degani?",
+    "o": [
+     "Piçoq juda ötkir",
+     "Piçoq juda katta",
+     "Piçoq juda eski",
+     "Sançqi juda ötkir"
+    ],
+    "e": "острый — ötkir"
+   },
+   {
+    "q": "«Stakanda suv bor» — rusçasi qanday?",
+    "o": [
+     "В стакане есть вода",
+     "В стакан есть вода",
+     "На стакане есть вода",
+     "В стакане нет воды"
+    ],
+    "e": "в стакане — stakanda"
+   },
+   {
+    "q": "«Поставь чайник» nima degani?",
+    "o": [
+     "Çoynakni qaynatişga qöy",
+     "Çoynakni yuv",
+     "Çoynakni sindir",
+     "Çoynakni ol"
+    ],
+    "e": "поставить чайник — suvni qaynatişga qöymoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мама жарит яйца на ___» (tovada)",
+    "o": [
+     "сковороде",
+     "сковорода",
+     "сковороду",
+     "сковородой"
+    ],
+    "e": "на ... → на сковороде"
+   },
+   {
+    "q": "«Помой посуду, пожалуйста» nima degani?",
+    "o": [
+     "Iltimos, idiş-tovoqni yuv",
+     "Iltimos, idiş-tovoqni qöy",
+     "Iltimos, idiş-tovoq sotib ol",
+     "Iltimos, ovqat pişir"
+    ],
+    "e": "помыть — yuvmoq, посуда — idiş-tovoq"
+   },
+   {
+    "q": "«Где солонка?» nima degani?",
+    "o": [
+     "Tuzdon qayerda?",
+     "Qoşiq qayerda?",
+     "Tuz qança?",
+     "Tuz bormi?"
+    ],
+    "e": "соль — tuz, солонка — tuzdon"
+   },
+   {
+    "q": "«Stolda beşta likopça bor» — rusçasi qanday?",
+    "o": [
+     "На столе пять тарелок",
+     "На столе пять тарелки",
+     "На столе пять тарелка",
+     "На столе пятая тарелка"
+    ],
+    "e": "5 dan keyin: пять тарелок"
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "ru": "Уборка",
+  "uz": "Uy yiğiştiriş",
+  "tag": "уборка",
+  "color": "#F1F8E9",
+  "accent": "#558B2F",
+  "words": [
+   [
+    "🧹",
+    "веник",
+    "supurgi"
+   ],
+   [
+    "🪣",
+    "ведро",
+    "çelak"
+   ],
+   [
+    "🧽",
+    "тряпка",
+    "latta"
+   ],
+   [
+    "🧼",
+    "мыло",
+    "sovun"
+   ],
+   [
+    "🧺",
+    "стирать",
+    "kir yuvmoq"
+   ],
+   [
+    "🔌",
+    "пылесос",
+    "çangyutgiç"
+   ],
+   [
+    "🗑",
+    "мусор",
+    "çiqindi"
+   ],
+   [
+    "🌫",
+    "пыль",
+    "çang"
+   ],
+   [
+    "🧴",
+    "моющее средство",
+    "yuviş vositasi"
+   ],
+   [
+    "🪟",
+    "окно",
+    "deraza"
+   ],
+   [
+    "🧦",
+    "грязный",
+    "kir"
+   ],
+   [
+    "✨",
+    "чистый",
+    "toza"
+   ],
+   [
+    "👕",
+    "гладить",
+    "dazmollamoq"
+   ],
+   [
+    "🛏",
+    "заправить кровать",
+    "karavotni yiğiştirmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Сегодня мы убираем квартиру» nima degani?",
+    "o": [
+     "Bugun biz kvartirani yiğiştiramiz",
+     "Bugun biz kvartira sotib olamiz",
+     "Bugun biz kvartiradan köçamiz",
+     "Keça biz kvartirani yiğiştirdik"
+    ],
+    "e": "убирать — yiğiştirmoq, tozalamoq"
+   },
+   {
+    "q": "«Вынеси мусор» nima degani?",
+    "o": [
+     "Çiqindini çiqarib taşla",
+     "Çangni art",
+     "Polni yuv",
+     "Derazani oç"
+    ],
+    "e": "вынести — olib çiqmoq, мусор — çiqindi"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я мою пол ___» (latta bilan)",
+    "o": [
+     "тряпкой",
+     "тряпка",
+     "тряпку",
+     "тряпке"
+    ],
+    "e": "чем? (nima bilan?) → тряпкой"
+   },
+   {
+    "q": "«Xona juda kir» — rusçasi qanday?",
+    "o": [
+     "Комната очень грязная",
+     "Комната очень чистая",
+     "Комната очень грязный",
+     "Комнаты очень грязная"
+    ],
+    "e": "комната — ayol jinsi → грязная"
+   },
+   {
+    "q": "«Протри пыль на полке» nima degani?",
+    "o": [
+     "Javondagi çangni art",
+     "Javondagi kitoblarni ol",
+     "Javonni yangisiga almaştir",
+     "Javondagi kiyimlarni yuv"
+    ],
+    "e": "протереть — artmoq, пыль — çang"
+   },
+   {
+    "q": "«Мама гладит рубашку» nima degani?",
+    "o": [
+     "Onam köylakni dazmollayapti",
+     "Onam köylakni yuvyapti",
+     "Onam köylak tikyapti",
+     "Onam köylak sotib olyapti"
+    ],
+    "e": "гладить — dazmollamoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Включи ___, пожалуйста» (çangyutgiç)",
+    "o": [
+     "пылесос",
+     "пылесоса",
+     "пылесосом",
+     "пылесосе"
+    ],
+    "e": "включить что? → пылесос"
+   },
+   {
+    "q": "«Заправь кровать» nima degani?",
+    "o": [
+     "Karavotingni yiğiştir",
+     "Karavotga yot",
+     "Karavot sotib ol",
+     "Karavotni boşqa xonaga ol"
+    ],
+    "e": "заправить кровать — örin-körpani yiğiştirmoq"
+   },
+   {
+    "q": "«Стиральная машина» nima degani?",
+    "o": [
+     "Kir yuviş maşinasi",
+     "Idiş yuviş maşinasi",
+     "Çangyutgiç",
+     "Dazmol"
+    ],
+    "e": "стирать — kir yuvmoq"
+   },
+   {
+    "q": "«Hammasi toza!» — rusçasi qanday?",
+    "o": [
+     "Всё чисто!",
+     "Всё грязно!",
+     "Всё пусто!",
+     "Всё мокро!"
+    ],
+    "e": "чисто — toza"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "ru": "Деньги",
+  "uz": "Pul",
+  "tag": "деньги",
+  "color": "#E8F5E9",
+  "accent": "#2E7D32",
+  "words": [
+   [
+    "💵",
+    "деньги",
+    "pul"
+   ],
+   [
+    "🪙",
+    "монета",
+    "tanga"
+   ],
+   [
+    "💳",
+    "карта",
+    "karta"
+   ],
+   [
+    "🏧",
+    "банкомат",
+    "bankomat"
+   ],
+   [
+    "💰",
+    "зарплата",
+    "maoş"
+   ],
+   [
+    "🏷",
+    "цена",
+    "narx"
+   ],
+   [
+    "💎",
+    "дорого",
+    "qimmat"
+   ],
+   [
+    "🔻",
+    "дёшево",
+    "arzon"
+   ],
+   [
+    "🆓",
+    "бесплатно",
+    "bepul"
+   ],
+   [
+    "🧾",
+    "чек",
+    "çek"
+   ],
+   [
+    "💸",
+    "тратить",
+    "sarflamoq"
+   ],
+   [
+    "🐷",
+    "копить",
+    "pul yiğmoq"
+   ],
+   [
+    "🔁",
+    "сдача",
+    "qaytim"
+   ],
+   [
+    "📝",
+    "долг",
+    "qarz"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Сколько это стоит?» nima degani?",
+    "o": [
+     "Bu qança turadi?",
+     "Bu nima?",
+     "Bu kimniki?",
+     "Bu qayerda?"
+    ],
+    "e": "стоить — turmoq (narx haqida)"
+   },
+   {
+    "q": "«Это слишком дорого» nima degani?",
+    "o": [
+     "Bu juda qimmat",
+     "Bu juda arzon",
+     "Bu bepul",
+     "Bu yaxşi"
+    ],
+    "e": "слишком — haddan taşqari, дорого — qimmat"
+   },
+   {
+    "q": "Böş joyni töldiring: «Можно оплатить ___?» (karta bilan)",
+    "o": [
+     "картой",
+     "карта",
+     "карту",
+     "карте"
+    ],
+    "e": "чем? (nima bilan?) → картой"
+   },
+   {
+    "q": "«Возьмите сдачу» nima degani?",
+    "o": [
+     "Qaytimni oling",
+     "Çekni oling",
+     "Pulni bering",
+     "Kartani oling"
+    ],
+    "e": "сдача — qaytim"
+   },
+   {
+    "q": "«Menda pul yöq» — rusçasi qanday?",
+    "o": [
+     "У меня нет денег",
+     "У меня нет деньги",
+     "У меня есть деньги",
+     "Я нет денег"
+    ],
+    "e": "нет dan keyin: деньги → денег"
+   },
+   {
+    "q": "«Он копит на машину» nima degani?",
+    "o": [
+     "U maşinaga pul yiğyapti",
+     "U maşina sotyapti",
+     "U maşina haydayapti",
+     "U maşinani yuvyapti"
+    ],
+    "e": "копить на ... — ... uçun pul yiğmoq"
+   },
+   {
+    "q": "«Вход бесплатный» nima degani?",
+    "o": [
+     "Kiriş bepul",
+     "Kiriş pullik",
+     "Çiqiş bepul",
+     "Kiriş yöq"
+    ],
+    "e": "вход — kiriş, бесплатный — bepul"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я получаю ___ в конце месяца» (maoş)",
+    "o": [
+     "зарплату",
+     "зарплата",
+     "зарплатой",
+     "зарплате"
+    ],
+    "e": "получать что? → зарплату"
+   },
+   {
+    "q": "«Я должен тебе 100 рублей» nima degani?",
+    "o": [
+     "Men senga 100 rubl qarzman",
+     "Sen menga 100 rubl qarzsan",
+     "Men senga 100 rubl beraman",
+     "Menda 100 rubl bor"
+    ],
+    "e": "я должен тебе — men senga qarzman"
+   },
+   {
+    "q": "«Bankomat qayerda?» — rusçasi qanday?",
+    "o": [
+     "Где банкомат?",
+     "Куда банкомат?",
+     "Откуда банкомат?",
+     "Когда банкомат?"
+    ],
+    "e": "где — qayerda"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "ru": "Рынок",
+  "uz": "Bozorda",
+  "tag": "рынок",
+  "color": "#FFF8E1",
+  "accent": "#EF6C00",
+  "words": [
+   [
+    "🏪",
+    "рынок",
+    "bozor"
+   ],
+   [
+    "🧑",
+    "продавец",
+    "sotuvçi"
+   ],
+   [
+    "🛍",
+    "покупатель",
+    "xaridor"
+   ],
+   [
+    "⚖️",
+    "весы",
+    "tarozi"
+   ],
+   [
+    "📦",
+    "килограмм",
+    "kilogramm"
+   ],
+   [
+    "🍉",
+    "арбуз",
+    "tarvuz"
+   ],
+   [
+    "🍇",
+    "виноград",
+    "uzum"
+   ],
+   [
+    "🌰",
+    "орехи",
+    "yonğoq"
+   ],
+   [
+    "🍯",
+    "мёд",
+    "asal"
+   ],
+   [
+    "🥩",
+    "мясо",
+    "göşt"
+   ],
+   [
+    "🫓",
+    "лепёшка",
+    "non"
+   ],
+   [
+    "🧀",
+    "сыр",
+    "pişloq"
+   ],
+   [
+    "🌿",
+    "свежий",
+    "yangi"
+   ],
+   [
+    "🤝",
+    "торговаться",
+    "savdolaşmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Дайте, пожалуйста, килограмм винограда» nima degani?",
+    "o": [
+     "Iltimos, bir kilo uzum bering",
+     "Iltimos, bir kilo tarvuz bering",
+     "Iltimos, ikki kilo uzum bering",
+     "Iltimos, uzum olmang"
+    ],
+    "e": "килограмм чего? → винограда"
+   },
+   {
+    "q": "«Почём яблоки?» nima degani?",
+    "o": [
+     "Olma qançadan?",
+     "Olma qayerda?",
+     "Olma yangimi?",
+     "Olma bormi?"
+    ],
+    "e": "почём — qançadan (narx)"
+   },
+   {
+    "q": "Böş joyni töldiring: «Это мясо ___?» (yangi)",
+    "o": [
+     "свежее",
+     "свежий",
+     "свежая",
+     "свежие"
+    ],
+    "e": "мясо — örta jins → свежее"
+   },
+   {
+    "q": "«Можно дешевле?» nima degani?",
+    "o": [
+     "Arzonroq mumkinmi?",
+     "Qimmatroq mumkinmi?",
+     "Köproq mumkinmi?",
+     "Tezroq mumkinmi?"
+    ],
+    "e": "дешевле — arzonroq"
+   },
+   {
+    "q": "«Bozorda hamma narsa bor» — rusçasi qanday?",
+    "o": [
+     "На рынке есть всё",
+     "В рынке есть всё",
+     "На рынок есть всё",
+     "На рынке нет ничего"
+    ],
+    "e": "bozorda — на рынке (на bilan)"
+   },
+   {
+    "q": "«Взвесьте, пожалуйста» nima degani?",
+    "o": [
+     "Iltimos, tortib bering",
+     "Iltimos, yuvib bering",
+     "Iltimos, kesib bering",
+     "Iltimos, olib keling"
+    ],
+    "e": "взвесить — tarozida tortmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я куплю два ___» (tarvuz)",
+    "o": [
+     "арбуза",
+     "арбуз",
+     "арбузов",
+     "арбузы"
+    ],
+    "e": "2, 3, 4 dan keyin: два арбуза"
+   },
+   {
+    "q": "«Мёд очень сладкий» nima degani?",
+    "o": [
+     "Asal juda şirin",
+     "Asal juda qimmat",
+     "Asal juda aççiq",
+     "Asal juda arzon"
+    ],
+    "e": "сладкий — şirin"
+   },
+   {
+    "q": "«Продавец взвешивает орехи» nima degani?",
+    "o": [
+     "Sotuvçi yonğoqni tortyapti",
+     "Xaridor yonğoqni tortyapti",
+     "Sotuvçi yonğoqni yeyapti",
+     "Sotuvçi yonğoq sotib olyapti"
+    ],
+    "e": "продавец — sotuvçi, покупатель — xaridor"
+   },
+   {
+    "q": "«Bitta non bering» — rusçasi qanday?",
+    "o": [
+     "Дайте одну лепёшку",
+     "Дайте один лепёшку",
+     "Дайте одна лепёшка",
+     "Дайте одну лепёшка"
+    ],
+    "e": "лепёшка — ayol jinsi → одну лепёшку"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "ru": "Узбекская кухня",
+  "uz": "Özbek taomlari",
+  "tag": "узбекская_кухня",
+  "color": "#FBE9E7",
+  "accent": "#BF360C",
+  "words": [
+   [
+    "🍚",
+    "плов",
+    "palov (oş)"
+   ],
+   [
+    "🥟",
+    "манты",
+    "manti"
+   ],
+   [
+    "🥧",
+    "самса",
+    "somsa"
+   ],
+   [
+    "🍜",
+    "лагман",
+    "lağmon"
+   ],
+   [
+    "🍲",
+    "шурпа",
+    "şörva"
+   ],
+   [
+    "🍢",
+    "шашлык",
+    "kabob"
+   ],
+   [
+    "🫓",
+    "лепёшка",
+    "non"
+   ],
+   [
+    "🥗",
+    "салат",
+    "salat"
+   ],
+   [
+    "🍵",
+    "зелёный чай",
+    "kök çoy"
+   ],
+   [
+    "🍈",
+    "дыня",
+    "qovun"
+   ],
+   [
+    "🥛",
+    "айран",
+    "ayron"
+   ],
+   [
+    "🍬",
+    "халва",
+    "holva"
+   ],
+   [
+    "🥕",
+    "морковь",
+    "sabzi"
+   ],
+   [
+    "🧅",
+    "лук",
+    "piyoz"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Плов готовят в казане» nima degani?",
+    "o": [
+     "Palov qozonda pişiriladi",
+     "Palov tovada pişiriladi",
+     "Palovni sovuq yeyişadi",
+     "Palov qozonda sotiladi"
+    ],
+    "e": "готовить — pişirmoq, казан — qozon"
+   },
+   {
+    "q": "«Я очень люблю самсу» nima degani?",
+    "o": [
+     "Men somsani juda yaxşi köraman",
+     "Men somsani yomon köraman",
+     "Men somsa pişiraman",
+     "Men somsa sotaman"
+    ],
+    "e": "любить что? → самсу"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мне, пожалуйста, порцию ___» (lağmon)",
+    "o": [
+     "лагмана",
+     "лагман",
+     "лагманом",
+     "лагману"
+    ],
+    "e": "порция чего? → лагмана"
+   },
+   {
+    "q": "«Шашлык из баранины» nima degani?",
+    "o": [
+     "Qöy göştidan kabob",
+     "Mol göştidan kabob",
+     "Tovuqdan kabob",
+     "Baliqdan kabob"
+    ],
+    "e": "баранина — qöy göşti, говядина — mol göşti"
+   },
+   {
+    "q": "«Çoy issiq» — rusçasi qanday?",
+    "o": [
+     "Чай горячий",
+     "Чай горячая",
+     "Чай холодный",
+     "Чай горячее"
+    ],
+    "e": "чай — erkak jinsi → горячий"
+   },
+   {
+    "q": "«Дыня сладкая, как мёд» nima degani?",
+    "o": [
+     "Qovun asaldek şirin",
+     "Qovun asaldan arzon",
+     "Tarvuz asaldek şirin",
+     "Qovun şirin emas"
+    ],
+    "e": "как — -dek, kabi"
+   },
+   {
+    "q": "Böş joyni töldiring: «Для плова нужна ___» (sabzi)",
+    "o": [
+     "морковь",
+     "моркови",
+     "морковью",
+     "морковей"
+    ],
+    "e": "нужна + морковь (özgarmaydi)"
+   },
+   {
+    "q": "«Приятного аппетита!» nima degani?",
+    "o": [
+     "Yoqimli iştaha!",
+     "Xayrli tun!",
+     "Oq yöl!",
+     "Tabriklayman!"
+    ],
+    "e": "ovqatdan oldin aytiladi"
+   },
+   {
+    "q": "«Угощайтесь!» nima degani?",
+    "o": [
+     "Oling, marhamat!",
+     "Keting!",
+     "Kuting!",
+     "Pişiring!"
+    ],
+    "e": "угощаться — dasturxondan olmoq"
+   },
+   {
+    "q": "«Bu juda mazali!» — rusçasi qanday?",
+    "o": [
+     "Это очень вкусно!",
+     "Это очень вкусный!",
+     "Это очень красиво!",
+     "Это очень дорого!"
+    ],
+    "e": "вкусно — mazali"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "ru": "Вкус",
+  "uz": "Ta’m",
+  "tag": "вкус",
+  "color": "#F3E5F5",
+  "accent": "#6A1B9A",
+  "words": [
+   [
+    "🍬",
+    "сладкий",
+    "şirin"
+   ],
+   [
+    "🍋",
+    "кислый",
+    "nordon"
+   ],
+   [
+    "🌶",
+    "острый",
+    "aççiq (qalampirli)"
+   ],
+   [
+    "☕",
+    "горький",
+    "taxir"
+   ],
+   [
+    "🧂",
+    "солёный",
+    "şör"
+   ],
+   [
+    "😋",
+    "вкусный",
+    "mazali"
+   ],
+   [
+    "🤢",
+    "невкусный",
+    "bemaza"
+   ],
+   [
+    "🔥",
+    "горячий",
+    "issiq"
+   ],
+   [
+    "🧊",
+    "холодный",
+    "sovuq"
+   ],
+   [
+    "🍞",
+    "свежий",
+    "yangi"
+   ],
+   [
+    "🦴",
+    "жёсткий",
+    "qattiq"
+   ],
+   [
+    "🍮",
+    "мягкий",
+    "yumşoq"
+   ],
+   [
+    "👃",
+    "запах",
+    "hid"
+   ],
+   [
+    "😛",
+    "попробовать",
+    "tatib körmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Лимон кислый» nima degani?",
+    "o": [
+     "Limon nordon",
+     "Limon şirin",
+     "Limon şör",
+     "Limon taxir"
+    ],
+    "e": "кислый — nordon"
+   },
+   {
+    "q": "«Этот перец очень острый» nima degani?",
+    "o": [
+     "Bu qalampir juda aççiq",
+     "Bu qalampir juda şirin",
+     "Bu qalampir juda katta",
+     "Bu qalampir qimmat"
+    ],
+    "e": "перец — qalampir, острый — aççiq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Суп слишком ___» (şör)",
+    "o": [
+     "солёный",
+     "солёная",
+     "солёное",
+     "солёно"
+    ],
+    "e": "суп — erkak jinsi → солёный"
+   },
+   {
+    "q": "«Попробуй, это вкусно!» nima degani?",
+    "o": [
+     "Tatib kör, bu mazali!",
+     "Ol, bu arzon!",
+     "Kör, bu çiroyli!",
+     "Ye, bu issiq!"
+    ],
+    "e": "попробовать — tatib körmoq"
+   },
+   {
+    "q": "«Kofe taxir» — rusçasi qanday?",
+    "o": [
+     "Кофе горький",
+     "Кофе сладкий",
+     "Кофе кислый",
+     "Кофе солёный"
+    ],
+    "e": "кофе — erkak jinsi → горький"
+   },
+   {
+    "q": "«Какой приятный запах!» nima degani?",
+    "o": [
+     "Qanday yoqimli hid!",
+     "Qanday yomon hid!",
+     "Qanday mazali ovqat!",
+     "Qanday çiroyli rang!"
+    ],
+    "e": "запах — hid"
+   },
+   {
+    "q": "«Хлеб мягкий и свежий» nima degani?",
+    "o": [
+     "Non yumşoq va yangi",
+     "Non qattiq va eski",
+     "Non yumşoq va eski",
+     "Non qattiq va yangi"
+    ],
+    "e": "мягкий — yumşoq, жёсткий — qattiq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я не люблю ___ еду» (aççiq)",
+    "o": [
+     "острую",
+     "острая",
+     "острый",
+     "острой"
+    ],
+    "e": "люблю что? → еду (ayol jinsi) → острую еду"
+   },
+   {
+    "q": "«Без сахара, пожалуйста» nima degani?",
+    "o": [
+     "Iltimos, şakarsiz",
+     "Iltimos, şakar bilan",
+     "Iltimos, tuzsiz",
+     "Iltimos, sutsiz"
+    ],
+    "e": "без — -siz, сахар — şakar"
+   },
+   {
+    "q": "«Ovqat sovib qoldi» — rusçasi qanday?",
+    "o": [
+     "Еда остыла",
+     "Еда согрелась",
+     "Еда сгорела",
+     "Еда кончилась"
+    ],
+    "e": "остыть — sovib qolmoq"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "ru": "У врача",
+  "uz": "Şifokor qabulida",
+  "tag": "у_врача",
+  "color": "#E1F5FE",
+  "accent": "#0277BD",
+  "words": [
+   [
+    "🩺",
+    "врач",
+    "şifokor"
+   ],
+   [
+    "🤒",
+    "температура",
+    "harorat"
+   ],
+   [
+    "🤧",
+    "насморк",
+    "tumov"
+   ],
+   [
+    "😷",
+    "кашель",
+    "yötal"
+   ],
+   [
+    "🤕",
+    "болит голова",
+    "boş oğriyapti"
+   ],
+   [
+    "🦷",
+    "зуб",
+    "tiş"
+   ],
+   [
+    "💊",
+    "таблетка",
+    "tabletka"
+   ],
+   [
+    "💉",
+    "укол",
+    "ukol"
+   ],
+   [
+    "📋",
+    "рецепт",
+    "retsept"
+   ],
+   [
+    "🏥",
+    "больница",
+    "kasalxona"
+   ],
+   [
+    "🚑",
+    "скорая помощь",
+    "tez yordam"
+   ],
+   [
+    "🛌",
+    "лежать",
+    "yotmoq"
+   ],
+   [
+    "❤️",
+    "сердце",
+    "yurak"
+   ],
+   [
+    "🩹",
+    "пластырь",
+    "plastir"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Что у вас болит?» nima degani?",
+    "o": [
+     "Qayeringiz oğriyapti?",
+     "Nima istaysiz?",
+     "Qayerdansiz?",
+     "Nima qilyapsiz?"
+    ],
+    "e": "болеть — oğrimoq"
+   },
+   {
+    "q": "«У меня болит горло» nima degani?",
+    "o": [
+     "Tomoğim oğriyapti",
+     "Boşim oğriyapti",
+     "Tişim oğriyapti",
+     "Qornim oğriyapti"
+    ],
+    "e": "горло — tomoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «У ребёнка высокая ___» (harorat)",
+    "o": [
+     "температура",
+     "температуру",
+     "температурой",
+     "температуры"
+    ],
+    "e": "у кого ... → температура (özgarmaydi)"
+   },
+   {
+    "q": "«Принимайте по одной таблетке три раза в день» nima degani?",
+    "o": [
+     "Kuniga uç mahal bittadan tabletka içing",
+     "Kuniga bir mahal uçta tabletka içing",
+     "Uç kunda bitta tabletka içing",
+     "Kuniga uç mahal ikkitadan tabletka içing"
+    ],
+    "e": "три раза в день — kuniga uç mahal"
+   },
+   {
+    "q": "«Tez yordam çaqiring!» — rusçasi qanday?",
+    "o": [
+     "Вызовите скорую!",
+     "Вызовите такси!",
+     "Вызовите полицию!",
+     "Позовите друга!"
+    ],
+    "e": "вызвать — çaqirmoq, скорая — tez yordam"
+   },
+   {
+    "q": "«Вам нужно лежать два дня» nima degani?",
+    "o": [
+     "Siz ikki kun yotişingiz kerak",
+     "Siz ikki kun işlaşingiz kerak",
+     "Siz ikki soat yotişingiz kerak",
+     "Siz ikki kun yurişingiz kerak"
+    ],
+    "e": "лежать — yotmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я записался к ___» (şifokorga)",
+    "o": [
+     "врачу",
+     "врач",
+     "врача",
+     "врачом"
+    ],
+    "e": "к кому? → к врачу"
+   },
+   {
+    "q": "«Откройте рот и скажите: а-а» nima degani?",
+    "o": [
+     "Oğzingizni oçing, «a-a» deng",
+     "Közingizni oçing, «a-a» deng",
+     "Oğzingizni yoping, «a-a» deng",
+     "Eşikni oçing, «a-a» deng"
+    ],
+    "e": "рот — oğiz, открыть — oçmoq"
+   },
+   {
+    "q": "«Özimni yomon his qilyapman» — rusçasi qanday?",
+    "o": [
+     "Я плохо себя чувствую",
+     "Я хорошо себя чувствую",
+     "Я плохо себе чувствую",
+     "Я плохой себя чувствую"
+    ],
+    "e": "чувствовать себя — özini his qilmoq"
+   },
+   {
+    "q": "«Выздоравливайте!» nima degani?",
+    "o": [
+     "Tezroq tuzaling!",
+     "Tezroq keling!",
+     "Tezroq yoting!",
+     "Tezroq keting!"
+    ],
+    "e": "выздоравливать — tuzalmoq, soğaymoq"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "ru": "Парикмахерская",
+  "uz": "Sartaroşxonada",
+  "tag": "парикмахерская",
+  "color": "#FDEEF4",
+  "accent": "#C2185B",
+  "words": [
+   [
+    "💈",
+    "парикмахерская",
+    "sartaroşxona"
+   ],
+   [
+    "💇",
+    "стрижка",
+    "soç oldiriş"
+   ],
+   [
+    "✂️",
+    "ножницы",
+    "qayçi"
+   ],
+   [
+    "🌬",
+    "фен",
+    "fen"
+   ],
+   [
+    "🧴",
+    "шампунь",
+    "şampun"
+   ],
+   [
+    "🎨",
+    "краска для волос",
+    "soç böyoği"
+   ],
+   [
+    "📏",
+    "короче",
+    "qisqaroq"
+   ],
+   [
+    "🧔",
+    "побрить",
+    "soqolni olmoq"
+   ],
+   [
+    "🚿",
+    "помыть голову",
+    "boşni yuvmoq"
+   ],
+   [
+    "📅",
+    "записаться",
+    "navbatga yozilmoq"
+   ],
+   [
+    "⏳",
+    "очередь",
+    "navbat"
+   ],
+   [
+    "💁",
+    "причёска",
+    "soç turmagi"
+   ],
+   [
+    "💅",
+    "маникюр",
+    "manikyur"
+   ],
+   [
+    "🧑",
+    "мастер",
+    "usta"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Подстригите, пожалуйста, покороче» nima degani?",
+    "o": [
+     "Iltimos, qisqaroq qilib oling",
+     "Iltimos, uzunroq qoldiring",
+     "Iltimos, soçimni böyang",
+     "Iltimos, soqolimni oling"
+    ],
+    "e": "покороче — qisqaroq"
+   },
+   {
+    "q": "«Я хочу записаться на завтра» nima degani?",
+    "o": [
+     "Ertaga navbatga yozilmoqçiman",
+     "Bugunga navbatga yozilmoqçiman",
+     "Ertaga kelolmayman",
+     "Ertaga yozib beraman"
+    ],
+    "e": "записаться — yozilmoq, завтра — ertaga"
+   },
+   {
+    "q": "Böş joyni töldiring: «Помойте мне ___, пожалуйста» (boşimni)",
+    "o": [
+     "голову",
+     "голова",
+     "головы",
+     "головой"
+    ],
+    "e": "помыть что? → голову"
+   },
+   {
+    "q": "«У вас большая очередь?» nima degani?",
+    "o": [
+     "Sizda navbat kattami?",
+     "Sizda qayçi bormi?",
+     "Sizda usta bormi?",
+     "Sizda şampun bormi?"
+    ],
+    "e": "очередь — navbat"
+   },
+   {
+    "q": "«Soçimni qora rangga böyatmoqçiman» — rusçasi qanday?",
+    "o": [
+     "Я хочу покрасить волосы в чёрный цвет",
+     "Я хочу покрасить волосы в чёрном цвете",
+     "Я хочу постричь волосы в чёрный цвет",
+     "Я хочу покрасить волос в чёрный цвет"
+    ],
+    "e": "покрасить в ... цвет — ... rangga böyamoq"
+   },
+   {
+    "q": "«Мне нравится ваша причёска» nima degani?",
+    "o": [
+     "Menga soç turmagingiz yoqadi",
+     "Menga soç turmagingiz yoqmaydi",
+     "Sizga mening soç turmagim yoqadi",
+     "Menga ustangiz yoqadi"
+    ],
+    "e": "нравиться — yoqmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мастер стрижёт волосы ___» (qayçi bilan)",
+    "o": [
+     "ножницами",
+     "ножницы",
+     "ножниц",
+     "ножницах"
+    ],
+    "e": "чем? (nima bilan?) → ножницами"
+   },
+   {
+    "q": "«Высушите феном» nima degani?",
+    "o": [
+     "Fen bilan quriting",
+     "Qayçi bilan kesing",
+     "Şampun bilan yuving",
+     "Taroq bilan tarang"
+    ],
+    "e": "высушить — quritmoq"
+   },
+   {
+    "q": "«Сколько стоит стрижка?» nima degani?",
+    "o": [
+     "Soç oldiriş qança turadi?",
+     "Soç oldiriş qança vaqt oladi?",
+     "Soç oldiriş qayerda?",
+     "Soç böyaş qança turadi?"
+    ],
+    "e": "стрижка — soç oldiriş"
+   },
+   {
+    "q": "«Soqolimni oling, iltimos» — rusçasi qanday?",
+    "o": [
+     "Побрейте меня, пожалуйста",
+     "Постригите меня, пожалуйста",
+     "Покрасьте меня, пожалуйста",
+     "Причешите меня, пожалуйста"
+    ],
+    "e": "побрить — soqol olmoq"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "ru": "Свадьба",
+  "uz": "Töy",
+  "tag": "свадьба",
+  "color": "#FFF8E1",
+  "accent": "#A1740B",
+  "words": [
+   [
+    "💒",
+    "свадьба",
+    "töy"
+   ],
+   [
+    "👰",
+    "невеста",
+    "kelin"
+   ],
+   [
+    "🤵",
+    "жених",
+    "kuyov"
+   ],
+   [
+    "💍",
+    "кольцо",
+    "uzuk"
+   ],
+   [
+    "💐",
+    "букет",
+    "guldasta"
+   ],
+   [
+    "🎁",
+    "подарок",
+    "sovğa"
+   ],
+   [
+    "👪",
+    "гости",
+    "mehmonlar"
+   ],
+   [
+    "💃",
+    "танцевать",
+    "raqs tuşmoq"
+   ],
+   [
+    "🎶",
+    "музыка",
+    "musiqa"
+   ],
+   [
+    "🥂",
+    "тост",
+    "qadah sözi"
+   ],
+   [
+    "📸",
+    "фотограф",
+    "fotograf"
+   ],
+   [
+    "🎉",
+    "поздравлять",
+    "tabriklamoq"
+   ],
+   [
+    "❤️",
+    "любовь",
+    "muhabbat"
+   ],
+   [
+    "🏛",
+    "ЗАГС",
+    "FHDYO"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Поздравляю со свадьбой!» nima degani?",
+    "o": [
+     "Töyingiz bilan tabriklayman!",
+     "Tuğilgan kuningiz bilan tabriklayman!",
+     "Yangi yil bilan tabriklayman!",
+     "Töyingizga boraman!"
+    ],
+    "e": "поздравлять с ... → со свадьбой"
+   },
+   {
+    "q": "«Жених и невеста» nima degani?",
+    "o": [
+     "Kuyov va kelin",
+     "Ota va ona",
+     "Aka va singil",
+     "Mehmon va mezbon"
+    ],
+    "e": "жених — kuyov, невеста — kelin"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мы идём на ___» (töyga)",
+    "o": [
+     "свадьбу",
+     "свадьба",
+     "свадьбе",
+     "свадьбой"
+    ],
+    "e": "куда? → на свадьбу"
+   },
+   {
+    "q": "«Гостей было очень много» nima degani?",
+    "o": [
+     "Mehmonlar juda köp edi",
+     "Mehmonlar juda kam edi",
+     "Mehmonlar kelmadi",
+     "Mehmonlar juda köp böladi"
+    ],
+    "e": "было — edi (ötgan zamon)"
+   },
+   {
+    "q": "«Men ularga sovğa sotib oldim» — rusçasi qanday?",
+    "o": [
+     "Я купил им подарок",
+     "Я купил их подарок",
+     "Я покупаю им подарок",
+     "Я куплю им подарок"
+    ],
+    "e": "кому? — им (ularga); купил — sotib oldim"
+   },
+   {
+    "q": "«Они поженились в прошлом году» nima degani?",
+    "o": [
+     "Ular ötgan yili turmuş qurişdi",
+     "Ular keyingi yili turmuş qurişadi",
+     "Ular ötgan yili ajraşişdi",
+     "Ular ötgan yili tanişişdi"
+    ],
+    "e": "пожениться — turmuş qurmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Жених надел невесте ___» (uzuk)",
+    "o": [
+     "кольцо",
+     "кольца",
+     "кольцом",
+     "кольцу"
+    ],
+    "e": "надеть что? → кольцо"
+   },
+   {
+    "q": "«Все танцевали до утра» nima degani?",
+    "o": [
+     "Hamma ertalabgaça raqs tuşdi",
+     "Hamma keçgaça ovqatlandi",
+     "Hamma ertalab keldi",
+     "Heç kim raqs tuşmadi"
+    ],
+    "e": "до утра — ertalabgaça"
+   },
+   {
+    "q": "«Желаю вам счастья и любви!» nima degani?",
+    "o": [
+     "Sizga baxt va muhabbat tilayman!",
+     "Sizga sovğa va gul beraman!",
+     "Sizni töyga taklif qilaman!",
+     "Sizga sabr va toqat tilayman!"
+    ],
+    "e": "желать чего? → счастья, любви"
+   },
+   {
+    "q": "«Bizni töyga taklif qilişdi» — rusçasi qanday?",
+    "o": [
+     "Нас пригласили на свадьбу",
+     "Мы пригласили на свадьбу",
+     "Нас пригласили в свадьбу",
+     "Нам пригласили на свадьбу"
+    ],
+    "e": "пригласить кого? → нас; на свадьбу"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "ru": "Вокзал",
+  "uz": "Vokzalda",
+  "tag": "вокзал",
+  "color": "#ECEFF1",
+  "accent": "#455A64",
+  "words": [
+   [
+    "🚉",
+    "вокзал",
+    "vokzal"
+   ],
+   [
+    "🚆",
+    "поезд",
+    "poyezd"
+   ],
+   [
+    "🎫",
+    "билет",
+    "çipta"
+   ],
+   [
+    "🛤",
+    "путь",
+    "yöl"
+   ],
+   [
+    "🚏",
+    "платформа",
+    "platforma"
+   ],
+   [
+    "🚃",
+    "вагон",
+    "vagon"
+   ],
+   [
+    "🛏",
+    "купе",
+    "kupe"
+   ],
+   [
+    "🕐",
+    "расписание",
+    "jadval"
+   ],
+   [
+    "⏳",
+    "опоздать",
+    "keçikmoq"
+   ],
+   [
+    "🧳",
+    "багаж",
+    "yuk"
+   ],
+   [
+    "🚀",
+    "отправление",
+    "jönaş"
+   ],
+   [
+    "🏁",
+    "прибытие",
+    "yetib keliş"
+   ],
+   [
+    "💺",
+    "место",
+    "joy"
+   ],
+   [
+    "🔁",
+    "туда и обратно",
+    "borib-qaytiş"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Один билет до Самарканда, пожалуйста» nima degani?",
+    "o": [
+     "Samarqandgaça bitta çipta, iltimos",
+     "Samarqanddan bitta çipta, iltimos",
+     "Samarqandgaça ikkita çipta, iltimos",
+     "Samarqandda bitta çipta, iltimos"
+    ],
+    "e": "до — -gaça"
+   },
+   {
+    "q": "«Поезд отправляется в 8:00» nima degani?",
+    "o": [
+     "Poyezd soat 8:00 da jönaydi",
+     "Poyezd soat 8:00 da yetib keladi",
+     "Poyezd soat 8:00 gaça turadi",
+     "Poyezd 8 soat yuradi"
+    ],
+    "e": "отправляться — jönamoq, прибывать — yetib kelmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «С какой ___ отходит поезд?» (platforma)",
+    "o": [
+     "платформы",
+     "платформа",
+     "платформу",
+     "платформе"
+    ],
+    "e": "с + ...ы: с какой платформы"
+   },
+   {
+    "q": "«Я опоздал на поезд» nima degani?",
+    "o": [
+     "Men poyezdga keçikdim",
+     "Men poyezdda keldim",
+     "Men poyezdni kutdim",
+     "Men poyezdga ulgurdim"
+    ],
+    "e": "опоздать на ... — ...ga keçikmoq"
+   },
+   {
+    "q": "«Bu joy bandmi?» — rusçasi qanday?",
+    "o": [
+     "Это место занято?",
+     "Это место свободен?",
+     "Это место занят?",
+     "Это места занято?"
+    ],
+    "e": "место — örta jins → занято"
+   },
+   {
+    "q": "«Ваш вагон номер пять» nima degani?",
+    "o": [
+     "Sizning vagoningiz beşinçi",
+     "Sizning joyingiz beşinçi",
+     "Sizning poyezdingiz beşinçi",
+     "Sizning vagoningiz uçinçi"
+    ],
+    "e": "вагон номер пять — beşinçi vagon"
+   },
+   {
+    "q": "Böş joyni töldiring: «Билет туда и ___» (borib-qaytiş)",
+    "o": [
+     "обратно",
+     "обратный",
+     "обратная",
+     "обратном"
+    ],
+    "e": "туда и обратно — borib-qaytiş"
+   },
+   {
+    "q": "«Где камера хранения?» nima degani?",
+    "o": [
+     "Yuk saqlaş xonasi qayerda?",
+     "Kassa qayerda?",
+     "Kutiş zali qayerda?",
+     "Hojatxona qayerda?"
+    ],
+    "e": "хранение — saqlaş"
+   },
+   {
+    "q": "«Поезд опаздывает на 20 минут» nima degani?",
+    "o": [
+     "Poyezd 20 daqiqaga keçikyapti",
+     "Poyezd 20 daqiqadan keyin jönaydi",
+     "Poyezd 20 daqiqa erta keldi",
+     "Poyezd 20 soatga keçikyapti"
+    ],
+    "e": "опаздывать на — ...ga keçikmoq"
+   },
+   {
+    "q": "«Kassa qayerda?» — rusçasi qanday?",
+    "o": [
+     "Где касса?",
+     "Где кассу?",
+     "Где кассе?",
+     "Куда касса?"
+    ],
+    "e": "где — qayerda, куда — qayerga"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "ru": "Такси",
+  "uz": "Taksida",
+  "tag": "такси",
+  "color": "#FFFDE7",
+  "accent": "#B26A00",
+  "words": [
+   [
+    "🚕",
+    "такси",
+    "taksi"
+   ],
+   [
+    "🧑",
+    "водитель",
+    "haydovçi"
+   ],
+   [
+    "📱",
+    "вызвать такси",
+    "taksi çaqirmoq"
+   ],
+   [
+    "📍",
+    "адрес",
+    "manzil"
+   ],
+   [
+    "⬅️",
+    "налево",
+    "çapga"
+   ],
+   [
+    "➡️",
+    "направо",
+    "öngga"
+   ],
+   [
+    "⬆️",
+    "прямо",
+    "töğriga"
+   ],
+   [
+    "🛑",
+    "остановитесь",
+    "töxtang"
+   ],
+   [
+    "🚦",
+    "светофор",
+    "svetofor"
+   ],
+   [
+    "🧾",
+    "сколько с меня?",
+    "qança tölayman?"
+   ],
+   [
+    "🔒",
+    "пристегнуться",
+    "kamar taqmoq"
+   ],
+   [
+    "💺",
+    "сиденье",
+    "örindiq"
+   ],
+   [
+    "🧳",
+    "багажник",
+    "yukxona"
+   ],
+   [
+    "⏱",
+    "быстрее",
+    "tezroq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Довезите меня до вокзала» nima degani?",
+    "o": [
+     "Meni vokzalgaça olib boring",
+     "Meni vokzaldan olib keting",
+     "Meni vokzalda kuting",
+     "Meni uyimgaça olib boring"
+    ],
+    "e": "довезти до ... — ...gaça olib bormoq"
+   },
+   {
+    "q": "«Остановитесь здесь, пожалуйста» nima degani?",
+    "o": [
+     "Iltimos, şu yerda töxtang",
+     "Iltimos, şu yerdan buriling",
+     "Iltimos, tezroq yuring",
+     "Iltimos, şu yerda kuting"
+    ],
+    "e": "остановиться — töxtamoq, здесь — şu yerda"
+   },
+   {
+    "q": "Böş joyni töldiring: «На светофоре поверните ___» (çapga)",
+    "o": [
+     "налево",
+     "левый",
+     "левая",
+     "слева"
+    ],
+    "e": "повернуть налево — çapga burilmoq"
+   },
+   {
+    "q": "«Сколько с меня?» nima degani?",
+    "o": [
+     "Qança tölayman?",
+     "Qança vaqt ketadi?",
+     "Qança uzoq?",
+     "Neça kişimiz?"
+    ],
+    "e": "сколько с меня — qança tölayman"
+   },
+   {
+    "q": "«Taksi çaqiring, iltimos» — rusçasi qanday?",
+    "o": [
+     "Вызовите такси, пожалуйста",
+     "Вызовите такси, спасибо",
+     "Позвоните такси, пожалуйста",
+     "Вызовите такса, пожалуйста"
+    ],
+    "e": "вызвать такси — taksi çaqirmoq"
+   },
+   {
+    "q": "«Пристегните ремень» nima degani?",
+    "o": [
+     "Kamarni taqing",
+     "Eşikni yoping",
+     "Derazani oçing",
+     "Musiqani öçiring"
+    ],
+    "e": "ремень — kamar"
+   },
+   {
+    "q": "Böş joyni töldiring: «Езжайте ___, потом направо» (töğriga)",
+    "o": [
+     "прямо",
+     "прямой",
+     "прямая",
+     "прямее"
+    ],
+    "e": "прямо — töğriga"
+   },
+   {
+    "q": "«Мы опаздываем, можно быстрее?» nima degani?",
+    "o": [
+     "Keçikyapmiz, tezroq yursangiz böladimi?",
+     "Erta keldik, sekinroq yuring",
+     "Keçikyapmiz, töxtang",
+     "Vaqtimiz köp, şoşilmang"
+    ],
+    "e": "быстрее — tezroq"
+   },
+   {
+    "q": "«Откройте, пожалуйста, багажник» nima degani?",
+    "o": [
+     "Iltimos, yukxonani oçing",
+     "Iltimos, derazani oçing",
+     "Iltimos, eşikni yoping",
+     "Iltimos, yukni oling"
+    ],
+    "e": "багажник — maşinaning yukxonasi"
+   },
+   {
+    "q": "«Manzil: Navoiy köçasi, 5» — rusçasi qanday?",
+    "o": [
+     "Адрес: улица Навои, 5",
+     "Адрес: проспект Навои, 5",
+     "Адрес: площадь Навои, 5",
+     "Адрес: переулок Навои, 5"
+    ],
+    "e": "улица — köça, проспект — şohköça"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "ru": "На дороге",
+  "uz": "Yölda",
+  "tag": "дорога",
+  "color": "#FFEBEE",
+  "accent": "#C62828",
+  "words": [
+   [
+    "🛣",
+    "дорога",
+    "yöl"
+   ],
+   [
+    "🚶",
+    "пешеход",
+    "piyoda"
+   ],
+   [
+    "🦓",
+    "пешеходный переход",
+    "piyodalar ötiş joyi"
+   ],
+   [
+    "🔴",
+    "красный свет",
+    "qizil çiroq"
+   ],
+   [
+    "🟢",
+    "зелёный свет",
+    "yaşil çiroq"
+   ],
+   [
+    "🚸",
+    "осторожно, дети",
+    "ehtiyot böling, bolalar"
+   ],
+   [
+    "🚓",
+    "полиция",
+    "politsiya"
+   ],
+   [
+    "⚠️",
+    "опасно",
+    "xavfli"
+   ],
+   [
+    "↩️",
+    "разворот",
+    "qayrilib oliş"
+   ],
+   [
+    "🏎",
+    "скорость",
+    "tezlik"
+   ],
+   [
+    "🅿️",
+    "парковка",
+    "avtoturargoh"
+   ],
+   [
+    "🚧",
+    "ремонт дороги",
+    "yöl ta’miri"
+   ],
+   [
+    "🚲",
+    "велосипед",
+    "velosiped"
+   ],
+   [
+    "➕",
+    "перекрёсток",
+    "çorraha"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Переходите дорогу на зелёный свет» nima degani?",
+    "o": [
+     "Yöldan yaşil çiroqda öting",
+     "Yöldan qizil çiroqda öting",
+     "Yöldan istalgan vaqtda öting",
+     "Yöldan sariq çiroqda öting"
+    ],
+    "e": "переходить — ötmoq"
+   },
+   {
+    "q": "«Здесь парковка запрещена» nima degani?",
+    "o": [
+     "Bu yerda maşina qöyiş taqiqlangan",
+     "Bu yerda maşina qöyiş mumkin",
+     "Bu yerda yuriş taqiqlangan",
+     "Bu yerda avtoturargoh bepul"
+    ],
+    "e": "запрещена — taqiqlangan"
+   },
+   {
+    "q": "Böş joyni töldiring: «Будьте осторожны на ___» (yölda)",
+    "o": [
+     "дороге",
+     "дорога",
+     "дорогу",
+     "дорогой"
+    ],
+    "e": "где? → на дороге"
+   },
+   {
+    "q": "«Не превышайте скорость» nima degani?",
+    "o": [
+     "Tezlikni oşirmang",
+     "Tezlikni oşiring",
+     "Tezroq yuring",
+     "Maşinani töxtating"
+    ],
+    "e": "превышать — (meyordan) oşirmoq"
+   },
+   {
+    "q": "«Çorrahada çapga buriling» — rusçasi qanday?",
+    "o": [
+     "На перекрёстке поверните налево",
+     "На перекрёстке поверните направо",
+     "После перекрёстка поверните налево",
+     "На перекрёсток поверните налево"
+    ],
+    "e": "где? → на перекрёстке"
+   },
+   {
+    "q": "«Осторожно, скользкая дорога!» nima degani?",
+    "o": [
+     "Ehtiyot böling, yöl sirpançiq!",
+     "Ehtiyot böling, yöl ta’mirda!",
+     "Ehtiyot böling, bolalar!",
+     "Ehtiyot böling, yöl tor!"
+    ],
+    "e": "скользкий — sirpançiq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я езжу на работу на ___» (velosipedda)",
+    "o": [
+     "велосипеде",
+     "велосипед",
+     "велосипеду",
+     "велосипедом"
+    ],
+    "e": "ездить на ... → на велосипеде"
+   },
+   {
+    "q": "«На дороге пробка» nima degani?",
+    "o": [
+     "Yölda tirbandlik",
+     "Yölda ta’mir",
+     "Yöl böş",
+     "Yölda politsiya"
+    ],
+    "e": "пробка — tirbandlik"
+   },
+   {
+    "q": "«Пешеходы идут по тротуару» nima degani?",
+    "o": [
+     "Piyodalar trotuardan yurişadi",
+     "Piyodalar yöl örtasidan yurişadi",
+     "Maşinalar trotuardan yurişadi",
+     "Piyodalar trotuarda turişadi"
+    ],
+    "e": "по тротуару — trotuar böylab"
+   },
+   {
+    "q": "«Bu yerda xavfli» — rusçasi qanday?",
+    "o": [
+     "Здесь опасно",
+     "Здесь опасный",
+     "Здесь безопасно",
+     "Там опасно"
+    ],
+    "e": "опасно — xavfli, безопасно — xavfsiz"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "ru": "Квартира",
+  "uz": "Kvartira ijarasi",
+  "tag": "квартира",
+  "color": "#EFEBE9",
+  "accent": "#5D4037",
+  "words": [
+   [
+    "🏢",
+    "квартира",
+    "kvartira"
+   ],
+   [
+    "🔑",
+    "ключ",
+    "kalit"
+   ],
+   [
+    "🏠",
+    "снимать",
+    "ijaraga olmoq"
+   ],
+   [
+    "👴",
+    "хозяин",
+    "uy egasi"
+   ],
+   [
+    "💵",
+    "аренда",
+    "ijara haqi"
+   ],
+   [
+    "🚪",
+    "комната",
+    "xona"
+   ],
+   [
+    "🛋",
+    "с мебелью",
+    "mebeli bilan"
+   ],
+   [
+    "🔢",
+    "этаж",
+    "qavat"
+   ],
+   [
+    "🛗",
+    "лифт",
+    "lift"
+   ],
+   [
+    "🧾",
+    "коммунальные услуги",
+    "kommunal xizmatlar"
+   ],
+   [
+    "📝",
+    "договор",
+    "şartnoma"
+   ],
+   [
+    "🏘",
+    "район",
+    "tuman"
+   ],
+   [
+    "🚇",
+    "рядом с метро",
+    "metroga yaqin"
+   ],
+   [
+    "🧳",
+    "переезжать",
+    "köçmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Я снимаю квартиру в центре» nima degani?",
+    "o": [
+     "Men markazda kvartira ijaraga olib turaman",
+     "Men markazda kvartira sotib oldim",
+     "Men markazdagi kvartiramni sotyapman",
+     "Men markazda yotoqxonada yaşayman"
+    ],
+    "e": "снимать — ijaraga olmoq"
+   },
+   {
+    "q": "«Сколько стоит аренда в месяц?» nima degani?",
+    "o": [
+     "Oyiga ijara qança turadi?",
+     "Kuniga ijara qança turadi?",
+     "Kvartira qança turadi?",
+     "Ijara qaçon tölanadi?"
+    ],
+    "e": "в месяц — oyiga"
+   },
+   {
+    "q": "Böş joyni töldiring: «Квартира на пятом ___» (qavatda)",
+    "o": [
+     "этаже",
+     "этаж",
+     "этажа",
+     "этажом"
+    ],
+    "e": "где? → на пятом этаже"
+   },
+   {
+    "q": "«Квартира с мебелью?» nima degani?",
+    "o": [
+     "Kvartira mebeli bilanmi?",
+     "Kvartirada lift bormi?",
+     "Kvartira yangimi?",
+     "Kvartira markazdami?"
+    ],
+    "e": "с мебелью — mebeli bilan"
+   },
+   {
+    "q": "«Uy egasi kalitni berdi» — rusçasi qanday?",
+    "o": [
+     "Хозяин дал ключ",
+     "Хозяин взял ключ",
+     "Хозяин потерял ключ",
+     "Хозяина дал ключ"
+    ],
+    "e": "дать — bermoq, взять — olmoq"
+   },
+   {
+    "q": "«Мы переезжаем на новую квартиру» nima degani?",
+    "o": [
+     "Biz yangi kvartiraga köçyapmiz",
+     "Biz eski kvartiraga köçyapmiz",
+     "Biz yangi kvartira qidiryapmiz",
+     "Biz yangi kvartirani sotyapmiz"
+    ],
+    "e": "переезжать — köçmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Дом находится рядом с ___» (metro)",
+    "o": [
+     "метро",
+     "метрой",
+     "метра",
+     "метру"
+    ],
+    "e": "метро özgarmaydi: рядом с метро"
+   },
+   {
+    "q": "«Коммунальные услуги включены» nima degani?",
+    "o": [
+     "Kommunal xizmatlar narxga kiritilgan",
+     "Kommunal xizmatlar alohida tölanadi",
+     "Kommunal xizmatlar yöq",
+     "Kommunal xizmatlar qimmat"
+    ],
+    "e": "включены — kiritilgan"
+   },
+   {
+    "q": "«Можно посмотреть квартиру?» nima degani?",
+    "o": [
+     "Kvartirani körsam böladimi?",
+     "Kvartirani olsam böladimi?",
+     "Kvartirada yaşasam böladimi?",
+     "Kvartirani sotsam böladimi?"
+    ],
+    "e": "посмотреть — körmoq"
+   },
+   {
+    "q": "«Ikki xonali kvartira» — rusçasi qanday?",
+    "o": [
+     "Двухкомнатная квартира",
+     "Двухкомнатный квартира",
+     "Две комнатная квартира",
+     "Двухэтажная квартира"
+    ],
+    "e": "квартира — ayol jinsi → двухкомнатная"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "ru": "Происшествия",
+  "uz": "Favqulodda holatlar",
+  "tag": "происшествия",
+  "color": "#FFF0F0",
+  "accent": "#B71C1C",
+  "words": [
+   [
+    "🔥",
+    "пожар",
+    "yonğin"
+   ],
+   [
+    "🚒",
+    "пожарные",
+    "öt öçiruvçilar"
+   ],
+   [
+    "👮",
+    "полицейский",
+    "politsiyaçi"
+   ],
+   [
+    "💥",
+    "авария",
+    "avariya"
+   ],
+   [
+    "🤕",
+    "травма",
+    "jarohat"
+   ],
+   [
+    "🆘",
+    "на помощь!",
+    "yordamga!"
+   ],
+   [
+    "📞",
+    "позвонить",
+    "qönğiroq qilmoq"
+   ],
+   [
+    "🦹",
+    "вор",
+    "öğri"
+   ],
+   [
+    "👛",
+    "украли",
+    "öğirlab ketişdi"
+   ],
+   [
+    "🌊",
+    "наводнение",
+    "suv toşqini"
+   ],
+   [
+    "🌍",
+    "землетрясение",
+    "zilzila"
+   ],
+   [
+    "🧯",
+    "огнетушитель",
+    "öt öçirgiç"
+   ],
+   [
+    "🚨",
+    "сирена",
+    "sirena"
+   ],
+   [
+    "🩹",
+    "первая помощь",
+    "birinçi yordam"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Помогите, пожар!» nima degani?",
+    "o": [
+     "Yordam bering, yonğin!",
+     "Yordam bering, öğri!",
+     "Yordam bering, avariya!",
+     "Yordam bering, zilzila!"
+    ],
+    "e": "пожар — yonğin"
+   },
+   {
+    "q": "«У меня украли телефон» nima degani?",
+    "o": [
+     "Telefonimni öğirlab ketişdi",
+     "Telefonimni yöqotib qöydim",
+     "Telefonimni sindirib qöydim",
+     "Telefonimni sotib yubordim"
+    ],
+    "e": "украсть — öğirlamoq, потерять — yöqotmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Вызовите ___!» (politsiyani)",
+    "o": [
+     "полицию",
+     "полиция",
+     "полиции",
+     "полицией"
+    ],
+    "e": "вызвать что? → полицию"
+   },
+   {
+    "q": "«На дороге авария» nima degani?",
+    "o": [
+     "Yölda avariya bölgan",
+     "Yölda tirbandlik",
+     "Yölda ta’mir",
+     "Yöl yopiq"
+    ],
+    "e": "авария — avariya (yöl-transport hodisasi)"
+   },
+   {
+    "q": "«Есть пострадавшие?» nima degani?",
+    "o": [
+     "Jabrlanganlar bormi?",
+     "Guvohlar bormi?",
+     "Politsiya bormi?",
+     "Maşinalar bormi?"
+    ],
+    "e": "пострадавший — jabrlangan"
+   },
+   {
+    "q": "«Не паникуйте!» nima degani?",
+    "o": [
+     "Vahima qilmang!",
+     "Yugurmang!",
+     "Gapirmang!",
+     "Qönğiroq qilmang!"
+    ],
+    "e": "паниковать — vahima qilmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он сломал ___» (qölini)",
+    "o": [
+     "руку",
+     "рука",
+     "руки",
+     "рукой"
+    ],
+    "e": "сломать что? → руку"
+   },
+   {
+    "q": "«Где огнетушитель?» nima degani?",
+    "o": [
+     "Öt öçirgiç qayerda?",
+     "Çiqiş qayerda?",
+     "Telefon qayerda?",
+     "Politsiya qayerda?"
+    ],
+    "e": "огнетушитель — öt öçirgiç"
+   },
+   {
+    "q": "«Вчера было землетрясение» nima degani?",
+    "o": [
+     "Keça zilzila böldi",
+     "Keça yonğin böldi",
+     "Ertaga zilzila böladi",
+     "Keça suv toşqini böldi"
+    ],
+    "e": "землетрясение — zilzila, наводнение — suv toşqini"
+   },
+   {
+    "q": "«Tez yordam keldi» — rusçasi qanday?",
+    "o": [
+     "Скорая приехала",
+     "Скорая уехала",
+     "Скорая приедет",
+     "Скорая приехал"
+    ],
+    "e": "скорая — ayol jinsi → приехала"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "ru": "Узбекистан",
+  "uz": "Özbekiston",
+  "tag": "узбекистан",
+  "color": "#E0F2F1",
+  "accent": "#00695C",
+  "words": [
+   [
+    "🏙",
+    "Ташкент",
+    "Toşkent"
+   ],
+   [
+    "🕌",
+    "Самарканд",
+    "Samarqand"
+   ],
+   [
+    "🏰",
+    "Бухара",
+    "Buxoro"
+   ],
+   [
+    "🧱",
+    "Хива",
+    "Xiva"
+   ],
+   [
+    "🏔",
+    "горы",
+    "toğlar"
+   ],
+   [
+    "🏜",
+    "пустыня",
+    "çöl"
+   ],
+   [
+    "🌊",
+    "река",
+    "daryo"
+   ],
+   [
+    "🌾",
+    "хлопок",
+    "paxta"
+   ],
+   [
+    "🍑",
+    "абрикос",
+    "örik"
+   ],
+   [
+    "🧶",
+    "ковёр",
+    "gilam"
+   ],
+   [
+    "🏺",
+    "керамика",
+    "sopol buyumlar"
+   ],
+   [
+    "🤗",
+    "гостеприимство",
+    "mehmondöstlik"
+   ],
+   [
+    "🏛",
+    "столица",
+    "poytaxt"
+   ],
+   [
+    "🌷",
+    "Навруз",
+    "Navröz"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Ташкент — столица Узбекистана» nima degani?",
+    "o": [
+     "Toşkent — Özbekiston poytaxti",
+     "Samarqand — Özbekiston poytaxti",
+     "Toşkent — eng kiçik şahar",
+     "Toşkent — Özbekistondagi daryo"
+    ],
+    "e": "столица — poytaxt"
+   },
+   {
+    "q": "«Самарканд — очень древний город» nima degani?",
+    "o": [
+     "Samarqand — juda qadimiy şahar",
+     "Samarqand — juda yangi şahar",
+     "Samarqand — juda katta qişloq",
+     "Samarqand — juda kiçik şahar"
+    ],
+    "e": "древний — qadimiy"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я живу в ___» (Özbekistonda)",
+    "o": [
+     "Узбекистане",
+     "Узбекистан",
+     "Узбекистана",
+     "Узбекистаном"
+    ],
+    "e": "где? → в Узбекистане"
+   },
+   {
+    "q": "«Навруз празднуют 21 марта» nima degani?",
+    "o": [
+     "Navröz 21-martda nişonlanadi",
+     "Navröz 21-mayda nişonlanadi",
+     "Navröz 1-yanvarda nişonlanadi",
+     "Navröz 12-martda nişonlanadi"
+    ],
+    "e": "праздновать — nişonlamoq"
+   },
+   {
+    "q": "«Men Buxoroda tuğilganman» — rusçasi qanday?",
+    "o": [
+     "Я родился в Бухаре",
+     "Я родился в Бухара",
+     "Я родился из Бухары",
+     "Я родился на Бухаре"
+    ],
+    "e": "где? → в Бухаре"
+   },
+   {
+    "q": "«Узбекистан славится гостеприимством» nima degani?",
+    "o": [
+     "Özbekiston mehmondöstligi bilan maşhur",
+     "Özbekiston dengizi bilan maşhur",
+     "Özbekiston sovuği bilan maşhur",
+     "Özbekistonga mehmonlar kam keladi"
+    ],
+    "e": "славиться — maşhur bölmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «В Узбекистане выращивают ___» (paxta)",
+    "o": [
+     "хлопок",
+     "хлопка",
+     "хлопком",
+     "хлопке"
+    ],
+    "e": "выращивать что? → хлопок"
+   },
+   {
+    "q": "«Летом в Узбекистане очень жарко» nima degani?",
+    "o": [
+     "Yozda Özbekistonda juda issiq",
+     "Qişda Özbekistonda juda issiq",
+     "Yozda Özbekistonda juda sovuq",
+     "Bahorda Özbekistonda juda issiq"
+    ],
+    "e": "летом — yozda, жарко — issiq"
+   },
+   {
+    "q": "«Хива — город-музей» nima degani?",
+    "o": [
+     "Xiva — şahar-muzey",
+     "Xiva — yangi şahar",
+     "Xiva — Toşkentdagi muzey",
+     "Xiva — toğdagi qişloq"
+    ],
+    "e": "город-музей — oçiq osmon ostidagi muzey-şahar"
+   },
+   {
+    "q": "«Özbekistonda toğlar va çöllar köp» — rusçasi qanday?",
+    "o": [
+     "В Узбекистане много гор и пустынь",
+     "В Узбекистане много горы и пустыни",
+     "В Узбекистане мало гор и пустынь",
+     "В Узбекистане много рек и озёр"
+    ],
+    "e": "много dan keyin: гор, пустынь"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "ru": "Глаголы движения",
+  "uz": "Harakat fe’llari",
+  "tag": "глаголы_движения",
+  "color": "#E8EAF6",
+  "accent": "#303F9F",
+  "words": [
+   [
+    "🚶",
+    "идти",
+    "(piyoda) bormoq"
+   ],
+   [
+    "🚗",
+    "ехать",
+    "(transportda) bormoq"
+   ],
+   [
+    "✈️",
+    "лететь",
+    "uçmoq"
+   ],
+   [
+    "🏊",
+    "плыть",
+    "suzmoq"
+   ],
+   [
+    "🏃",
+    "бежать",
+    "yugurmoq"
+   ],
+   [
+    "🔁",
+    "ходить",
+    "yurmoq, qatnamoq"
+   ],
+   [
+    "🚌",
+    "ездить",
+    "(transportda) qatnamoq"
+   ],
+   [
+    "🏠",
+    "прийти",
+    "kelmoq"
+   ],
+   [
+    "🚪",
+    "уйти",
+    "ketmoq"
+   ],
+   [
+    "🚕",
+    "приехать",
+    "(transportda) kelmoq"
+   ],
+   [
+    "📦",
+    "нести",
+    "kötarib bormoq"
+   ],
+   [
+    "🚚",
+    "везти",
+    "(transportda) olib bormoq"
+   ],
+   [
+    "🧗",
+    "подняться",
+    "kötarilmoq"
+   ],
+   [
+    "🔽",
+    "спуститься",
+    "tuşmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Я иду в школу пешком» nima degani?",
+    "o": [
+     "Men maktabga piyoda ketyapman",
+     "Men maktabga avtobusda ketyapman",
+     "Men maktabdan kelyapman",
+     "Men maktabga yugurib ketyapman"
+    ],
+    "e": "пешком — piyoda"
+   },
+   {
+    "q": "«Завтра мы летим в Москву» nima degani?",
+    "o": [
+     "Ertaga biz Moskvaga uçamiz",
+     "Ertaga biz Moskvaga poyezdda boramiz",
+     "Keça biz Moskvaga uçdik",
+     "Ertaga biz Moskvadan uçamiz"
+    ],
+    "e": "лететь — (samolyotda) uçmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Каждый день я ___ на работу на метро» (qatnayman)",
+    "o": [
+     "езжу",
+     "хожу",
+     "лечу",
+     "бегу"
+    ],
+    "e": "har kuni transportda → ездить: я езжу"
+   },
+   {
+    "q": "«Он пришёл домой поздно» nima degani?",
+    "o": [
+     "U uyga keç keldi",
+     "U uyga erta keldi",
+     "U uydan keç ketdi",
+     "U uyga keç keladi"
+    ],
+    "e": "прийти — kelmoq, поздно — keç"
+   },
+   {
+    "q": "«Bolalar daryoda suzyapti» — rusçasi qanday?",
+    "o": [
+     "Дети плавают в реке",
+     "Дети бегают у реки",
+     "Дети сидят у реки",
+     "Дети смотрят на реку"
+    ],
+    "e": "плавать — suzmoq"
+   },
+   {
+    "q": "«Куда ты идёшь?» nima degani?",
+    "o": [
+     "Qayerga ketyapsan?",
+     "Qayerdan kelyapsan?",
+     "Qayerdasan?",
+     "Qaçon ketasan?"
+    ],
+    "e": "куда — qayerga"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мама ___ сумку» (kötarib ketyapti)",
+    "o": [
+     "несёт",
+     "везёт",
+     "ведёт",
+     "идёт"
+    ],
+    "e": "qölda kötarib → нести: несёт"
+   },
+   {
+    "q": "«Они уехали в отпуск» nima degani?",
+    "o": [
+     "Ular ta’tilga jönab ketişdi",
+     "Ular ta’tildan qaytişdi",
+     "Ular ta’tilga ketişadi",
+     "Ular ta’tilda işlaşdi"
+    ],
+    "e": "уехать — (transportda) jönab ketmoq"
+   },
+   {
+    "q": "«Поднимитесь на третий этаж» nima degani?",
+    "o": [
+     "Uçinçi qavatga kötariling",
+     "Uçinçi qavatga tuşing",
+     "Uçinçi qavatda kuting",
+     "Ikkinçi qavatga kötariling"
+    ],
+    "e": "подняться — kötarilmoq, спуститься — tuşmoq"
+   },
+   {
+    "q": "«Quşlar janubga uçib ketişdi» — rusçasi qanday?",
+    "o": [
+     "Птицы улетели на юг",
+     "Птицы прилетели на юг",
+     "Птицы улетели на север",
+     "Птицы летят на юг"
+    ],
+    "e": "улететь — uçib ketmoq, прилететь — uçib kelmoq"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "ru": "Местоимения",
+  "uz": "Olmoşlar",
+  "tag": "местоимения",
+  "color": "#F3E5F5",
+  "accent": "#7B1FA2",
+  "words": [
+   [
+    "👆",
+    "я",
+    "men"
+   ],
+   [
+    "👉",
+    "ты",
+    "sen"
+   ],
+   [
+    "👨",
+    "он",
+    "u (erkak)"
+   ],
+   [
+    "👩",
+    "она",
+    "u (ayol)"
+   ],
+   [
+    "📦",
+    "оно",
+    "u (narsa)"
+   ],
+   [
+    "👥",
+    "мы",
+    "biz"
+   ],
+   [
+    "👐",
+    "вы",
+    "siz, sizlar"
+   ],
+   [
+    "👪",
+    "они",
+    "ular"
+   ],
+   [
+    "🙋",
+    "мой",
+    "mening"
+   ],
+   [
+    "🤲",
+    "твой",
+    "sening"
+   ],
+   [
+    "🎩",
+    "его",
+    "uning (erkak)"
+   ],
+   [
+    "🎀",
+    "её",
+    "uning (ayol)"
+   ],
+   [
+    "🏡",
+    "наш",
+    "bizning"
+   ],
+   [
+    "🧳",
+    "свой",
+    "öz"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Это моя книга» nima degani?",
+    "o": [
+     "Bu mening kitobim",
+     "Bu sening kitobing",
+     "Bu uning kitobi",
+     "Bu bizning kitobimiz"
+    ],
+    "e": "моя — mening (ayol jinsidagi söz uçun)"
+   },
+   {
+    "q": "Böş joyni töldiring: «Это ___ брат» (mening)",
+    "o": [
+     "мой",
+     "моя",
+     "моё",
+     "мои"
+    ],
+    "e": "брат — erkak jinsi → мой"
+   },
+   {
+    "q": "«Мы любим наш город» nima degani?",
+    "o": [
+     "Biz şahrimizni yaxşi köramiz",
+     "Biz ularning şahrini yaxşi köramiz",
+     "Ular şahrimizni yaxşi köradi",
+     "Biz yangi şaharni yaxşi köramiz"
+    ],
+    "e": "наш — bizning"
+   },
+   {
+    "q": "«Где твой телефон?» nima degani?",
+    "o": [
+     "Telefoning qayerda?",
+     "Telefonim qayerda?",
+     "Uning telefoni qayerda?",
+     "Bizning telefon qayerda?"
+    ],
+    "e": "твой — sening"
+   },
+   {
+    "q": "Böş joyni töldiring: «Вот Анвар. Я вижу ___» (uni)",
+    "o": [
+     "его",
+     "он",
+     "ему",
+     "им"
+    ],
+    "e": "кого? → его (uni)"
+   },
+   {
+    "q": "«Они живут в Ташкенте» nima degani?",
+    "o": [
+     "Ular Toşkentda yaşaydi",
+     "Biz Toşkentda yaşaymiz",
+     "U Toşkentda yaşaydi",
+     "Ular Toşkentga ketişdi"
+    ],
+    "e": "они — ular"
+   },
+   {
+    "q": "«Bu sizning sumkangizmi?» — rusçasi qanday?",
+    "o": [
+     "Это ваша сумка?",
+     "Это ваш сумка?",
+     "Это ваше сумка?",
+     "Это наша сумка?"
+    ],
+    "e": "сумка — ayol jinsi → ваша"
+   },
+   {
+    "q": "Böş joyni töldiring: «Позвони ___» (menga)",
+    "o": [
+     "мне",
+     "меня",
+     "я",
+     "мной"
+    ],
+    "e": "кому? → мне"
+   },
+   {
+    "q": "«Её зовут Нигора» nima degani?",
+    "o": [
+     "Uning ismi Nigora",
+     "Mening ismim Nigora",
+     "Uning ismi Nigora emas",
+     "U Nigorani çaqiryapti"
+    ],
+    "e": "её — uning (ayol)"
+   },
+   {
+    "q": "«Ular bizga yordam berişdi» — rusçasi qanday?",
+    "o": [
+     "Они помогли нам",
+     "Они помогли нас",
+     "Мы помогли им",
+     "Они помогли вам"
+    ],
+    "e": "помочь кому? → нам"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "ru": "Предлоги",
+  "uz": "Predloglar",
+  "tag": "предлоги",
+  "color": "#E0F7FA",
+  "accent": "#006064",
+  "words": [
+   [
+    "📦",
+    "в",
+    "içida"
+   ],
+   [
+    "🔝",
+    "на",
+    "ustida"
+   ],
+   [
+    "⬇️",
+    "под",
+    "ostida"
+   ],
+   [
+    "⬆️",
+    "над",
+    "tepasida"
+   ],
+   [
+    "🔙",
+    "за",
+    "orqasida"
+   ],
+   [
+    "🔜",
+    "перед",
+    "oldida"
+   ],
+   [
+    "↔️",
+    "между",
+    "orasida"
+   ],
+   [
+    "📍",
+    "около",
+    "yonida"
+   ],
+   [
+    "🎯",
+    "к",
+    "...ga (tomon)"
+   ],
+   [
+    "🚪",
+    "из",
+    "...dan (içidan)"
+   ],
+   [
+    "🏁",
+    "до",
+    "...gaça"
+   ],
+   [
+    "🤝",
+    "с",
+    "bilan"
+   ],
+   [
+    "🚫",
+    "без",
+    "...siz"
+   ],
+   [
+    "🔄",
+    "через",
+    "orqali; ...dan keyin"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Кошка сидит под столом» nima degani?",
+    "o": [
+     "Muşuk stol ostida ötiribdi",
+     "Muşuk stol ustida ötiribdi",
+     "Muşuk stol yonida ötiribdi",
+     "Muşuk stol orqasida ötiribdi"
+    ],
+    "e": "под — ostida"
+   },
+   {
+    "q": "«Книга лежит на полке» nima degani?",
+    "o": [
+     "Kitob javonda turibdi",
+     "Kitob javon ostida turibdi",
+     "Kitob sumkada turibdi",
+     "Kitob stol ustida turibdi"
+    ],
+    "e": "на полке — javonda (ustida)"
+   },
+   {
+    "q": "Böş joyni töldiring: «Лампа висит ___ столом» (tepasida)",
+    "o": [
+     "над",
+     "под",
+     "на",
+     "в"
+    ],
+    "e": "над — tepasida, под — ostida"
+   },
+   {
+    "q": "«Аптека между банком и школой» nima degani?",
+    "o": [
+     "Dorixona bank bilan maktab orasida",
+     "Dorixona bank orqasida",
+     "Dorixona maktab içida",
+     "Dorixona bank va maktab qarşisida"
+    ],
+    "e": "между — orasida"
+   },
+   {
+    "q": "«Men döstim bilan keldim» — rusçasi qanday?",
+    "o": [
+     "Я пришёл с другом",
+     "Я пришёл к другу",
+     "Я пришёл от друга",
+     "Я пришёл без друга"
+    ],
+    "e": "с — bilan"
+   },
+   {
+    "q": "«Кофе без сахара» nima degani?",
+    "o": [
+     "Şakarsiz kofe",
+     "Şakarli kofe",
+     "Sutli kofe",
+     "Issiq kofe"
+    ],
+    "e": "без — -siz"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я иду ___ врачу» (şifokorga)",
+    "o": [
+     "к",
+     "в",
+     "на",
+     "у"
+    ],
+    "e": "к + kim: к врачу (şifokorning oldiga)"
+   },
+   {
+    "q": "«Машина стоит перед домом» nima degani?",
+    "o": [
+     "Maşina uy oldida turibdi",
+     "Maşina uy orqasida turibdi",
+     "Maşina uy içida turibdi",
+     "Maşina uy tepasida turibdi"
+    ],
+    "e": "перед — oldida, за — orqasida"
+   },
+   {
+    "q": "«Я приеду через час» nima degani?",
+    "o": [
+     "Bir soatdan keyin kelaman",
+     "Bir soat oldin keldim",
+     "Bir soatgaça kelaman",
+     "Bir soat kutaman"
+    ],
+    "e": "через час — bir soatdan keyin"
+   },
+   {
+    "q": "«Kalitlar sumkada» — rusçasi qanday?",
+    "o": [
+     "Ключи в сумке",
+     "Ключи под сумкой",
+     "Ключи около сумки",
+     "Ключи без сумки"
+    ],
+    "e": "в сумке — sumka içida"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "ru": "Количество",
+  "uz": "Miqdor",
+  "tag": "количество",
+  "color": "#FFF3E0",
+  "accent": "#D84315",
+  "words": [
+   [
+    "📈",
+    "много",
+    "köp"
+   ],
+   [
+    "📉",
+    "мало",
+    "kam"
+   ],
+   [
+    "🔢",
+    "несколько",
+    "bir neçta"
+   ],
+   [
+    "💯",
+    "все",
+    "hamma"
+   ],
+   [
+    "🚫",
+    "ничего",
+    "heç narsa"
+   ],
+   [
+    "👤",
+    "никто",
+    "heç kim"
+   ],
+   [
+    "➕",
+    "больше",
+    "köproq"
+   ],
+   [
+    "➖",
+    "меньше",
+    "kamroq"
+   ],
+   [
+    "🌗",
+    "половина",
+    "yarmi"
+   ],
+   [
+    "🍕",
+    "кусок",
+    "bölak"
+   ],
+   [
+    "🥤",
+    "литр",
+    "litr"
+   ],
+   [
+    "🍬",
+    "штука",
+    "dona"
+   ],
+   [
+    "🧮",
+    "сколько?",
+    "neçta? qança?"
+   ],
+   [
+    "✅",
+    "достаточно",
+    "yetarli"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«У меня много друзей» nima degani?",
+    "o": [
+     "Mening döstlarim köp",
+     "Mening döstlarim kam",
+     "Mening döstim yöq",
+     "Mening bitta döstim bor"
+    ],
+    "e": "много dan keyin: друзей"
+   },
+   {
+    "q": "«В холодильнике ничего нет» nima degani?",
+    "o": [
+     "Muzlatgiçda heç narsa yöq",
+     "Muzlatgiçda hamma narsa bor",
+     "Muzlatgiç yöq",
+     "Muzlatgiçda biroz ovqat bor"
+    ],
+    "e": "ничего нет — heç narsa yöq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Дайте два ___ молока» (litr)",
+    "o": [
+     "литра",
+     "литр",
+     "литров",
+     "литре"
+    ],
+    "e": "2, 3, 4 dan keyin: два литра"
+   },
+   {
+    "q": "«Половина класса заболела» nima degani?",
+    "o": [
+     "Sinfning yarmi kasal bölib qoldi",
+     "Butun sinf kasal bölib qoldi",
+     "Sinfda heç kim kasal emas",
+     "Sinfning yarmi keldi"
+    ],
+    "e": "половина — yarmi"
+   },
+   {
+    "q": "«Bu yetarli, rahmat» — rusçasi qanday?",
+    "o": [
+     "Этого достаточно, спасибо",
+     "Этого мало, спасибо",
+     "Этого не хватает, спасибо",
+     "Этого слишком много, спасибо"
+    ],
+    "e": "достаточно — yetarli"
+   },
+   {
+    "q": "«Сколько стоит одна штука?» nima degani?",
+    "o": [
+     "Bir donasi qança turadi?",
+     "Hammasi qança turadi?",
+     "Neçta dona bor?",
+     "Bir kilosi qança turadi?"
+    ],
+    "e": "штука — dona"
+   },
+   {
+    "q": "Böş joyni töldiring: «В классе пять ___» (qiz bola)",
+    "o": [
+     "девочек",
+     "девочки",
+     "девочка",
+     "девочками"
+    ],
+    "e": "5 dan keyin: пять девочек"
+   },
+   {
+    "q": "«Никто не пришёл» nima degani?",
+    "o": [
+     "Heç kim kelmadi",
+     "Hamma keldi",
+     "Bir neçta kişi keldi",
+     "Köp odam keldi"
+    ],
+    "e": "никто — heç kim"
+   },
+   {
+    "q": "«Iltimos, şakarni kamroq soling» — rusçasi qanday?",
+    "o": [
+     "Положите, пожалуйста, меньше сахара",
+     "Положите, пожалуйста, больше сахара",
+     "Положите, пожалуйста, мало сахар",
+     "Положите, пожалуйста, меньше сахар"
+    ],
+    "e": "меньше — kamroq, сахар → сахара"
+   },
+   {
+    "q": "«Hamma talabalar şu yerda» — rusçasi qanday?",
+    "o": [
+     "Все студенты здесь",
+     "Весь студенты здесь",
+     "Все студенты там",
+     "Несколько студентов здесь"
+    ],
+    "e": "все — hamma (köplik)"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "ru": "Друзья",
+  "uz": "Döstlar",
+  "tag": "друзья",
+  "color": "#E8F5E9",
+  "accent": "#388E3C",
+  "words": [
+   [
+    "👬",
+    "друг",
+    "döst"
+   ],
+   [
+    "👭",
+    "подруга",
+    "dugona"
+   ],
+   [
+    "🤝",
+    "дружить",
+    "döstlaşmoq"
+   ],
+   [
+    "🎉",
+    "вечеринка",
+    "ziyofat"
+   ],
+   [
+    "📱",
+    "переписываться",
+    "yozişmoq"
+   ],
+   [
+    "☎️",
+    "звонить",
+    "qönğiroq qilmoq"
+   ],
+   [
+    "🤗",
+    "обнять",
+    "quçoqlamoq"
+   ],
+   [
+    "🤫",
+    "секрет",
+    "sir"
+   ],
+   [
+    "🤞",
+    "доверять",
+    "işonmoq"
+   ],
+   [
+    "😤",
+    "поссориться",
+    "urişib qolmoq"
+   ],
+   [
+    "🕊",
+    "помириться",
+    "yaraşmoq"
+   ],
+   [
+    "🙌",
+    "помогать",
+    "yordam bermoq"
+   ],
+   [
+    "🌳",
+    "гулять",
+    "sayr qilmoq"
+   ],
+   [
+    "😂",
+    "шутить",
+    "hazillaşmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Он мой лучший друг» nima degani?",
+    "o": [
+     "U mening eng yaqin döstim",
+     "U mening akam",
+     "U mening yangi döstim",
+     "U mening dugonam"
+    ],
+    "e": "лучший — eng yaxşi, eng yaqin"
+   },
+   {
+    "q": "«Мы дружим с детства» nima degani?",
+    "o": [
+     "Biz bolalikdan döstmiz",
+     "Biz yaqinda tanişdik",
+     "Biz maktabda tanişdik",
+     "Biz bolalikda urişgan edik"
+    ],
+    "e": "с детства — bolalikdan"
+   },
+   {
+    "q": "Böş joyni töldiring: «Вчера я встретил ___» (döstimni)",
+    "o": [
+     "друга",
+     "друг",
+     "другу",
+     "другом"
+    ],
+    "e": "встретить кого? → друга"
+   },
+   {
+    "q": "«Можно тебе доверять?» nima degani?",
+    "o": [
+     "Senga işonsam böladimi?",
+     "Senga qönğiroq qilsam böladimi?",
+     "Seni kutsam böladimi?",
+     "Senga yozsam böladimi?"
+    ],
+    "e": "доверять — işonmoq"
+   },
+   {
+    "q": "«Ular urişib qolişdi» — rusçasi qanday?",
+    "o": [
+     "Они поссорились",
+     "Они помирились",
+     "Они подружились",
+     "Они познакомились"
+    ],
+    "e": "поссориться — urişib qolmoq, помириться — yaraşmoq"
+   },
+   {
+    "q": "«Пойдём гулять в парк!» nima degani?",
+    "o": [
+     "Kel, parkka sayrga boraylik!",
+     "Kel, uyda qolaylik!",
+     "Kel, kinoga boraylik!",
+     "Kel, parkdan qaytaylik!"
+    ],
+    "e": "гулять — sayr qilmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я часто звоню ___» (dugonamga)",
+    "o": [
+     "подруге",
+     "подруга",
+     "подругу",
+     "подругой"
+    ],
+    "e": "звонить кому? → подруге"
+   },
+   {
+    "q": "«Это секрет, никому не говори!» nima degani?",
+    "o": [
+     "Bu sir, heç kimga aytma!",
+     "Bu sir, hammaga ayt!",
+     "Bu yangilik, hammaga ayt!",
+     "Bu hazil, heç kimga aytma!"
+    ],
+    "e": "никому — heç kimga"
+   },
+   {
+    "q": "«Спасибо, что ты рядом» nima degani?",
+    "o": [
+     "Yonimda bölganing uçun rahmat",
+     "Kelganing uçun rahmat",
+     "Sovğa uçun rahmat",
+     "Ketganing uçun rahmat"
+    ],
+    "e": "рядом — yonida"
+   },
+   {
+    "q": "«Biz har kuni yozişamiz» — rusçasi qanday?",
+    "o": [
+     "Мы переписываемся каждый день",
+     "Мы переписываемся каждую неделю",
+     "Мы звоним каждый день",
+     "Мы переписывались каждый день"
+    ],
+    "e": "переписываться — yozişmoq"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "ru": "Книги",
+  "uz": "Kitoblar",
+  "tag": "книги",
+  "color": "#EDE7F6",
+  "accent": "#4527A0",
+  "words": [
+   [
+    "📖",
+    "книга",
+    "kitob"
+   ],
+   [
+    "📚",
+    "библиотека",
+    "kutubxona"
+   ],
+   [
+    "✍️",
+    "автор",
+    "muallif"
+   ],
+   [
+    "📄",
+    "страница",
+    "sahifa"
+   ],
+   [
+    "📕",
+    "обложка",
+    "muqova"
+   ],
+   [
+    "📜",
+    "рассказ",
+    "hikoya"
+   ],
+   [
+    "📙",
+    "роман",
+    "roman"
+   ],
+   [
+    "🖋",
+    "стихи",
+    "şe’rlar"
+   ],
+   [
+    "🦸",
+    "герой",
+    "qahramon"
+   ],
+   [
+    "📑",
+    "глава",
+    "bob"
+   ],
+   [
+    "🔖",
+    "закладка",
+    "xatçöp"
+   ],
+   [
+    "📰",
+    "журнал",
+    "jurnal"
+   ],
+   [
+    "👓",
+    "читать",
+    "öqimoq"
+   ],
+   [
+    "🏪",
+    "книжный магазин",
+    "kitob dökoni"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Я люблю читать книги» nima degani?",
+    "o": [
+     "Men kitob öqişni yaxşi köraman",
+     "Men kitob yozişni yaxşi köraman",
+     "Men kitob sotib olişni yaxşi köraman",
+     "Men kitob öqişni yoqtirmayman"
+    ],
+    "e": "читать — öqimoq"
+   },
+   {
+    "q": "«Кто автор этой книги?» nima degani?",
+    "o": [
+     "Bu kitobning muallifi kim?",
+     "Bu kitob qayerda?",
+     "Bu kitob nima haqida?",
+     "Bu kitob qança turadi?"
+    ],
+    "e": "автор — muallif"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я взял книгу в ___» (kutubxonada)",
+    "o": [
+     "библиотеке",
+     "библиотека",
+     "библиотеку",
+     "библиотекой"
+    ],
+    "e": "где? → в библиотеке"
+   },
+   {
+    "q": "«Откройте учебник на странице 25» nima degani?",
+    "o": [
+     "Darslikning 25-sahifasini oçing",
+     "Darslikni 25-sahifada yoping",
+     "Darslikning 25-bobini öqing",
+     "Darslikni 25 daqiqa öqing"
+    ],
+    "e": "страница — sahifa, глава — bob"
+   },
+   {
+    "q": "«Bu kitob juda qiziq» — rusçasi qanday?",
+    "o": [
+     "Эта книга очень интересная",
+     "Этот книга очень интересный",
+     "Эта книга очень скучная",
+     "Эта книга очень интересно"
+    ],
+    "e": "книга — ayol jinsi → эта, интересная"
+   },
+   {
+    "q": "«Главный герой романа — молодой врач» nima degani?",
+    "o": [
+     "Romanning boş qahramoni — yoş şifokor",
+     "Romanning muallifi — yoş şifokor",
+     "Romanning boş qahramoni — keksa şifokor",
+     "Romanning boş qahramoni — yoş öqituvçi"
+    ],
+    "e": "главный герой — boş qahramon"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я читаю ___ Пушкина» (şe’rlarini)",
+    "o": [
+     "стихи",
+     "стихов",
+     "стихами",
+     "стихах"
+    ],
+    "e": "читать что? → стихи"
+   },
+   {
+    "q": "«Сколько глав в этой книге?» nima degani?",
+    "o": [
+     "Bu kitobda neçta bob bor?",
+     "Bu kitobda neçta sahifa bor?",
+     "Bu kitob qança turadi?",
+     "Bu kitobda neçta qahramon bor?"
+    ],
+    "e": "глава — bob"
+   },
+   {
+    "q": "«Не забудь вернуть книгу» nima degani?",
+    "o": [
+     "Kitobni qaytarişni unutma",
+     "Kitobni olişni unutma",
+     "Kitobni öqişni unutma",
+     "Kitobni sotişni unutma"
+    ],
+    "e": "вернуть — qaytarmoq, забыть — unutmoq"
+   },
+   {
+    "q": "«Men hikoya yozyapman» — rusçasi qanday?",
+    "o": [
+     "Я пишу рассказ",
+     "Я читаю рассказ",
+     "Я пишу роман",
+     "Я писал рассказ"
+    ],
+    "e": "писать — yozmoq, рассказ — hikoya"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "ru": "Экзамен",
+  "uz": "Imtihon",
+  "tag": "экзамен",
+  "color": "#E8EAF6",
+  "accent": "#1A237E",
+  "words": [
+   [
+    "📝",
+    "экзамен",
+    "imtihon"
+   ],
+   [
+    "✏️",
+    "тест",
+    "test"
+   ],
+   [
+    "❓",
+    "вопрос",
+    "savol"
+   ],
+   [
+    "✅",
+    "ответ",
+    "javob"
+   ],
+   [
+    "📊",
+    "оценка",
+    "baho"
+   ],
+   [
+    "🏆",
+    "сдать экзамен",
+    "imtihondan ötmoq"
+   ],
+   [
+    "❌",
+    "не сдать",
+    "yiqilmoq"
+   ],
+   [
+    "📚",
+    "готовиться",
+    "tayyorlanmoq"
+   ],
+   [
+    "🧠",
+    "повторять",
+    "takrorlamoq"
+   ],
+   [
+    "⏰",
+    "время вышло",
+    "vaqt tugadi"
+   ],
+   [
+    "🎫",
+    "билет",
+    "imtihon bileti"
+   ],
+   [
+    "😰",
+    "волноваться",
+    "hayajonlanmoq"
+   ],
+   [
+    "👀",
+    "списывать",
+    "köçirmoq"
+   ],
+   [
+    "🎓",
+    "результат",
+    "natija"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Завтра у меня экзамен по математике» nima degani?",
+    "o": [
+     "Ertaga matematikadan imtihonim bor",
+     "Keça matematikadan imtihonim böldi",
+     "Ertaga rus tilidan imtihonim bor",
+     "Ertaga matematika darsi yöq"
+    ],
+    "e": "по математике — matematikadan"
+   },
+   {
+    "q": "«Я сдал экзамен на пятёрку» nima degani?",
+    "o": [
+     "Imtihonni a’loga topşirdim",
+     "Imtihondan yiqildim",
+     "Imtihonni uçga topşirdim",
+     "Imtihonga kelmadim"
+    ],
+    "e": "пятёрка — 5 baho (a’lo)"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я готовлюсь к ___» (imtihonga)",
+    "o": [
+     "экзамену",
+     "экзамен",
+     "экзамена",
+     "экзаменом"
+    ],
+    "e": "готовиться к ... → к экзамену"
+   },
+   {
+    "q": "«Не списывай!» nima degani?",
+    "o": [
+     "Köçirma!",
+     "Gapirma!",
+     "Yozma!",
+     "Kulma!"
+    ],
+    "e": "списывать — köçirmoq"
+   },
+   {
+    "q": "«Savolni tuşunmadim» — rusçasi qanday?",
+    "o": [
+     "Я не понял вопрос",
+     "Я не понял ответ",
+     "Я понял вопрос",
+     "Я не знаю вопрос"
+    ],
+    "e": "понять — tuşunmoq"
+   },
+   {
+    "q": "«Время вышло, сдавайте работы» nima degani?",
+    "o": [
+     "Vaqt tugadi, işlaringizni topşiring",
+     "Vaqt köp, şoşilmang",
+     "Vaqt boşlandi, yozing",
+     "Vaqt tugadi, yana yozing"
+    ],
+    "e": "сдавать — topşirmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Какую ___ ты получил?» (baho)",
+    "o": [
+     "оценку",
+     "оценка",
+     "оценки",
+     "оценкой"
+    ],
+    "e": "получить что? → оценку"
+   },
+   {
+    "q": "«Не волнуйся, всё будет хорошо» nima degani?",
+    "o": [
+     "Hayajonlanma, hammasi yaxşi böladi",
+     "Hayajonlan, hammasi yomon böladi",
+     "Kutma, hammasi yaxşi böladi",
+     "Hayajonlanma, hammasi yaxşi edi"
+    ],
+    "e": "волноваться — hayajonlanmoq"
+   },
+   {
+    "q": "«Результаты будут через неделю» nima degani?",
+    "o": [
+     "Natijalar bir haftadan keyin çiqadi",
+     "Natijalar bir hafta oldin çiqdi",
+     "Natijalar ertaga çiqadi",
+     "Natijalar bir oydan keyin çiqadi"
+    ],
+    "e": "через неделю — bir haftadan keyin"
+   },
+   {
+    "q": "«Men kuniga ikki soat takrorlayman» — rusçasi qanday?",
+    "o": [
+     "Я повторяю два часа в день",
+     "Я повторяю два раза в день",
+     "Я повторял два часа в день",
+     "Я повторяю два часа в неделю"
+    ],
+    "e": "в день — kuniga, раз — marta"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "ru": "Материалы",
+  "uz": "Materiallar",
+  "tag": "материалы",
+  "color": "#F5F5F5",
+  "accent": "#424242",
+  "words": [
+   [
+    "🪵",
+    "дерево",
+    "yoğoç"
+   ],
+   [
+    "🪨",
+    "камень",
+    "toş"
+   ],
+   [
+    "🧱",
+    "кирпич",
+    "ğişt"
+   ],
+   [
+    "🔩",
+    "металл",
+    "metall"
+   ],
+   [
+    "⛓",
+    "железо",
+    "temir"
+   ],
+   [
+    "🥇",
+    "золото",
+    "oltin"
+   ],
+   [
+    "🥈",
+    "серебро",
+    "kumuş"
+   ],
+   [
+    "🍾",
+    "стекло",
+    "şişa"
+   ],
+   [
+    "🧴",
+    "пластик",
+    "plastik"
+   ],
+   [
+    "📄",
+    "бумага",
+    "qoğoz"
+   ],
+   [
+    "🧵",
+    "ткань",
+    "mato"
+   ],
+   [
+    "🐑",
+    "шерсть",
+    "jun"
+   ],
+   [
+    "👜",
+    "кожа",
+    "teri"
+   ],
+   [
+    "🏗",
+    "бетон",
+    "beton"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Стол сделан из дерева» nima degani?",
+    "o": [
+     "Stol yoğoçdan yasalgan",
+     "Stol temirdan yasalgan",
+     "Stol şişadan yasalgan",
+     "Stol toşdan yasalgan"
+    ],
+    "e": "из дерева — yoğoçdan"
+   },
+   {
+    "q": "«Это кольцо из золота» nima degani?",
+    "o": [
+     "Bu uzuk oltindan",
+     "Bu uzuk kumuşdan",
+     "Bu uzuk temirdan",
+     "Bu uzuk plastikdan"
+    ],
+    "e": "золото — oltin, серебро — kumuş"
+   },
+   {
+    "q": "Böş joyni töldiring: «Дом из ___» (ğişt)",
+    "o": [
+     "кирпича",
+     "кирпич",
+     "кирпичом",
+     "кирпиче"
+    ],
+    "e": "из + ...a: из кирпича"
+   },
+   {
+    "q": "«Осторожно, стекло!» nima degani?",
+    "o": [
+     "Ehtiyot böling, şişa!",
+     "Ehtiyot böling, toş!",
+     "Ehtiyot böling, temir!",
+     "Ehtiyot böling, qoğoz!"
+    ],
+    "e": "стекло — şişa"
+   },
+   {
+    "q": "«Bu sviter jundan» — rusçasi qanday?",
+    "o": [
+     "Этот свитер из шерсти",
+     "Этот свитер из кожи",
+     "Этот свитер из шерсть",
+     "Эта свитер из шерсти"
+    ],
+    "e": "из + ...и: из шерсти"
+   },
+   {
+    "q": "«Бумагу и стекло собирают отдельно» nima degani?",
+    "o": [
+     "Qoğoz va şişa alohida yiğiladi",
+     "Qoğoz va şişa birga yiğiladi",
+     "Qoğoz va şişa yondiriladi",
+     "Qoğoz va şişa sotilmaydi"
+    ],
+    "e": "отдельно — alohida"
+   },
+   {
+    "q": "Böş joyni töldiring: «Кольцо сделано из ___» (kumuş)",
+    "o": [
+     "серебра",
+     "серебро",
+     "серебром",
+     "серебре"
+    ],
+    "e": "из + ...a: из серебра"
+   },
+   {
+    "q": "«Сумка из натуральной кожи» nima degani?",
+    "o": [
+     "Tabiiy teridan sumka",
+     "Sun’iy teridan sumka",
+     "Matodan sumka",
+     "Plastikdan sumka"
+    ],
+    "e": "натуральный — tabiiy"
+   },
+   {
+    "q": "«Железо тяжелее дерева» nima degani?",
+    "o": [
+     "Temir yoğoçdan oğirroq",
+     "Yoğoç temirdan oğirroq",
+     "Temir yoğoçdan yengilroq",
+     "Temir yoğoç bilan teng"
+    ],
+    "e": "тяжелее — oğirroq, легче — yengilroq"
+   },
+   {
+    "q": "«Bu ğişt emas, beton» — rusçasi qanday?",
+    "o": [
+     "Это не кирпич, а бетон",
+     "Это кирпич, а не бетон",
+     "Это не бетон, а кирпич",
+     "Это и кирпич, и бетон"
+    ],
+    "e": "не ..., а ... — ... emas, ..."
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "ru": "Деревня",
+  "uz": "Qişloq",
+  "tag": "деревня",
+  "color": "#F1F8E9",
+  "accent": "#33691E",
+  "words": [
+   [
+    "🏡",
+    "деревня",
+    "qişloq"
+   ],
+   [
+    "🐄",
+    "корова",
+    "sigir"
+   ],
+   [
+    "🐑",
+    "овца",
+    "qöy"
+   ],
+   [
+    "🐓",
+    "петух",
+    "xöroz"
+   ],
+   [
+    "🐴",
+    "лошадь",
+    "ot"
+   ],
+   [
+    "🌾",
+    "поле",
+    "dala"
+   ],
+   [
+    "🚜",
+    "трактор",
+    "traktor"
+   ],
+   [
+    "🧑",
+    "фермер",
+    "fermer"
+   ],
+   [
+    "🥛",
+    "молоко",
+    "sut"
+   ],
+   [
+    "🥚",
+    "яйцо",
+    "tuxum"
+   ],
+   [
+    "🍎",
+    "сад",
+    "boğ"
+   ],
+   [
+    "💧",
+    "колодец",
+    "quduq"
+   ],
+   [
+    "🌻",
+    "огород",
+    "tomorqa"
+   ],
+   [
+    "🌅",
+    "рано утром",
+    "erta tongda"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Бабушка живёт в деревне» nima degani?",
+    "o": [
+     "Buvim qişloqda yaşaydi",
+     "Buvim şaharda yaşaydi",
+     "Bobom qişloqda yaşaydi",
+     "Buvim qişloqqa ketdi"
+    ],
+    "e": "в деревне — qişloqda"
+   },
+   {
+    "q": "«Корова даёт молоко» nima degani?",
+    "o": [
+     "Sigir sut beradi",
+     "Sigir tuxum beradi",
+     "Tovuq sut beradi",
+     "Sigir jun beradi"
+    ],
+    "e": "давать — bermoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Летом мы ездим в ___» (qişloqqa)",
+    "o": [
+     "деревню",
+     "деревня",
+     "деревне",
+     "деревней"
+    ],
+    "e": "куда? → в деревню"
+   },
+   {
+    "q": "«Петух кричит рано утром» nima degani?",
+    "o": [
+     "Xöroz erta tongda qiçqiradi",
+     "Xöroz keçqurun qiçqiradi",
+     "Sigir erta tongda möraydi",
+     "Xöroz kunduzi uxlaydi"
+    ],
+    "e": "рано утром — erta tongda"
+   },
+   {
+    "q": "«Dalada traktor işlayapti» — rusçasi qanday?",
+    "o": [
+     "В поле работает трактор",
+     "В поле стоит трактор",
+     "В поле работает фермер",
+     "В поле работают тракторы"
+    ],
+    "e": "работать — işlamoq, поле — dala"
+   },
+   {
+    "q": "«В саду растут яблоки и груши» nima degani?",
+    "o": [
+     "Boğda olma va nok ösadi",
+     "Boğda olma va örik ösadi",
+     "Dalada olma va nok ösadi",
+     "Boğda uzum va nok ösadi"
+    ],
+    "e": "груша — nok, расти — ösmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «У фермера много ___» (qöylar)",
+    "o": [
+     "овец",
+     "овцы",
+     "овца",
+     "овцами"
+    ],
+    "e": "много dan keyin: овец"
+   },
+   {
+    "q": "«Воздух в деревне чистый» nima degani?",
+    "o": [
+     "Qişloqda havo toza",
+     "Qişloqda havo iflos",
+     "Şaharda havo toza",
+     "Qişloqda suv toza"
+    ],
+    "e": "воздух — havo"
+   },
+   {
+    "q": "«Mening bobom fermer» — rusçasi qanday?",
+    "o": [
+     "Мой дедушка — фермер",
+     "Моя дедушка — фермер",
+     "Мой бабушка — фермер",
+     "Мой дедушка — тракторист"
+    ],
+    "e": "дедушка -a bilan tugasa ham erkak → мой"
+   },
+   {
+    "q": "«Мы собираем урожай осенью» nima degani?",
+    "o": [
+     "Biz kuzda hosil yiğamiz",
+     "Biz bahorda hosil yiğamiz",
+     "Biz kuzda uruğ ekamiz",
+     "Biz yozda dam olamiz"
+    ],
+    "e": "урожай — hosil, осенью — kuzda"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "ru": "Игры",
+  "uz": "Öyinlar",
+  "tag": "игры",
+  "color": "#FFF3E0",
+  "accent": "#F4511E",
+  "words": [
+   [
+    "🎮",
+    "видеоигра",
+    "video öyin"
+   ],
+   [
+    "♟️",
+    "шахматы",
+    "şaxmat"
+   ],
+   [
+    "🎲",
+    "кубик",
+    "zar (kubik)"
+   ],
+   [
+    "🃏",
+    "карты",
+    "kartalar"
+   ],
+   [
+    "⚽",
+    "мяч",
+    "töp"
+   ],
+   [
+    "🧩",
+    "пазл",
+    "boşqotirma"
+   ],
+   [
+    "🪁",
+    "воздушный змей",
+    "varrak"
+   ],
+   [
+    "🏆",
+    "выиграть",
+    "yutmoq"
+   ],
+   [
+    "😞",
+    "проиграть",
+    "yutqazmoq"
+   ],
+   [
+    "👣",
+    "ход",
+    "yuriş"
+   ],
+   [
+    "🙈",
+    "прятки",
+    "bekinmaçoq"
+   ],
+   [
+    "🤸",
+    "прыгать",
+    "sakramoq"
+   ],
+   [
+    "📜",
+    "правила",
+    "qoidalar"
+   ],
+   [
+    "👥",
+    "команда",
+    "jamoa"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Давай сыграем в шахматы!» nima degani?",
+    "o": [
+     "Kel, şaxmat öynaymiz!",
+     "Kel, futbol öynaymiz!",
+     "Kel, karta öynaymiz!",
+     "Kel, şaxmatni yiğiştiramiz!"
+    ],
+    "e": "играть в ... → в шахматы"
+   },
+   {
+    "q": "«Чей ход?» nima degani?",
+    "o": [
+     "Kimning yurişi?",
+     "Kim yutdi?",
+     "Kim yutqazdi?",
+     "Qoidasi qanday?"
+    ],
+    "e": "ход — (öyinda) yuriş"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мальчики играют в ___» (futbol)",
+    "o": [
+     "футбол",
+     "футбола",
+     "футболом",
+     "футболе"
+    ],
+    "e": "играть в ... → в футбол"
+   },
+   {
+    "q": "«Наша команда выиграла!» nima degani?",
+    "o": [
+     "Jamoamiz yutdi!",
+     "Jamoamiz yutqazdi!",
+     "Jamoamiz öynamadi!",
+     "Ularning jamoasi yutdi!"
+    ],
+    "e": "выиграть — yutmoq, проиграть — yutqazmoq"
+   },
+   {
+    "q": "«Men öyin qoidalarini bilmayman» — rusçasi qanday?",
+    "o": [
+     "Я не знаю правила игры",
+     "Я знаю правила игры",
+     "Я не знаю правил игру",
+     "Я не играю в игру"
+    ],
+    "e": "правила игры — öyin qoidalari"
+   },
+   {
+    "q": "«Дети играют в прятки» nima degani?",
+    "o": [
+     "Bolalar bekinmaçoq öynayapti",
+     "Bolalar töp öynayapti",
+     "Bolalar şaxmat öynayapti",
+     "Bolalar uxlayapti"
+    ],
+    "e": "прятки — bekinmaçoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он часто играет на ___» (kompyuterda)",
+    "o": [
+     "компьютере",
+     "компьютер",
+     "компьютера",
+     "компьютером"
+    ],
+    "e": "играть на ... → на компьютере"
+   },
+   {
+    "q": "«Брось кубик!» nima degani?",
+    "o": [
+     "Zarni taşla!",
+     "Zarni ol!",
+     "Zarni yaşir!",
+     "Zarni sana!"
+    ],
+    "e": "бросить — taşlamoq"
+   },
+   {
+    "q": "«Мы проиграли со счётом 1:3» nima degani?",
+    "o": [
+     "Biz 1:3 hisobida yutqazdik",
+     "Biz 1:3 hisobida yutdik",
+     "Biz 3:1 hisobida yutdik",
+     "Biz durang öynadik"
+    ],
+    "e": "счёт — hisob"
+   },
+   {
+    "q": "«Bu öyin juda qiziqarli» — rusçasi qanday?",
+    "o": [
+     "Эта игра очень интересная",
+     "Этот игра очень интересный",
+     "Эта игра очень скучная",
+     "Эта игра очень трудная"
+    ],
+    "e": "игра — ayol jinsi → эта, интересная"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "ru": "По телефону",
+  "uz": "Telefonda gaplaşiş",
+  "tag": "телефон",
+  "color": "#E1F5FE",
+  "accent": "#01579B",
+  "words": [
+   [
+    "📞",
+    "алло",
+    "allo"
+   ],
+   [
+    "📱",
+    "позвонить",
+    "qönğiroq qilmoq"
+   ],
+   [
+    "🔔",
+    "звонок",
+    "qönğiroq"
+   ],
+   [
+    "📲",
+    "перезвонить",
+    "qayta qönğiroq qilmoq"
+   ],
+   [
+    "💬",
+    "сообщение",
+    "xabar"
+   ],
+   [
+    "⛔",
+    "занято",
+    "band"
+   ],
+   [
+    "📵",
+    "не отвечает",
+    "javob bermayapti"
+   ],
+   [
+    "🔋",
+    "зарядка",
+    "quvvatlagiç"
+   ],
+   [
+    "🔊",
+    "громче",
+    "balandroq"
+   ],
+   [
+    "📶",
+    "связь",
+    "aloqa"
+   ],
+   [
+    "☎️",
+    "номер",
+    "raqam"
+   ],
+   [
+    "⏸",
+    "подождите минуту",
+    "bir daqiqa kuting"
+   ],
+   [
+    "👋",
+    "до связи",
+    "aloqada bölamiz"
+   ],
+   [
+    "👂",
+    "слышно",
+    "eşitilyapti"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Алло, кто это?» nima degani?",
+    "o": [
+     "Allo, kim bu?",
+     "Allo, qayerdasiz?",
+     "Allo, nima gap?",
+     "Allo, qança?"
+    ],
+    "e": "кто — kim"
+   },
+   {
+    "q": "«Вас плохо слышно» nima degani?",
+    "o": [
+     "Ovozingiz yaxşi eşitilmayapti",
+     "Ovozingiz juda baland",
+     "Sizni yaxşi eşityapman",
+     "Sizni körmayapman"
+    ],
+    "e": "слышно — eşitilyapti"
+   },
+   {
+    "q": "Böş joyni töldiring: «Перезвоните мне через ___» (beş daqiqadan keyin)",
+    "o": [
+     "пять минут",
+     "пять минуты",
+     "пять минута",
+     "пяти минут"
+    ],
+    "e": "5 dan keyin: пять минут"
+   },
+   {
+    "q": "«Он не берёт трубку» nima degani?",
+    "o": [
+     "U telefonni olmayapti",
+     "U telefonni yöqotib qöydi",
+     "U qönğiroq qilyapti",
+     "U telefonni öçirdi"
+    ],
+    "e": "брать трубку — telefonga javob bermoq"
+   },
+   {
+    "q": "«Telefonim öçib qoldi» — rusçasi qanday?",
+    "o": [
+     "Мой телефон выключился",
+     "Мой телефон включился",
+     "Мой телефон сломался",
+     "Мой телефон звонит"
+    ],
+    "e": "выключиться — öçib qolmoq"
+   },
+   {
+    "q": "«Позовите, пожалуйста, Анвара к телефону» nima degani?",
+    "o": [
+     "Iltimos, Anvarni telefonga çaqirib yuboring",
+     "Iltimos, Anvarga telefon sotib oling",
+     "Iltimos, Anvarning raqamini bering",
+     "Iltimos, Anvarga xabar yozing"
+    ],
+    "e": "позвать к телефону — telefonga çaqirmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я напишу тебе ___» (xabar)",
+    "o": [
+     "сообщение",
+     "сообщения",
+     "сообщением",
+     "сообщении"
+    ],
+    "e": "написать что? → сообщение"
+   },
+   {
+    "q": "«Номер занят» nima degani?",
+    "o": [
+     "Raqam band",
+     "Raqam notöğri",
+     "Raqam yöq",
+     "Raqam böş"
+    ],
+    "e": "занят — band"
+   },
+   {
+    "q": "«Говорите громче, пожалуйста» nima degani?",
+    "o": [
+     "Iltimos, balandroq gapiring",
+     "Iltimos, sekinroq gapiring",
+     "Iltimos, tezroq gapiring",
+     "Iltimos, gapirmang"
+    ],
+    "e": "громче — balandroq, тише — pastroq"
+   },
+   {
+    "q": "«Keyinroq qönğiroq qilaman» — rusçasi qanday?",
+    "o": [
+     "Я позвоню позже",
+     "Я позвонил позже",
+     "Я позвоню раньше",
+     "Я позвоню сейчас"
+    ],
+    "e": "позже — keyinroq"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "ru": "Планы",
+  "uz": "Rejalar",
+  "tag": "планы",
+  "color": "#FFF8E1",
+  "accent": "#E65100",
+  "words": [
+   [
+    "🗓",
+    "план",
+    "reja"
+   ],
+   [
+    "🎯",
+    "цель",
+    "maqsad"
+   ],
+   [
+    "🌟",
+    "мечта",
+    "orzu"
+   ],
+   [
+    "⏭",
+    "завтра",
+    "ertaga"
+   ],
+   [
+    "📆",
+    "на следующей неделе",
+    "keyingi haftada"
+   ],
+   [
+    "🎓",
+    "поступить",
+    "öqişga kirmoq"
+   ],
+   [
+    "💼",
+    "найти работу",
+    "iş topmoq"
+   ],
+   [
+    "✈️",
+    "поехать",
+    "jönamoq, bormoq"
+   ],
+   [
+    "🏃",
+    "начать",
+    "boşlamoq"
+   ],
+   [
+    "🏁",
+    "закончить",
+    "tugatmoq"
+   ],
+   [
+    "🤔",
+    "собираться",
+    "niyat qilmoq"
+   ],
+   [
+    "🔭",
+    "будущее",
+    "kelajak"
+   ],
+   [
+    "🙏",
+    "надеяться",
+    "umid qilmoq"
+   ],
+   [
+    "💪",
+    "обязательно",
+    "albatta"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Что ты будешь делать завтра?» nima degani?",
+    "o": [
+     "Ertaga nima qilasan?",
+     "Keça nima qilding?",
+     "Hozir nima qilyapsan?",
+     "Ertaga qayerga borasan?"
+    ],
+    "e": "будешь делать — qilasan (kelasi zamon)"
+   },
+   {
+    "q": "«Я мечтаю стать врачом» nima degani?",
+    "o": [
+     "Şifokor bölişni orzu qilaman",
+     "Men şifokorman",
+     "Şifokorga borişni xohlayman",
+     "Şifokor bölişni xohlamayman"
+    ],
+    "e": "мечтать — orzu qilmoq, стать — bölmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Летом я ___ в Москву» (boraman)",
+    "o": [
+     "поеду",
+     "поехал",
+     "поехать",
+     "поедет"
+    ],
+    "e": "kelasi zamon, я → поеду"
+   },
+   {
+    "q": "«Мы собираемся пожениться» nima degani?",
+    "o": [
+     "Biz turmuş qurmoqçimiz",
+     "Biz ajraşmoqçimiz",
+     "Biz turmuş qurganmiz",
+     "Biz tanişmoqçimiz"
+    ],
+    "e": "собираться — -moqçi bölmoq"
+   },
+   {
+    "q": "«Kelasi yili universitetga kiraman» — rusçasi qanday?",
+    "o": [
+     "В следующем году я поступлю в университет",
+     "В прошлом году я поступил в университет",
+     "В следующем году я окончу университет",
+     "В следующем году я поступлю на университет"
+    ],
+    "e": "поступить в ... — ...ga kirmoq"
+   },
+   {
+    "q": "«Надеюсь, всё получится» nima degani?",
+    "o": [
+     "Umid qilaman, hammasi öxşaydi",
+     "Qörqaman, heç narsa çiqmaydi",
+     "Biliman, hammasi tugadi",
+     "Umid qilaman, hammasi tugaydi"
+    ],
+    "e": "надеяться — umid qilmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я хочу ___ английский язык» (örganmoq)",
+    "o": [
+     "выучить",
+     "выучу",
+     "выучил",
+     "выучи"
+    ],
+    "e": "хочу + infinitiv: хочу выучить"
+   },
+   {
+    "q": "«Какая у тебя цель?» nima degani?",
+    "o": [
+     "Maqsading nima?",
+     "Orzuing nima?",
+     "Kasbing nima?",
+     "Neça yoşdasan?"
+    ],
+    "e": "цель — maqsad, мечта — orzu"
+   },
+   {
+    "q": "«Я обязательно приду» nima degani?",
+    "o": [
+     "Albatta kelaman",
+     "Balki kelaman",
+     "Kelolmayman",
+     "Albatta keldim"
+    ],
+    "e": "обязательно — albatta, может быть — balki"
+   },
+   {
+    "q": "«Ertadan sport bilan şuğullanişni boşlayman» — rusçasi qanday?",
+    "o": [
+     "С завтрашнего дня я начну заниматься спортом",
+     "С завтрашнего дня я закончу заниматься спортом",
+     "Вчера я начал заниматься спортом",
+     "С завтрашнего дня я начну заниматься спорт"
+    ],
+    "e": "заниматься чем? → спортом"
+   }
+  ]
  }
 ]
