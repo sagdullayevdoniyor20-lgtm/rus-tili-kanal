@@ -9,6 +9,8 @@ Har kuni Telegram kanalga özi post qiladi:
 Hozir **60 ta mavzu** tayyor (oziq-ovqat, oila, uy, kiyim, transport...). 60-kundan keyin bot boşidan boşlaydi.
 GitHub Actions'da bepul işlaydi, kompyuter yoqiq turişi şart emas.
 
+**Jadval qanday işlaydi:** GitHub'ning öz jadvali soatlab keçikişi mumkin (dekabrda ertalabki post keçasi çiqqan). Şuning uçun bot Toşkent vaqti bilan 08:00–23:00 oralig'ida har 15 daqiqada işga tuşadi va vaqti kelgan postni özi tanlaydi. Keçasi (23:00–08:00) hech narsa joylanmaydi. Qölda **Run workflow** qilganda `auto` ham şunday işlaydi, `words` / `russia` / `quiz` esa öşa postni darhol joylaydi.
+
 ---
 
 ## Örnatiş

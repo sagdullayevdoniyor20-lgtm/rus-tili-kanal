@@ -3,6 +3,7 @@
 //   node run.js words  → navbatdagi mavzu rasmi + so'zlar ro'yxati (ertalab)
 //   node run.js quiz   → shu mavzu bo'yicha testlar (kechqurun)
 //   node run.js russia → Rossiya haqida rasm (10:00, Wikimedia Commons'dan)
+//   node run.js auto   → Toshkent vaqtiga qarab hozir kerakli postni o'zi tanlaydi (jadval shu bilan ishlaydi)
 //
 // Mavzular: content/topics.json, rasmlar: images/<id>.png
 // Holat (qaysi mavzu navbatda): data.json
@@ -23,9 +24,19 @@ const topics = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "topics.jso
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
+// Toshkent vaqti (UTC+5). RUS_NOW faqat sinov uchun: soxta vaqt berish mumkin.
+function tashkentNow() {
+  const ms = process.env.RUS_NOW ? Date.parse(process.env.RUS_NOW) : Date.now();
+  return new Date(ms + 5 * 3600 * 1000);
+}
 // Toshkent vaqti bo'yicha bugungi sana (YYYY-MM-DD)
 function today() {
-  return new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10);
+  return tashkentNow().toISOString().slice(0, 10);
+}
+// Toshkent vaqti bo'yicha hozirgi daqiqa (kun boshidan): 09:00 → 540
+function minutesNow() {
+  const d = tashkentNow();
+  return d.getUTCHours() * 60 + d.getUTCMinutes();
 }
 
 function loadData() {
@@ -109,13 +120,21 @@ async function postQuiz() {
   if (!data.current) return console.log("Hali birorta mavzu joylanmagan — test yöq.");
   const t = topics.find((x) => x.id === data.current);
 
-  await tg("sendMessage", {
+  // Test yarmida xato bo'lsa, keyingi urinish boshidan emas, to'xtagan joyidan davom etadi
+  // (aks holda savollar kanalda ikki marta chiqardi).
+  const p = data.quizProgress && data.quizProgress.date === today() && data.quizProgress.topic === t.id
+    ? data.quizProgress : { date: today(), topic: t.id, sent: -1 };
+  const belgila = (n) => { p.sent = n; data.quizProgress = p; saveData(); };
+
+  if (p.sent < 0) await tg("sendMessage", {
     chat_id: CHANNEL,
     parse_mode: "HTML",
     text: `📝 <b>Test vaqti!</b>\n\nMavzu №${t.id}: <b>${esc(t.ru.toUpperCase())}</b> — ${esc(t.uz)}\n${t.quiz.length} ta savol. Qani, neçtasiga töğri javob berasiz? 👇`,
   });
 
-  for (let i = 0; i < t.quiz.length; i++) {
+  if (p.sent < 0) belgila(0);
+
+  for (let i = p.sent; i < t.quiz.length; i++) {
     const q = t.quiz[i];
     const mixed = shuffle(q.o, t.id * 100 + i + 7);
     await tg("sendPoll", {
@@ -127,6 +146,7 @@ async function postQuiz() {
       correct_option_id: mixed.findIndex(([, idx]) => idx === 0), // 0-variant — to'g'ri javob
       explanation: q.e ? `💡 ${q.e}`.slice(0, 200) : undefined,
     });
+    belgila(i + 1);
     await sleep(1500);
   }
 
@@ -137,6 +157,7 @@ async function postQuiz() {
   });
 
   data.lastQuizDate = today();
+  delete data.quizProgress;
   saveData();
   console.log(`Mavzu №${t.id} testi joylandi.`);
 }
@@ -146,7 +167,7 @@ const UA = "rus-tili-kanal-bot/1.0 (https://github.com/sagdullayevdoniyor20-lgtm
 const stripHtml = (s) => String(s ?? "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
 
 async function getJson(url) {
-  const res = await fetch(url, { headers: { "User-Agent": UA } });
+  const res = await tarmoqQaytaUrin("Commons", () => fetch(url, { headers: { "User-Agent": UA } }));
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return res.json();
 }
@@ -168,9 +189,18 @@ async function searchCommons(search, top) {
     .slice(0, top);
 }
 
-async function findCommonsImage(query) {
-  let good = await searchCommons(`${query} filetype:bitmap incategory:"Quality_images"`, 5);
-  if (!good.length) good = await searchCommons(`${query} filetype:bitmap`, 3);
+// Commons qidiruvi ba'zan bir zumga bo'sh javob qaytaradi (17-dekabrda shunday bo'lgan,
+// ertasi kuni xuddi shu so'z bilan rasm topildi). Shuning uchun 3 marta urinib ko'ramiz.
+async function findCommonsImage(query, urinishlar = 3) {
+  let good = [];
+  for (let i = 1; i <= urinishlar && !good.length; i++) {
+    if (i > 1) {
+      console.warn(`::warning::Commons'da rasm topilmadi (${query}), ${20 * (i - 1)} soniyadan keyin qayta qidiraman.`);
+      await sleep(20000 * (i - 1));
+    }
+    good = await searchCommons(`${query} filetype:bitmap incategory:"Quality_images"`, 5);
+    if (!good.length) good = await searchCommons(`${query} filetype:bitmap`, 3);
+  }
   if (!good.length) throw new Error(`Commons'da rasm topilmadi: ${query}`);
   const ii = good[Math.floor(Math.random() * good.length)];
   const m = ii.extmetadata || {};
@@ -217,13 +247,32 @@ async function postRussia() {
   console.log(`Rossiya rasmi №${p.id} (${p.ru}), ${(round % p.matnlar.length) + 1}-matn joylandi: ${img.page}`);
 }
 
+// ---------- Avtomatik rejim (jadval bo'yicha) ----------
+// GitHub jadvali (cron) ba'zan soatlab kechikadi: dekabrda ertalabki post kechasi 23:00–05:00
+// da chiqqan, bir kuni test ikki marta chiqib, ertasi kungi test tushib qolgan.
+// Shuning uchun workflow har 15 daqiqada ishga tushadi, bu yerda esa hozir nima
+// joylanishi kerakligi Toshkent vaqti bo'yicha hal qilinadi. Bir ishga tushishda bitta post.
+const VAQT = { boshlanish: 8 * 60, sozlar: 9 * 60, russia: 10 * 60, test: 18 * 60, tugash: 23 * 60 };
+
+async function postAuto() {
+  const m = minutesNow();
+  const soat = `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+  if (m < VAQT.boshlanish || m >= VAQT.tugash) return console.log(`Hozir ${soat} (Toshkent): tunda post joylanmaydi.`);
+  const bugun = today();
+  if (m >= VAQT.sozlar && data.lastWordsDate !== bugun) return postWords();
+  if (m >= VAQT.russia && data.lastRussiaDate !== bugun) return postRussia();
+  // Test faqat bugun mavzu joylangan bo'lsa chiqadi (aks holda kechagi mavzu testi takrorlanardi)
+  if (m >= VAQT.test && data.lastWordsDate === bugun && data.lastQuizDate !== bugun) return postQuiz();
+  console.log(`Hozir ${soat} (Toshkent): joylanadigan post yo'q.`);
+}
+
 (async () => {
   if (process.argv[2] === "russia-test") {
     // Kanalga yubormasdan, faqat rasm topilishini tekshiradi
     const places = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "russia.json"), "utf8"));
     for (const p of places) {
       try {
-        const img = await findCommonsImage(p.q);
+        const img = await findCommonsImage(p.q, 1);
         console.log(`✅ ${p.id}. ${p.ru} → ${img.page}`);
         await sleep(1500);
       } catch (e) {
@@ -237,11 +286,12 @@ async function postRussia() {
     process.exit(1);
   }
   const mode = process.argv[2];
-  if (mode === "words") await postWords();
+  if (mode === "auto") await postAuto();
+  else if (mode === "words") await postWords();
   else if (mode === "quiz") await postQuiz();
   else if (mode === "russia") await postRussia();
   else {
-    console.error("Işlatiş: node run.js words | quiz | russia");
+    console.error("Işlatiş: node run.js auto | words | quiz | russia");
     process.exit(1);
   }
 })().catch((e) => {
