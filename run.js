@@ -189,19 +189,24 @@ async function searchCommons(search, top) {
     .slice(0, top);
 }
 
-// Commons qidiruvi ba'zan bir zumga bo'sh javob qaytaradi (17-dekabrda shunday bo'lgan,
-// ertasi kuni xuddi shu so'z bilan rasm topildi). Shuning uchun 3 marta urinib ko'ramiz.
-async function findCommonsImage(query, urinishlar = 3) {
+// Commons qidiruvi ba'zan bo'sh javob qaytaradi: 17-dekabrda bir martalik, 25–26-dekabrda esa
+// "Olkhon Island Baikal" so'zi bilan ikki kun ketma-ket. Shuning uchun bir nechta so'z bilan
+// (inglizcha, ruscha nom, qisqa variant) va bir necha marta qidiramiz.
+async function findCommonsImage(queries, urinishlar = 2) {
+  const list = [...new Set((Array.isArray(queries) ? queries : [queries]).filter(Boolean))];
   let good = [];
   for (let i = 1; i <= urinishlar && !good.length; i++) {
     if (i > 1) {
-      console.warn(`::warning::Commons'da rasm topilmadi (${query}), ${20 * (i - 1)} soniyadan keyin qayta qidiraman.`);
-      await sleep(20000 * (i - 1));
+      console.warn(`::warning::Commons'da rasm topilmadi (${list.join(" / ")}), 20 soniyadan keyin qayta qidiraman.`);
+      await sleep(20000);
     }
-    good = await searchCommons(`${query} filetype:bitmap incategory:"Quality_images"`, 5);
-    if (!good.length) good = await searchCommons(`${query} filetype:bitmap`, 3);
+    for (const query of list) {
+      good = await searchCommons(`${query} filetype:bitmap incategory:"Quality_images"`, 5);
+      if (!good.length) good = await searchCommons(`${query} filetype:bitmap`, 3);
+      if (good.length) break;
+    }
   }
-  if (!good.length) throw new Error(`Commons'da rasm topilmadi: ${query}`);
+  if (!good.length) throw new Error(`Commons'da rasm topilmadi: ${list.join(" / ")}`);
   const ii = good[Math.floor(Math.random() * good.length)];
   const m = ii.extmetadata || {};
   return {
@@ -212,18 +217,37 @@ async function findCommonsImage(query, urinishlar = 3) {
   };
 }
 
+// Joy uchun qidiruv so'zlari: asosiy so'z, ruscha nom va so'zning birinchi ikki so'zi
+const placeQueries = (p) => [p.q, p.ru, String(p.q || "").split(/\s+/).slice(0, 2).join(" ")];
+
 async function postRussia() {
   if (data.lastRussiaDate === today()) return console.log("Bugungi Rossiya rasmi allaqaçon joylangan.");
   const places = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "russia.json"), "utf8"));
-  const p = places.find((x) => x.id === data.russiaNext) || places[0];
-  // Har bir to'liq aylanishda (hozir 60 kun) boshqa matn: 1-aylanish — 1-matn, 2-si — 2-matn, ...
-  const round = data.russiaRound || 0;
-  const m = p.matnlar[round % p.matnlar.length];
+  const p0 = places.find((x) => x.id === data.russiaNext) || places[0];
 
-  const img = await findCommonsImage(p.q);
+  // Rasm topilmasa, kun bo'sh qolmasin: shu joyni o'tkazib, keyingi joyni olamiz (ko'pi bilan bitta joy o'tkaziladi)
+  let img;
+  let p = p0;
+  for (let k = 0; k < 2; k++) {
+    try {
+      img = await findCommonsImage(placeQueries(p));
+      break;
+    } catch (e) {
+      if (k === 1) throw e;
+      console.warn(`::warning::${e.message}. №${p.id} (${p.ru}) o'tkazib yuborildi, keyingi joy olinadi.`);
+      if (p.id >= places.length) data.russiaRound = (data.russiaRound || 0) + 1;
+      data.russiaNext = p.id >= places.length ? 1 : p.id + 1;
+      saveData();
+      p = places.find((x) => x.id === data.russiaNext) || places[0];
+    }
+  }
   const imgRes = await fetch(img.url, { headers: { "User-Agent": UA } });
   if (!imgRes.ok) throw new Error(`Rasm yuklanmadi: ${imgRes.status}`);
   const bytes = await imgRes.arrayBuffer();
+
+  // Har bir to'liq aylanishda (hozir 60 kun) boshqa matn: 1-aylanish — 1-matn, 2-si — 2-matn, ...
+  const round = data.russiaRound || 0;
+  const m = p.matnlar[round % p.matnlar.length];
 
   const credit = [img.author, img.license].filter(Boolean).join(", ");
   const caption = (
@@ -248,10 +272,10 @@ async function postRussia() {
 }
 
 // ---------- Avtomatik rejim (jadval bo'yicha) ----------
-// GitHub jadvali (cron) ba'zan soatlab kechikadi: dekabrda ertalabki post kechasi 23:00–05:00
-// da chiqqan, bir kuni test ikki marta chiqib, ertasi kungi test tushib qolgan.
-// Shuning uchun workflow har 15 daqiqada ishga tushadi, bu yerda esa hozir nima
-// joylanishi kerakligi Toshkent vaqti bo'yicha hal qilinadi. Bir ishga tushishda bitta post.
+// GitHub jadvali (cron) juda ishonchsiz: har 15 daqiqaga qo'yilgan bo'lsa ham, dekabrda kuniga
+// atigi 3 marta, soatlab kechikib ishga tushgan. Shuning uchun har ishga tushishda vaqti kelgan
+// HAMMA postlar ketma-ket joylanadi: so'zlar → Rossiya rasmi → test. Bittasi xato bersa ham
+// qolganlari joylanadi (avval Rossiya rasmi topilmasa, test ham chiqmay qolardi).
 const VAQT = { boshlanish: 8 * 60, sozlar: 9 * 60, russia: 10 * 60, test: 18 * 60, tugash: 23 * 60 };
 
 async function postAuto() {
@@ -259,11 +283,22 @@ async function postAuto() {
   const soat = `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
   if (m < VAQT.boshlanish || m >= VAQT.tugash) return console.log(`Hozir ${soat} (Toshkent): tunda post joylanmaydi.`);
   const bugun = today();
-  if (m >= VAQT.sozlar && data.lastWordsDate !== bugun) return postWords();
-  if (m >= VAQT.russia && data.lastRussiaDate !== bugun) return postRussia();
+  const xatolar = [];
+  const bajar = async (nomi, fn) => {
+    try {
+      await fn();
+    } catch (e) {
+      console.error(`::error::${nomi}: ${e.message}`);
+      xatolar.push(nomi);
+    }
+  };
+  let ishlandi = false;
+  if (m >= VAQT.sozlar && data.lastWordsDate !== bugun) { ishlandi = true; await bajar("So'zlar", postWords); }
+  if (m >= VAQT.russia && data.lastRussiaDate !== bugun) { ishlandi = true; await bajar("Rossiya rasmi", postRussia); }
   // Test faqat bugun mavzu joylangan bo'lsa chiqadi (aks holda kechagi mavzu testi takrorlanardi)
-  if (m >= VAQT.test && data.lastWordsDate === bugun && data.lastQuizDate !== bugun) return postQuiz();
-  console.log(`Hozir ${soat} (Toshkent): joylanadigan post yo'q.`);
+  if (m >= VAQT.test && data.lastWordsDate === bugun && data.lastQuizDate !== bugun) { ishlandi = true; await bajar("Test", postQuiz); }
+  if (!ishlandi) console.log(`Hozir ${soat} (Toshkent): joylanadigan post yo'q.`);
+  if (xatolar.length) throw new Error(`Joylanmadi: ${xatolar.join(", ")}`);
 }
 
 (async () => {
@@ -272,7 +307,7 @@ async function postAuto() {
     const places = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "russia.json"), "utf8"));
     for (const p of places) {
       try {
-        const img = await findCommonsImage(p.q, 1);
+        const img = await findCommonsImage(placeQueries(p), 1);
         console.log(`✅ ${p.id}. ${p.ru} → ${img.page}`);
         await sleep(1500);
       } catch (e) {
