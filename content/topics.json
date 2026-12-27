@@ -16258,5 +16258,5165 @@
     "e": "заниматься чем? → спортом"
    }
   ]
+ },
+ {
+  "id": 91,
+  "ru": "Сложные чувства",
+  "uz": "Murakkab his-tuyğular",
+  "tag": "сложные чувства",
+  "color": "#E3F2FD",
+  "accent": "#1565C0",
+  "words": [
+   [
+    "😔",
+    "разочарование",
+    "hafsalasi pir böliş"
+   ],
+   [
+    "😰",
+    "тревога",
+    "xavotir, taşviş"
+   ],
+   [
+    "😤",
+    "раздражение",
+    "asabiylaşiş"
+   ],
+   [
+    "🥹",
+    "умиление",
+    "mehri tovlaniş"
+   ],
+   [
+    "😒",
+    "зависть",
+    "hasad"
+   ],
+   [
+    "😳",
+    "смущение",
+    "uyaliş, xijolat"
+   ],
+   [
+    "🙏",
+    "благодарность",
+    "minnatdorlik"
+   ],
+   [
+    "😮",
+    "изумление",
+    "hayrat"
+   ],
+   [
+    "💔",
+    "отчаяние",
+    "umidsizlik"
+   ],
+   [
+    "😌",
+    "облегчение",
+    "yengil tortiş"
+   ],
+   [
+    "🔥",
+    "восторг",
+    "zavq-şavq"
+   ],
+   [
+    "🕰",
+    "тоска",
+    "soğinç, qömsaş"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Он не смог скрыть своё разочарование» nima degani?",
+    "o": [
+     "U hafsalasi pir bölganini yaşira olmadi",
+     "U xursandligini hammaga körsatdi",
+     "U hasad qilayotganini tan oldi",
+     "U minnatdorligini bildirdi"
+    ],
+    "e": "скрыть — yaşirmoq, разочарование — hafsalasi pir böliş"
+   },
+   {
+    "q": "«Я вздохнула с облегчением» nima degani?",
+    "o": [
+     "Men yengil tortib xörsindim",
+     "Men qörquvdan qiçqirib yubordim",
+     "Men xijolatdan qizarib ketdim",
+     "Men çarçab uxlab qoldim"
+    ],
+    "e": "вздохнуть с облегчением — yengil tortmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он покраснел от ___» (xijolat)",
+    "o": [
+     "смущения",
+     "смущение",
+     "смущению",
+     "смущением"
+    ],
+    "e": "от + qaratqiç kelişigi: от смущения"
+   },
+   {
+    "q": "«Yordamingiz uçun minnatdorman» — rusçasi qanday?",
+    "o": [
+     "Я благодарен вам за помощь",
+     "Я завидую вашей помощи",
+     "Я просил вас о помощи",
+     "Я отказался от вашей помощи"
+    ],
+    "e": "благодарен за + tuşum kelişigi"
+   },
+   {
+    "q": "«Её охватила тревога» nima degani?",
+    "o": [
+     "Uni xavotir çulğab oldi",
+     "Uni uyqu bosdi",
+     "U zavqqa töldi",
+     "U tinçlandi"
+    ],
+    "e": "охватить — çulğab olmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Дети были в ___ от подарков» (zavq-şavq)",
+    "o": [
+     "восторге",
+     "восторг",
+     "восторгом",
+     "восторга"
+    ],
+    "e": "быть в восторге от чего-либо — juda zavqlanmoq"
+   },
+   {
+    "q": "«Не поддавайся отчаянию» nima degani?",
+    "o": [
+     "Umidsizlikka tuşma",
+     "Hasad qilma",
+     "Asabiylaşma",
+     "Şoşilma"
+    ],
+    "e": "поддаваться + jönaliş kelişigi: отчаянию"
+   },
+   {
+    "q": "«Зависть мешает дружбе» nima degani?",
+    "o": [
+     "Hasad döstlikka xalaqit beradi",
+     "Tuşkunlik işga xalaqit beradi",
+     "Sevgi döstlikni kuçaytiradi",
+     "Yolğon döstlikni buzadi"
+    ],
+    "e": "зависть — hasad, мешать — xalaqit bermoq"
+   },
+   {
+    "q": "«Men ona yurtimni qömsayapman» — rusçasi qanday?",
+    "o": [
+     "Я тоскую по родине",
+     "Я горжусь родиной",
+     "Я уезжаю с родины",
+     "Я рассказываю о родине"
+    ],
+    "e": "тосковать по + jönaliş: по родине"
+   },
+   {
+    "q": "«Все смотрели на фокусника с изумлением» nima degani?",
+    "o": [
+     "Hamma sehrgarga hayrat bilan qarardi",
+     "Hamma sehrgarga jahl bilan qarardi",
+     "Hamma sehrgardan qörqardi",
+     "Hamma sehrgarni kutardi"
+    ],
+    "e": "с изумлением — hayrat bilan"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "ru": "Черты характера",
+  "uz": "Xarakter xususiyatlari",
+  "tag": "черты характера",
+  "color": "#FCE4EC",
+  "accent": "#AD1457",
+  "words": [
+   [
+    "🧱",
+    "упрямый",
+    "qaysar, öjar"
+   ],
+   [
+    "🎯",
+    "целеустремлённый",
+    "maqsad sari intiluvçan"
+   ],
+   [
+    "🤲",
+    "отзывчивый",
+    "köngilçan, yordamsevar"
+   ],
+   [
+    "🎭",
+    "лицемерный",
+    "ikkiyuzlamaçi"
+   ],
+   [
+    "🧐",
+    "придирчивый",
+    "injiq, ayb qidiruvçi"
+   ],
+   [
+    "🕊",
+    "уравновешенный",
+    "vazmin"
+   ],
+   [
+    "💼",
+    "ответственный",
+    "mas’uliyatli"
+   ],
+   [
+    "🦚",
+    "высокомерный",
+    "kibrli, mağrur"
+   ],
+   [
+    "🫣",
+    "застенчивый",
+    "tortinçoq"
+   ],
+   [
+    "💡",
+    "находчивый",
+    "topqir"
+   ],
+   [
+    "🐢",
+    "рассеянный",
+    "parişonxotir"
+   ],
+   [
+    "💰",
+    "расчётливый",
+    "hisob-kitobli"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Он упрямый и никого не слушает» nima degani?",
+    "o": [
+     "U qaysar va heç kimga quloq solmaydi",
+     "U tortinçoq va heç kim bilan gaplaşmaydi",
+     "U topqir va hammaga yordam beradi",
+     "U vazmin va heç kimni urişmaydi"
+    ],
+    "e": "упрямый — qaysar"
+   },
+   {
+    "q": "«Наша соседка очень отзывчивая» nima degani?",
+    "o": [
+     "Qöşnimiz juda yordamsevar",
+     "Qöşnimiz juda kibrli",
+     "Qöşnimiz juda injiq",
+     "Qöşnimiz juda parişonxotir"
+    ],
+    "e": "отзывчивый — yordamsevar, köngilçan"
+   },
+   {
+    "q": "Böş joyni töldiring: «Она ответственный и ___ человек» (vazmin)",
+    "o": [
+     "уравновешенный",
+     "уравновешенная",
+     "уравновешенное",
+     "уравновешенные"
+    ],
+    "e": "человек — erkak jinsidagi ot, sifat ham şunga moslaşadi"
+   },
+   {
+    "q": "«U şunçalik parişonxotirki, kalitni doim unutadi» — rusçasi qanday?",
+    "o": [
+     "Он такой рассеянный, что всегда забывает ключи",
+     "Он такой застенчивый, что всегда молчит",
+     "Он такой упрямый, что всегда спорит",
+     "Он такой расчётливый, что всегда считает"
+    ],
+    "e": "рассеянный — parişonxotir"
+   },
+   {
+    "q": "«Терпеть не могу лицемерных людей» nima degani?",
+    "o": [
+     "Ikkiyuzlamaçi odamlarni yomon köraman",
+     "Tortinçoq odamlarni yaxşi köraman",
+     "Mas’uliyatli odamlarni hurmat qilaman",
+     "Topqir odamlarga havas qilaman"
+    ],
+    "e": "терпеть не могу — juda yomon köraman"
+   },
+   {
+    "q": "«Начальник придирчив к мелочам» nima degani?",
+    "o": [
+     "Boşliq mayda narsalardan ham ayb qidiradi",
+     "Boşliq mayda narsalarga e’tibor bermaydi",
+     "Boşliq mayda pullarni yiğadi",
+     "Boşliq kiçik xatolarni keçiradi"
+    ],
+    "e": "придирчив к + jönaliş: к мелочам"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он всегда выходит из трудной ситуации благодаря своей ___» (topqirlik)",
+    "o": [
+     "находчивости",
+     "находчивость",
+     "находчивостью",
+     "находчивый"
+    ],
+    "e": "благодаря + jönaliş: благодаря находчивости"
+   },
+   {
+    "q": "«Maqsad sari intiluvçan odam qiyinçilikdan qörqmaydi» — rusçasi qanday?",
+    "o": [
+     "Целеустремлённый человек не боится трудностей",
+     "Застенчивый человек не боится трудностей",
+     "Целеустремлённый человек не видит трудностей",
+     "Высокомерный человек боится трудностей"
+    ],
+    "e": "бояться + qaratqiç: трудностей"
+   },
+   {
+    "q": "«В детстве я был застенчивым» nima degani?",
+    "o": [
+     "Bolaligimda tortinçoq edim",
+     "Bolaligimda qaysar edim",
+     "Bolaligimda şöx edim",
+     "Bolaligimda parişonxotir edim"
+    ],
+    "e": "быть + vosita kelişigi: застенчивым"
+   },
+   {
+    "q": "«Успех сделал его высокомерным» nima degani?",
+    "o": [
+     "Muvaffaqiyat uni kibrli qilib qöydi",
+     "Muvaffaqiyat uni vazmin qildi",
+     "Mağlubiyat uni mas’uliyatli qildi",
+     "Boylik uni saxiy qildi"
+    ],
+    "e": "высокомерный — kibrli"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "ru": "Карьера",
+  "uz": "Karyera",
+  "tag": "карьера",
+  "color": "#FFF3E0",
+  "accent": "#E65100",
+  "words": [
+   [
+    "📈",
+    "повышение",
+    "lavozimda kötariliş"
+   ],
+   [
+    "📉",
+    "увольнение",
+    "işdan böşatiş"
+   ],
+   [
+    "👔",
+    "подчинённый",
+    "qöl ostidagi xodim"
+   ],
+   [
+    "⏰",
+    "сверхурочная работа",
+    "işdan taşqari iş"
+   ],
+   [
+    "🏅",
+    "достижение",
+    "yutuq"
+   ],
+   [
+    "🔁",
+    "сменить профессию",
+    "kasbni almaştirmoq"
+   ],
+   [
+    "🗂",
+    "обязанности",
+    "vazifalar, majburiyatlar"
+   ],
+   [
+    "💸",
+    "надбавка",
+    "ustama haq"
+   ],
+   [
+    "🧠",
+    "опыт работы",
+    "iş tajribasi"
+   ],
+   [
+    "⌛",
+    "испытательный срок",
+    "sinov muddati"
+   ],
+   [
+    "🤝",
+    "наставник",
+    "ustoz, murabbiy"
+   ],
+   [
+    "🚪",
+    "уволиться",
+    "işdan böşamoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Он получил повышение» nima degani?",
+    "o": [
+     "U yuqoriroq lavozimga kötarildi",
+     "U işdan haydaldi",
+     "U ta’tilga çiqdi",
+     "U maoş ololmadi"
+    ],
+    "e": "получить повышение — lavozimda kötarilmoq"
+   },
+   {
+    "q": "«Она решила уволиться по собственному желанию» nima degani?",
+    "o": [
+     "U öz xohişi bilan işdan böşaşga qaror qildi",
+     "Uni boşliq işdan haydadi",
+     "U yangi iş oçişga qaror qildi",
+     "U ta’til olişga qaror qildi"
+    ],
+    "e": "по собственному желанию — öz xohişi bilan"
+   },
+   {
+    "q": "Böş joyni töldiring: «Испытательный срок длится три ___» (oy)",
+    "o": [
+     "месяца",
+     "месяц",
+     "месяцев",
+     "месяцы"
+    ],
+    "e": "3 + birlikdagi qaratqiç: три месяца"
+   },
+   {
+    "q": "«Mening katta iş tajribam bor» — rusçasi qanday?",
+    "o": [
+     "У меня большой опыт работы",
+     "У меня маленький опыт работы",
+     "Я ищу опытного работника",
+     "Я работаю без опыта"
+    ],
+    "e": "опыт работы — iş tajribasi"
+   },
+   {
+    "q": "«За сверхурочную работу платят надбавку» nima degani?",
+    "o": [
+     "Işdan taşqari iş uçun ustama tölanadi",
+     "Sinov muddatida maoş tölanmaydi",
+     "Dam olişda işlaş taqiqlanadi",
+     "Yaxşi iş uçun sovğa beriladi"
+    ],
+    "e": "сверхурочная — işdan taşqari, надбавка — ustama"
+   },
+   {
+    "q": "Böş joyni töldiring: «Директор уважает своих ___» (qöl ostidagilar)",
+    "o": [
+     "подчинённых",
+     "подчинённые",
+     "подчинённым",
+     "подчинёнными"
+    ],
+    "e": "уважать + tuşum: jonli köplikda qaratqiç bilan bir xil"
+   },
+   {
+    "q": "«Что входит в ваши обязанности?» nima degani?",
+    "o": [
+     "Vazifalaringizga nimalar kiradi?",
+     "Maoşingiz qança?",
+     "Qaçon işga keldingiz?",
+     "Işingiz sizga yoqadimi?"
+    ],
+    "e": "входить в обязанности — vazifasiga kirmoq"
+   },
+   {
+    "q": "«U qirq yoşida kasbini almaştirdi» — rusçasi qanday?",
+    "o": [
+     "В сорок лет он сменил профессию",
+     "В сорок лет он ушёл на пенсию",
+     "Сорок лет он работал по профессии",
+     "В сорок лет он получил повышение"
+    ],
+    "e": "сменить — almaştirmoq"
+   },
+   {
+    "q": "«Мой наставник многому меня научил» nima degani?",
+    "o": [
+     "Ustozim menga köp narsa örgatdi",
+     "Ustozim mendan köp narsa söradi",
+     "Men ustozimga köp yordam berdim",
+     "Ustozim meni tez unutdi"
+    ],
+    "e": "научить кого? чему? — kimgadir nimadir örgatmoq"
+   },
+   {
+    "q": "«Причина увольнения неизвестна» nima degani?",
+    "o": [
+     "Işdan böşatiş sababi noma’lum",
+     "Işga oliş şarti aniq",
+     "Kötariliş sababi aniq",
+     "Ustama miqdori noma’lum"
+    ],
+    "e": "увольнение — işdan böşatiş"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "ru": "Собеседование",
+  "uz": "Iş suhbati",
+  "tag": "собеседование",
+  "color": "#E0F7FA",
+  "accent": "#00838F",
+  "words": [
+   [
+    "📄",
+    "резюме",
+    "rezyume"
+   ],
+   [
+    "🙋",
+    "соискатель",
+    "iş izlovçi nomzod"
+   ],
+   [
+    "💬",
+    "проводить собеседование",
+    "suhbat ötkazmoq"
+   ],
+   [
+    "💪",
+    "сильные стороны",
+    "kuçli tomonlar"
+   ],
+   [
+    "🩹",
+    "недостатки",
+    "kamçiliklar"
+   ],
+   [
+    "🎯",
+    "требования",
+    "talablar"
+   ],
+   [
+    "📅",
+    "график работы",
+    "iş jadvali"
+   ],
+   [
+    "💵",
+    "оклад",
+    "belgilangan maoş"
+   ],
+   [
+    "📃",
+    "трудовой договор",
+    "mehnat şartnomasi"
+   ],
+   [
+    "🧩",
+    "навыки",
+    "könikmalar"
+   ],
+   [
+    "🌟",
+    "произвести впечатление",
+    "taassurot qoldirmoq"
+   ],
+   [
+    "📞",
+    "перезвонить",
+    "qayta qönğiroq qilmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Расскажите о своих сильных сторонах» nima degani?",
+    "o": [
+     "Kuçli tomonlaringiz haqida gapirib bering",
+     "Oldingi işingiz haqida gapirib bering",
+     "Oilangiz haqida gapirib bering",
+     "Rejalaringiz haqida yozib bering"
+    ],
+    "e": "о + örin-payt: о сильных сторонах"
+   },
+   {
+    "q": "«Мы вам перезвоним» nima degani?",
+    "o": [
+     "Sizga qayta qönğiroq qilamiz",
+     "Bizga qönğiroq qiling",
+     "Sizga xat yozamiz",
+     "Siz işga qabul qilindingiz"
+    ],
+    "e": "перезвонить кому? — kimgadir qayta qönğiroq qilmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он произвёл хорошее ___ на директора» (taassurot)",
+    "o": [
+     "впечатление",
+     "впечатления",
+     "впечатлением",
+     "впечатлению"
+    ],
+    "e": "произвести впечатление на кого? — taassurot qoldirmoq"
+   },
+   {
+    "q": "«Mehnat şartnomasini imzolaşdan oldin öqib çiqing» — rusçasi qanday?",
+    "o": [
+     "Прочитайте трудовой договор перед подписанием",
+     "Подпишите трудовой договор без чтения",
+     "Потеряли ли вы трудовой договор?",
+     "Напишите резюме перед собеседованием"
+    ],
+    "e": "трудовой договор — mehnat şartnomasi"
+   },
+   {
+    "q": "«Вы соответствуете нашим требованиям» nima degani?",
+    "o": [
+     "Siz talablarimizga mos kelasiz",
+     "Siz talablarimizni bilmaysiz",
+     "Sizning talablaringiz köp",
+     "Siz şartlarimizga rozi emassiz"
+    ],
+    "e": "соответствовать + jönaliş: требованиям"
+   },
+   {
+    "q": "Böş joyni töldiring: «Какими ___ вы обладаете?» (könikmalar)",
+    "o": [
+     "навыками",
+     "навыки",
+     "навыков",
+     "навыкам"
+    ],
+    "e": "обладать + vosita: навыками"
+   },
+   {
+    "q": "«У нас гибкий график работы» nima degani?",
+    "o": [
+     "Bizda iş jadvali moslaşuvçan",
+     "Bizda iş kuni juda uzun",
+     "Bizda dam oliş kuni yöq",
+     "Bizda iş joyi uzoqda"
+    ],
+    "e": "гибкий график — moslaşuvçan jadval"
+   },
+   {
+    "q": "«Nomzod savollarga işonç bilan javob berdi» — rusçasi qanday?",
+    "o": [
+     "Соискатель уверенно отвечал на вопросы",
+     "Соискатель долго думал над вопросами",
+     "Директор уверенно задавал вопросы",
+     "Соискатель не ответил на вопросы"
+    ],
+    "e": "уверенно — işonç bilan"
+   },
+   {
+    "q": "«Оклад зависит от опыта» nima degani?",
+    "o": [
+     "Maoş tajribaga boğliq",
+     "Maoş jadvalga boğliq",
+     "Tajriba yoşga boğliq",
+     "Maoş hammaga bir xil"
+    ],
+    "e": "зависеть от + qaratqiç: от опыта"
+   },
+   {
+    "q": "«У каждого есть свои недостатки» nima degani?",
+    "o": [
+     "Har kimning öz kamçiliklari bor",
+     "Har kimning öz orzusi bor",
+     "Heç kimda kamçilik yöq",
+     "Har kimning öz işi bor"
+    ],
+    "e": "недостаток — kamçilik"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "ru": "Переговоры",
+  "uz": "Muzokaralar",
+  "tag": "переговоры",
+  "color": "#F1F8E9",
+  "accent": "#558B2F",
+  "words": [
+   [
+    "🤝",
+    "договориться",
+    "kelişib olmoq"
+   ],
+   [
+    "📑",
+    "условия",
+    "şartlar"
+   ],
+   [
+    "⚖️",
+    "компромисс",
+    "murosa"
+   ],
+   [
+    "🙅",
+    "отказаться",
+    "rad etmoq"
+   ],
+   [
+    "💡",
+    "предложение",
+    "taklif"
+   ],
+   [
+    "🕒",
+    "отсрочка",
+    "muddatni uzaytiriş"
+   ],
+   [
+    "🧾",
+    "сделка",
+    "bitim"
+   ],
+   [
+    "🗣",
+    "убедить",
+    "işontirmoq"
+   ],
+   [
+    "🏢",
+    "поставщик",
+    "yetkazib beruvçi"
+   ],
+   [
+    "📉",
+    "уступка",
+    "yon beriş, çegirma"
+   ],
+   [
+    "✍️",
+    "подписать",
+    "imzolamoq"
+   ],
+   [
+    "🔐",
+    "гарантия",
+    "kafolat"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Нам удалось договориться о цене» nima degani?",
+    "o": [
+     "Narx haqida kelişib olişga erişdik",
+     "Narx haqida tortişib qoldik",
+     "Narxni söraşni unutdik",
+     "Narxni oşirişga majbur böldik"
+    ],
+    "e": "договориться о чём? — nimadir haqida kelişmoq"
+   },
+   {
+    "q": "«Обе стороны пошли на компромисс» nima degani?",
+    "o": [
+     "Ikkala tomon murosaga keldi",
+     "Ikkala tomon bitimni buzdi",
+     "Bir tomon muzokaradan ketdi",
+     "Ikkala tomon sudga bordi"
+    ],
+    "e": "пойти на компромисс — murosaga kelmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Они отказались от нашего ___» (taklif)",
+    "o": [
+     "предложения",
+     "предложение",
+     "предложению",
+     "предложением"
+    ],
+    "e": "отказаться от + qaratqiç: от предложения"
+   },
+   {
+    "q": "«Biz ularni bitim tuzişga işontirdik» — rusçasi qanday?",
+    "o": [
+     "Мы убедили их заключить сделку",
+     "Мы запретили им заключать сделку",
+     "Они убедили нас отменить сделку",
+     "Мы попросили их забыть о сделке"
+    ],
+    "e": "убедить кого? — kimnidir işontirmoq"
+   },
+   {
+    "q": "«Поставщик просит отсрочку» nima degani?",
+    "o": [
+     "Yetkazib beruvçi muddatni uzaytirişni sörayapti",
+     "Yetkazib beruvçi narxni tuşirdi",
+     "Xaridor çegirma sörayapti",
+     "Yetkazib beruvçi kafolat berdi"
+    ],
+    "e": "отсрочка — muddatni keçiktiriş"
+   },
+   {
+    "q": "Böş joyni töldiring: «Договор вступает в силу после ___» (imzolaş)",
+    "o": [
+     "подписания",
+     "подписание",
+     "подписанию",
+     "подписать"
+    ],
+    "e": "после + qaratqiç: после подписания"
+   },
+   {
+    "q": "«Условия нас не устраивают» nima degani?",
+    "o": [
+     "Şartlar bizga töğri kelmaydi",
+     "Şartlar bizga juda qulay",
+     "Şartlar hali ma’lum emas",
+     "Şartlar özgarmaydi"
+    ],
+    "e": "устраивать — ma’qul bölmoq"
+   },
+   {
+    "q": "«Mahsulotga ikki yillik kafolat beramiz» — rusçasi qanday?",
+    "o": [
+     "Мы даём на товар гарантию два года",
+     "Мы продали товар два года назад",
+     "Мы даём на товар большую скидку",
+     "Мы ждём товар уже два года"
+    ],
+    "e": "гарантия на + tuşum: на товар"
+   },
+   {
+    "q": "«Мы готовы пойти на уступки» nima degani?",
+    "o": [
+     "Biz yon berişga tayyormiz",
+     "Biz ketişga tayyormiz",
+     "Biz kutişga tayyor emasmiz",
+     "Biz sotib olişga tayyormiz"
+    ],
+    "e": "пойти на уступки — yon bermoq"
+   },
+   {
+    "q": "«Сделка сорвалась в последний момент» nima degani?",
+    "o": [
+     "Bitim oxirgi daqiqada buzildi",
+     "Bitim oxirgi daqiqada imzolandi",
+     "Bitim keyingi oyga qoldi",
+     "Bitim juda foydali böldi"
+    ],
+    "e": "сорваться — barbod bölmoq"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "ru": "Личные финансы",
+  "uz": "Şaxsiy moliya",
+  "tag": "личные финансы",
+  "color": "#E8F5E9",
+  "accent": "#2E7D32",
+  "words": [
+   [
+    "📊",
+    "расходы",
+    "xarajatlar"
+   ],
+   [
+    "📥",
+    "доход",
+    "daromad"
+   ],
+   [
+    "🏦",
+    "вклад",
+    "omonat"
+   ],
+   [
+    "📉",
+    "долг",
+    "qarz"
+   ],
+   [
+    "🧮",
+    "проценты",
+    "foizlar"
+   ],
+   [
+    "🐖",
+    "откладывать деньги",
+    "pul yiğib qöymoq"
+   ],
+   [
+    "💳",
+    "рассрочка",
+    "muddatli tölov"
+   ],
+   [
+    "🏠",
+    "ипотека",
+    "ipoteka"
+   ],
+   [
+    "📋",
+    "налог",
+    "soliq"
+   ],
+   [
+    "🚨",
+    "непредвиденный",
+    "kutilmagan"
+   ],
+   [
+    "✂️",
+    "экономить",
+    "tejamoq"
+   ],
+   [
+    "📈",
+    "прибыль",
+    "foyda"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Наши расходы превышают доходы» nima degani?",
+    "o": [
+     "Xarajatlarimiz daromadimizdan köp",
+     "Daromadimiz xarajatdan köp",
+     "Xarajatlarimiz kamaydi",
+     "Daromadimiz ikki baravar oşdi"
+    ],
+    "e": "превышать — oşib ketmoq"
+   },
+   {
+    "q": "«Каждый месяц я откладываю деньги» nima degani?",
+    "o": [
+     "Har oy pul yiğib qöyaman",
+     "Har oy qarz olaman",
+     "Har oy soliq tölayman",
+     "Har kuni pul sarflayman"
+    ],
+    "e": "откладывать — çetga olib qöymoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мы купили холодильник в ___» (muddatli tölov)",
+    "o": [
+     "рассрочку",
+     "рассрочка",
+     "рассрочке",
+     "рассрочки"
+    ],
+    "e": "купить в рассрочку — bölib tölaşga olmoq"
+   },
+   {
+    "q": "«U hamma qarzini qaytardi» — rusçasi qanday?",
+    "o": [
+     "Он вернул все долги",
+     "Он забыл все долги",
+     "Он взял новый долг",
+     "Он простил все долги"
+    ],
+    "e": "вернуть долг — qarzni qaytarmoq"
+   },
+   {
+    "q": "«Непредвиденные расходы бывают у всех» nima degani?",
+    "o": [
+     "Kutilmagan xarajatlar hammada böladi",
+     "Katta daromad hammada bölmaydi",
+     "Kutilmagan foyda kam böladi",
+     "Hamma ham xarajatini yozmaydi"
+    ],
+    "e": "непредвиденный — kutilmagan"
+   },
+   {
+    "q": "Böş joyni töldiring: «Банк платит 20 ___ годовых» (foiz)",
+    "o": [
+     "процентов",
+     "процента",
+     "проценты",
+     "процент"
+    ],
+    "e": "20 + köplikdagi qaratqiç: процентов"
+   },
+   {
+    "q": "«Все граждане обязаны платить налоги» nima degani?",
+    "o": [
+     "Barça fuqarolar soliq tölaşi şart",
+     "Barça fuqarolar omonat oçişi şart",
+     "Fuqarolar soliqdan ozod",
+     "Fuqarolar kredit olişi mumkin"
+    ],
+    "e": "обязан — majbur, şart"
+   },
+   {
+    "q": "«Biz elektrni tejaymiz» — rusçasi qanday?",
+    "o": [
+     "Мы экономим электричество",
+     "Мы включаем электричество",
+     "Мы продаём электричество",
+     "Мы тратим электричество"
+    ],
+    "e": "экономить + tuşum kelişigi"
+   },
+   {
+    "q": "«Прибыль компании выросла вдвое» nima degani?",
+    "o": [
+     "Kompaniya foydasi ikki baravar oşdi",
+     "Kompaniya xarajati ikki baravar kamaydi",
+     "Kompaniya ikkiga bölindi",
+     "Kompaniya qarzi oşdi"
+    ],
+    "e": "вдвое — ikki baravar"
+   },
+   {
+    "q": "«Они выплачивают ипотеку десять лет» nima degani?",
+    "o": [
+     "Ular ipotekani ön yildan beri tölaydi",
+     "Ular ön yil oldin uy sotgan",
+     "Ular ön yilga uy ijaraga olgan",
+     "Ular ipotekani ön kunda uzgan"
+    ],
+    "e": "выплачивать — bölib-bölib tölamoq"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "ru": "Симптомы и лечение",
+  "uz": "Kasallik belgilari",
+  "tag": "симптомы и лечение",
+  "color": "#FFF8E1",
+  "accent": "#EF6C00",
+  "words": [
+   [
+    "🤢",
+    "тошнота",
+    "köngil ayniş"
+   ],
+   [
+    "💫",
+    "головокружение",
+    "boş aylaniş"
+   ],
+   [
+    "💨",
+    "одышка",
+    "nafas qisişi"
+   ],
+   [
+    "🦠",
+    "воспаление",
+    "yalliğlaniş"
+   ],
+   [
+    "🤧",
+    "насморк",
+    "tumov"
+   ],
+   [
+    "🔬",
+    "обследование",
+    "tekşiruv"
+   ],
+   [
+    "💊",
+    "побочный эффект",
+    "nojöya ta’sir"
+   ],
+   [
+    "🩹",
+    "рана",
+    "yara"
+   ],
+   [
+    "⏳",
+    "хронический",
+    "surunkali"
+   ],
+   [
+    "🌱",
+    "выздороветь",
+    "tuzalmoq"
+   ],
+   [
+    "🛡",
+    "иммунитет",
+    "immunitet"
+   ],
+   [
+    "😷",
+    "заразный",
+    "yuqumli"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Меня мучает головокружение» nima degani?",
+    "o": [
+     "Boşim aylanib qiynalyapman",
+     "Tişim oğrib qiynalyapman",
+     "Köpdan beri uxlay olmayapman",
+     "Yöl meni çarçatdi"
+    ],
+    "e": "головокружение — boş aylaniş"
+   },
+   {
+    "q": "«Желаю вам скорее выздороветь» nima degani?",
+    "o": [
+     "Tezroq tuzalib ketişingizni tilayman",
+     "Tezroq qaytib kelişingizni kutaman",
+     "Sizga baxt tilayman",
+     "Kasal bölmasligingizni tilayman"
+    ],
+    "e": "выздороветь — butunlay tuzalmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «У этого лекарства нет побочных ___» (ta’sirlar)",
+    "o": [
+     "эффектов",
+     "эффекты",
+     "эффектам",
+     "эффект"
+    ],
+    "e": "нет + köplikdagi qaratqiç: эффектов"
+   },
+   {
+    "q": "«Bu kasallik yuqumli» — rusçasi qanday?",
+    "o": [
+     "Эта болезнь заразная",
+     "Эта болезнь хроническая",
+     "Эта болезнь редкая",
+     "Эта болезнь лёгкая"
+    ],
+    "e": "заразный — yuqumli"
+   },
+   {
+    "q": "«Врач направил меня на обследование» nima degani?",
+    "o": [
+     "Şifokor meni tekşiruvga yubordi",
+     "Şifokor meni uyga yubordi",
+     "Şifokor menga dori berdi",
+     "Şifokor meni operatsiya qildi"
+    ],
+    "e": "направить на + tuşum: на обследование"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он страдает хроническим ___» (yalliğlaniş)",
+    "o": [
+     "воспалением",
+     "воспаление",
+     "воспаления",
+     "воспалению"
+    ],
+    "e": "страдать + vosita: воспалением"
+   },
+   {
+    "q": "«Рана быстро заживает» nima degani?",
+    "o": [
+     "Yara tez bityapti",
+     "Yara qattiq oğriyapti",
+     "Yara qonayapti",
+     "Yara kattalaşyapti"
+    ],
+    "e": "заживать — (yara) bitmoq"
+   },
+   {
+    "q": "«Tez yursam, nafasim qisadi» — rusçasi qanday?",
+    "o": [
+     "При быстрой ходьбе у меня одышка",
+     "При быстрой ходьбе у меня насморк",
+     "При быстрой езде меня тошнит",
+     "При громкой музыке болит голова"
+    ],
+    "e": "одышка — nafas qisişi"
+   },
+   {
+    "q": "«Витамины укрепляют иммунитет» nima degani?",
+    "o": [
+     "Vitaminlar immunitetni mustahkamlaydi",
+     "Vitaminlar immunitetni pasaytiradi",
+     "Vitaminlar içişga xuş yoqadi",
+     "Vitaminlar tumovni davolamaydi"
+    ],
+    "e": "укреплять — mustahkamlamoq"
+   },
+   {
+    "q": "«От тошноты помогает лимон» nima degani?",
+    "o": [
+     "Köngil aynişiga limon yordam beradi",
+     "Limondan köngil ayniydi",
+     "Limon tumovga zarar",
+     "Limon ovqatni mazali qiladi"
+    ],
+    "e": "от + qaratqiç: от тошноты"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "ru": "Экология",
+  "uz": "Ekologiya",
+  "tag": "экология",
+  "color": "#FBE9E7",
+  "accent": "#BF360C",
+  "words": [
+   [
+    "🏭",
+    "загрязнение",
+    "ifloslaniş"
+   ],
+   [
+    "♻️",
+    "переработка",
+    "qayta işlaş"
+   ],
+   [
+    "🌡",
+    "глобальное потепление",
+    "global isiş"
+   ],
+   [
+    "🗑",
+    "отходы",
+    "çiqindilar"
+   ],
+   [
+    "🌳",
+    "вырубка лесов",
+    "örmonlarni kesiş"
+   ],
+   [
+    "🐼",
+    "исчезающий вид",
+    "yöqolib borayotgan tur"
+   ],
+   [
+    "💧",
+    "нехватка воды",
+    "suv tanqisligi"
+   ],
+   [
+    "☀️",
+    "возобновляемый",
+    "qayta tiklanuvçi"
+   ],
+   [
+    "🏜",
+    "засуха",
+    "qurğoqçilik"
+   ],
+   [
+    "🌍",
+    "окружающая среда",
+    "atrof-muhit"
+   ],
+   [
+    "☠️",
+    "ядовитый",
+    "zaharli"
+   ],
+   [
+    "🌱",
+    "сохранить",
+    "saqlab qolmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Мы должны беречь окружающую среду» nima degani?",
+    "o": [
+     "Atrof-muhitni asraşimiz kerak",
+     "Atrof-muhitni örganişimiz kerak",
+     "Şaharni kengaytirişimiz kerak",
+     "Tabiatga sayohat qilişimiz kerak"
+    ],
+    "e": "беречь + tuşum: окружающую среду"
+   },
+   {
+    "q": "«Завод сбрасывает ядовитые отходы в реку» nima degani?",
+    "o": [
+     "Zavod daryoga zaharli çiqindi taşlayapti",
+     "Zavod daryo suvini tozalayapti",
+     "Zavod çiqindini qayta işlayapti",
+     "Zavod daryo yonida qurilyapti"
+    ],
+    "e": "отходы — çiqindilar"
+   },
+   {
+    "q": "Böş joyni töldiring: «Из-за ___ погиб урожай» (qurğoqçilik)",
+    "o": [
+     "засухи",
+     "засуха",
+     "засуху",
+     "засухой"
+    ],
+    "e": "из-за + qaratqiç: из-за засухи"
+   },
+   {
+    "q": "«Plastikni qayta işlaşga topşiring» — rusçasi qanday?",
+    "o": [
+     "Сдавайте пластик на переработку",
+     "Выбрасывайте пластик в реку",
+     "Покупайте больше пластика",
+     "Не сдавайте пластик в магазин"
+    ],
+    "e": "переработка — qayta işlaş"
+   },
+   {
+    "q": "«Снежный барс — исчезающий вид» nima degani?",
+    "o": [
+     "Qor qoploni yöqolib borayotgan tur",
+     "Qor qoploni eng tez hayvon",
+     "Qor qoploni uy hayvoni",
+     "Qor qoploni yaqinda topilgan tur"
+    ],
+    "e": "исчезать — yöqolmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Солнце — источник ___ энергии» (qayta tiklanuvçi)",
+    "o": [
+     "возобновляемой",
+     "возобновляемая",
+     "возобновляемую",
+     "возобновляемое"
+    ],
+    "e": "источник чего? + qaratqiç: возобновляемой энергии"
+   },
+   {
+    "q": "«Миллионы людей страдают от нехватки воды» nima degani?",
+    "o": [
+     "Millionlab odam suv tanqisligidan qiynaladi",
+     "Millionlab odam sel tufayli köçdi",
+     "Millionlab odam toza suv içadi",
+     "Millionlab odam suvni tejaydi"
+    ],
+    "e": "нехватка — yetişmaslik"
+   },
+   {
+    "q": "«Global isiş muzliklarni eritmoqda» — rusçasi qanday?",
+    "o": [
+     "Глобальное потепление растапливает ледники",
+     "Глобальное потепление увеличивает ледники",
+     "Загрязнение воздуха охлаждает планету",
+     "Туристы изучают ледники"
+    ],
+    "e": "ледник — muzlik"
+   },
+   {
+    "q": "«Вырубка лесов приводит к катастрофе» nima degani?",
+    "o": [
+     "Örmonlarni kesiş falokatga olib keladi",
+     "Örmon ekiş foyda keltiradi",
+     "Örmondagi yonğin öçirildi",
+     "Örmonda sayr qiliş foydali"
+    ],
+    "e": "приводить к + jönaliş: к катастрофе"
+   },
+   {
+    "q": "«Уровень загрязнения воздуха растёт» nima degani?",
+    "o": [
+     "Havo ifloslaniş darajasi oşyapti",
+     "Havo harorati pasayyapti",
+     "Havo namligi oşyapti",
+     "Havo tozalanyapti"
+    ],
+    "e": "уровень — daraja"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "ru": "Новости и СМИ",
+  "uz": "Yangiliklar va OAV",
+  "tag": "новости и сми",
+  "color": "#F3E5F5",
+  "accent": "#6A1B9A",
+  "words": [
+   [
+    "📰",
+    "средства массовой информации",
+    "ommaviy axborot vositalari"
+   ],
+   [
+    "🗞",
+    "заголовок",
+    "sarlavha"
+   ],
+   [
+    "📣",
+    "заявление",
+    "bayonot"
+   ],
+   [
+    "🕵️",
+    "достоверный",
+    "işonçli, haqiqiy"
+   ],
+   [
+    "🤥",
+    "слухи",
+    "miş-mişlar"
+   ],
+   [
+    "🎙",
+    "корреспондент",
+    "muxbir"
+   ],
+   [
+    "📡",
+    "прямой эфир",
+    "jonli efir"
+   ],
+   [
+    "🧾",
+    "источник",
+    "manba"
+   ],
+   [
+    "💥",
+    "происшествие",
+    "hodisa"
+   ],
+   [
+    "❌",
+    "опровергнуть",
+    "rad etmoq (xabarni)"
+   ],
+   [
+    "👁",
+    "очевидец",
+    "guvoh, közi bilan körgan"
+   ],
+   [
+    "📢",
+    "распространять",
+    "tarqatmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Не верьте слухам» nima degani?",
+    "o": [
+     "Miş-mişlarga işonmang",
+     "Yangiliklarni öqimang",
+     "Guvohlarga işonmang",
+     "Reklamaga qaramang"
+    ],
+    "e": "верить + jönaliş: слухам"
+   },
+   {
+    "q": "«Министр опроверг эту информацию» nima degani?",
+    "o": [
+     "Vazir bu ma’lumotni rad etdi",
+     "Vazir bu ma’lumotni tasdiqladi",
+     "Vazir bu ma’lumotni tarqatdi",
+     "Vazir bu ma’lumotni bilmaydi"
+    ],
+    "e": "опровергнуть — notöğri deb rad etmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Президент сделал важное ___» (bayonot)",
+    "o": [
+     "заявление",
+     "заявления",
+     "заявлением",
+     "заявлению"
+    ],
+    "e": "сделать заявление — bayonot bermoq"
+   },
+   {
+    "q": "«Bu xabar işonçli manbadan olingan» — rusçasi qanday?",
+    "o": [
+     "Это сообщение из достоверного источника",
+     "Это сообщение из старой газеты",
+     "Это сообщение для источника",
+     "Это сообщение никто не читал"
+    ],
+    "e": "из + qaratqiç: из источника"
+   },
+   {
+    "q": "«По словам очевидцев, водитель скрылся» nima degani?",
+    "o": [
+     "Guvohlarga köra, haydovçi qoçib ketgan",
+     "Politsiyaga köra, haydovçi topilgan",
+     "Guvohlarga köra, haydovçi yaralangan",
+     "Muxbirga köra, haydovçi aybsiz"
+    ],
+    "e": "по словам — ...ga köra"
+   },
+   {
+    "q": "Böş joyni töldiring: «Матч показывают в прямом ___» (efir)",
+    "o": [
+     "эфире",
+     "эфир",
+     "эфира",
+     "эфиром"
+    ],
+    "e": "в + örin-payt: в прямом эфире"
+   },
+   {
+    "q": "«Он распространяет ложную информацию» nima degani?",
+    "o": [
+     "U yolğon ma’lumot tarqatyapti",
+     "U yolğon ma’lumotni tekşiryapti",
+     "U töğri ma’lumot yiğyapti",
+     "U yolğonni foş qildi"
+    ],
+    "e": "распространять — tarqatmoq, ложный — yolğon"
+   },
+   {
+    "q": "«Sarlavha maqolaning mazmuniga mos emas» — rusçasi qanday?",
+    "o": [
+     "Заголовок не соответствует содержанию статьи",
+     "Заголовок написан после статьи",
+     "Статья не имеет заголовка",
+     "Заголовок длиннее статьи"
+    ],
+    "e": "содержание — mazmun"
+   },
+   {
+    "q": "«Корреспондент ведёт репортаж с места происшествия» nima degani?",
+    "o": [
+     "Muxbir hodisa joyidan reportaj olib boryapti",
+     "Muxbir studiyada suhbat ötkazyapti",
+     "Muxbir hodisa joyiga kelmadi",
+     "Guvoh muxbirga pul berdi"
+    ],
+    "e": "место происшествия — hodisa joyi"
+   },
+   {
+    "q": "«Средства массовой информации влияют на общество» nima degani?",
+    "o": [
+     "OAV jamiyatga ta’sir qiladi",
+     "OAV jamiyatdan pul oladi",
+     "Jamiyat OAVni öqimaydi",
+     "OAV jamiyatni unutdi"
+    ],
+    "e": "влиять на + tuşum: на общество"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "ru": "Закон и право",
+  "uz": "Qonun va huquq",
+  "tag": "закон и право",
+  "color": "#E1F5FE",
+  "accent": "#0277BD",
+  "words": [
+   [
+    "⚖️",
+    "правосудие",
+    "odil sudlov"
+   ],
+   [
+    "🔨",
+    "приговор",
+    "hukm"
+   ],
+   [
+    "🕵️",
+    "подозреваемый",
+    "gumonlanuvçi"
+   ],
+   [
+    "📜",
+    "доказательство",
+    "dalil"
+   ],
+   [
+    "👀",
+    "свидетель",
+    "guvoh"
+   ],
+   [
+    "💼",
+    "адвокат",
+    "advokat"
+   ],
+   [
+    "🚔",
+    "преступление",
+    "jinoyat"
+   ],
+   [
+    "💸",
+    "штраф",
+    "jarima"
+   ],
+   [
+    "🚫",
+    "нарушить закон",
+    "qonunni buzmoq"
+   ],
+   [
+    "🙅",
+    "невиновный",
+    "aybsiz"
+   ],
+   [
+    "🔗",
+    "наказание",
+    "jazo"
+   ],
+   [
+    "🗳",
+    "права человека",
+    "inson huquqlari"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Суд вынес приговор» nima degani?",
+    "o": [
+     "Sud hukm çiqardi",
+     "Sud keçiktirildi",
+     "Sud guvohni çaqirdi",
+     "Sud binosi yopildi"
+    ],
+    "e": "вынести приговор — hukm çiqarmoq"
+   },
+   {
+    "q": "«Подозреваемый не признал свою вину» nima degani?",
+    "o": [
+     "Gumonlanuvçi aybiga iqror bölmadi",
+     "Gumonlanuvçi jarima töladi",
+     "Guvoh sudga kelmadi",
+     "Gumonlanuvçi hammasini aytib berdi"
+    ],
+    "e": "признать вину — aybiga iqror bölmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «У следствия нет ___» (dalillar)",
+    "o": [
+     "доказательств",
+     "доказательства",
+     "доказательствам",
+     "доказательство"
+    ],
+    "e": "нет + köplikdagi qaratqiç: доказательств"
+   },
+   {
+    "q": "«Tezlikni oşirgani uçun unga jarima solişdi» — rusçasi qanday?",
+    "o": [
+     "Его оштрафовали за превышение скорости",
+     "Его наградили за высокую скорость",
+     "Его посадили в быструю машину",
+     "Он заплатил за ремонт машины"
+    ],
+    "e": "оштрафовать за + tuşum"
+   },
+   {
+    "q": "«Каждый имеет право на защиту» nima degani?",
+    "o": [
+     "Har kim himoyalaniş huquqiga ega",
+     "Har kim jazolanişi kerak",
+     "Har kim qonunni biladi",
+     "Har kim advokat böla oladi"
+    ],
+    "e": "иметь право на + tuşum: на защиту"
+   },
+   {
+    "q": "Böş joyni töldiring: «Свидетель рассказал о ___» (jinoyat)",
+    "o": [
+     "преступлении",
+     "преступление",
+     "преступления",
+     "преступлением"
+    ],
+    "e": "о + örin-payt: о преступлении"
+   },
+   {
+    "q": "«Незнание закона не освобождает от наказания» nima degani?",
+    "o": [
+     "Qonunni bilmaslik jazodan ozod qilmaydi",
+     "Qonunni bilgan jazolanmaydi",
+     "Qonun hammaga ham kerak emas",
+     "Jazo faqat ayblilarga beriladi"
+    ],
+    "e": "освобождать от + qaratqiç: от наказания"
+   },
+   {
+    "q": "«Advokat uning aybsizligini isbotladi» — rusçasi qanday?",
+    "o": [
+     "Адвокат доказал, что он невиновен",
+     "Адвокат сказал, что он виновен",
+     "Адвокат отказался его защищать",
+     "Адвокат попросил найти свидетеля"
+    ],
+    "e": "невиновен — aybsiz (qisqa şakl)"
+   },
+   {
+    "q": "«Нарушать права человека недопустимо» nima degani?",
+    "o": [
+     "Inson huquqlarini buzişga yöl qöyib bölmaydi",
+     "Inson huquqlarini örganiş şart emas",
+     "Inson huquqlari hali yozilmagan",
+     "Inson huquqlarini himoya qiliş qiyin"
+    ],
+    "e": "недопустимо — yöl qöyib bölmaydi"
+   },
+   {
+    "q": "«Наказание должно быть справедливым» nima degani?",
+    "o": [
+     "Jazo adolatli bölişi kerak",
+     "Jazo qattiq bölişi kerak",
+     "Jazo tez berilişi kerak",
+     "Jazo bekor qilinişi kerak"
+    ],
+    "e": "справедливый — adolatli"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "ru": "Наука",
+  "uz": "Ilm-fan",
+  "tag": "наука",
+  "color": "#FDEEF4",
+  "accent": "#C2185B",
+  "words": [
+   [
+    "🔬",
+    "исследование",
+    "tadqiqot"
+   ],
+   [
+    "💡",
+    "открытие",
+    "kaşfiyot"
+   ],
+   [
+    "🧪",
+    "опыт",
+    "tajriba"
+   ],
+   [
+    "📐",
+    "гипотеза",
+    "faraz"
+   ],
+   [
+    "🥼",
+    "учёный",
+    "olim"
+   ],
+   [
+    "📊",
+    "вывод",
+    "xulosa"
+   ],
+   [
+    "🧬",
+    "наследственность",
+    "irsiyat"
+   ],
+   [
+    "⚙️",
+    "изобретение",
+    "ixtiro"
+   ],
+   [
+    "🔎",
+    "наблюдение",
+    "kuzatuv"
+   ],
+   [
+    "✅",
+    "доказать",
+    "isbotlamoq"
+   ],
+   [
+    "📚",
+    "научная статья",
+    "ilmiy maqola"
+   ],
+   [
+    "🧲",
+    "притяжение",
+    "tortişiş"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Учёные провели исследование» nima degani?",
+    "o": [
+     "Olimlar tadqiqot ötkazdi",
+     "Olimlar kaşfiyotni yaşirdi",
+     "Olimlar mukofot oldi",
+     "Olimlar yiğiliş ötkazdi"
+    ],
+    "e": "провести исследование — tadqiqot ötkazmoq"
+   },
+   {
+    "q": "«Гипотеза не подтвердилась» nima degani?",
+    "o": [
+     "Faraz tasdiqlanmadi",
+     "Faraz isbotlandi",
+     "Tajriba boşlanmadi",
+     "Xulosa yozilmadi"
+    ],
+    "e": "подтвердиться — tasdiqlanmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он пришёл к неожиданному ___» (xulosa)",
+    "o": [
+     "выводу",
+     "вывод",
+     "вывода",
+     "выводом"
+    ],
+    "e": "прийти к + jönaliş: к выводу"
+   },
+   {
+    "q": "«Bu kaşfiyot dunyoni özgartirdi» — rusçasi qanday?",
+    "o": [
+     "Это открытие изменило мир",
+     "Это изобретение спасло учёного",
+     "Этот мир полон открытий",
+     "Это открытие никому не нужно"
+    ],
+    "e": "открытие — kaşfiyot"
+   },
+   {
+    "q": "«Изобретение колеса — важный шаг в истории» nima degani?",
+    "o": [
+     "Ğildirak ixtirosi tarixdagi muhim qadam",
+     "Ğildirak tarixi hali noma’lum",
+     "Ğildirak yaqinda ixtiro qilingan",
+     "Ğildirak ta’miri muhim iş"
+    ],
+    "e": "изобретение — ixtiro"
+   },
+   {
+    "q": "Böş joyni töldiring: «Земля удерживает Луну силой ___» (tortişiş)",
+    "o": [
+     "притяжения",
+     "притяжение",
+     "притяжению",
+     "притяжением"
+    ],
+    "e": "сила чего? + qaratqiç: притяжения"
+   },
+   {
+    "q": "«Цвет глаз зависит от наследственности» nima degani?",
+    "o": [
+     "Köz rangi irsiyatga boğliq",
+     "Köz rangi yoşga boğliq",
+     "Köz rangi ovqatga boğliq",
+     "Köz rangi yoruğlikka boğliq"
+    ],
+    "e": "зависеть от + qaratqiç"
+   },
+   {
+    "q": "«U ilmiy maqola çop etdi» — rusçasi qanday?",
+    "o": [
+     "Он опубликовал научную статью",
+     "Он прочитал научную статью",
+     "Он потерял научную статью",
+     "Он перевёл научную книгу"
+    ],
+    "e": "опубликовать — çop etmoq"
+   },
+   {
+    "q": "«Это трудно доказать на опыте» nima degani?",
+    "o": [
+     "Buni tajribada isbotlaş qiyin",
+     "Buni tajribasiz tuşuniş oson",
+     "Buni tajribada körsatiş oson",
+     "Buni kitobdan topiş qiyin"
+    ],
+    "e": "доказать — isbotlamoq"
+   },
+   {
+    "q": "«Наблюдения велись целый год» nima degani?",
+    "o": [
+     "Kuzatuvlar butun yil davom etdi",
+     "Kuzatuvlar bir oyda tugadi",
+     "Kuzatuvlar kelasi yil boşlanadi",
+     "Kuzatuvlar natija bermadi"
+    ],
+    "e": "наблюдение — kuzatuv, вестись — olib borilmoq"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "ru": "Образование",
+  "uz": "Ta’lim",
+  "tag": "образование",
+  "color": "#FFF8E1",
+  "accent": "#A1740B",
+  "words": [
+   [
+    "🎓",
+    "высшее образование",
+    "oliy ta’lim"
+   ],
+   [
+    "📝",
+    "поступление",
+    "öqişga kiriş"
+   ],
+   [
+    "💰",
+    "стипендия",
+    "stipendiya"
+   ],
+   [
+    "🧠",
+    "усвоить",
+    "özlaştirmoq"
+   ],
+   [
+    "📖",
+    "самостоятельно",
+    "mustaqil"
+   ],
+   [
+    "📉",
+    "успеваемость",
+    "özlaştiriş darajasi"
+   ],
+   [
+    "🏫",
+    "дистанционное обучение",
+    "masofaviy ta’lim"
+   ],
+   [
+    "🎤",
+    "выступление",
+    "çiqiş, nutq"
+   ],
+   [
+    "📚",
+    "углублённый",
+    "çuqurlaştirilgan"
+   ],
+   [
+    "🧾",
+    "справка",
+    "ma’lumotnoma"
+   ],
+   [
+    "🚷",
+    "прогулять",
+    "dars qoldirmoq"
+   ],
+   [
+    "🔁",
+    "повысить квалификацию",
+    "malaka oşirmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Она получила высшее образование» nima degani?",
+    "o": [
+     "U oliy ta’lim oldi",
+     "U örta maktabni bitirdi",
+     "U öqişga kira olmadi",
+     "U öqituvçi bölib işlaydi"
+    ],
+    "e": "высшее образование — oliy ta’lim"
+   },
+   {
+    "q": "«Он выучил язык самостоятельно» nima degani?",
+    "o": [
+     "U tilni mustaqil örgandi",
+     "U tilni öqituvçidan örgandi",
+     "U tilni tezda unutdi",
+     "U tilni maktabda örgandi"
+    ],
+    "e": "самостоятельно — özi, mustaqil"
+   },
+   {
+    "q": "Böş joyni töldiring: «Ученик хорошо ___ материал» (özlaştirdi)",
+    "o": [
+     "усвоил",
+     "усвоила",
+     "усвоили",
+     "усвоит"
+    ],
+    "e": "ученик — erkak jinsi, ötgan zamon: усвоил"
+   },
+   {
+    "q": "«Dars qoldirişning oqibati yomon böladi» — rusçasi qanday?",
+    "o": [
+     "Прогуливать занятия плохо для учёбы",
+     "Готовиться к занятиям полезно",
+     "Опаздывать на занятия запрещено",
+     "Проводить занятия очень трудно"
+    ],
+    "e": "прогуливать — sababsiz dars qoldirmoq"
+   },
+   {
+    "q": "«Его успеваемость резко снизилась» nima degani?",
+    "o": [
+     "Uning özlaştirişi keskin pasaydi",
+     "Uning özlaştirişi asta oşdi",
+     "Uning baholari özgarmadi",
+     "Uning davomati yaxşilandi"
+    ],
+    "e": "резко — keskin, снизиться — pasaymoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Нужна ___ с места учёбы» (ma’lumotnoma)",
+    "o": [
+     "справка",
+     "справку",
+     "справки",
+     "справкой"
+    ],
+    "e": "нужна + boş kelişik: справка"
+   },
+   {
+    "q": "«Врачи регулярно повышают квалификацию» nima degani?",
+    "o": [
+     "Şifokorlar muntazam malaka oşiradi",
+     "Şifokorlar muntazam ta’til oladi",
+     "Şifokorlar maoş oşirişni söraydi",
+     "Şifokorlar kasbini almaştiradi"
+    ],
+    "e": "регулярно — muntazam"
+   },
+   {
+    "q": "«Uning nutqi hammaga yoqdi» — rusçasi qanday?",
+    "o": [
+     "Его выступление всем понравилось",
+     "Его выступление никто не слушал",
+     "Он всем понравился сразу",
+     "Он выступал очень долго"
+    ],
+    "e": "выступление — nutq, çiqiş"
+   },
+   {
+    "q": "«Школа с углублённым изучением математики» nima degani?",
+    "o": [
+     "Matematika çuqurlaştirib öqitiladigan maktab",
+     "Matematika öqitilmaydigan maktab",
+     "Matematika tögaragi bor maktab",
+     "Matematika öqituvçisi yöq maktab"
+    ],
+    "e": "углублённый — çuqurlaştirilgan"
+   },
+   {
+    "q": "«Дистанционное обучение экономит время» nima degani?",
+    "o": [
+     "Masofaviy ta’lim vaqtni tejaydi",
+     "Masofaviy ta’lim köp vaqt oladi",
+     "Masofaviy ta’lim qimmat turadi",
+     "Masofaviy ta’lim bekor qilindi"
+    ],
+    "e": "экономить — tejamoq"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "ru": "Цифровой мир",
+  "uz": "Raqamli dunyo",
+  "tag": "цифровой мир",
+  "color": "#ECEFF1",
+  "accent": "#455A64",
+  "words": [
+   [
+    "🤖",
+    "искусственный интеллект",
+    "sun’iy intellekt"
+   ],
+   [
+    "🔐",
+    "безопасность",
+    "xavfsizlik"
+   ],
+   [
+    "🕵️",
+    "мошенник",
+    "firibgar"
+   ],
+   [
+    "💾",
+    "данные",
+    "ma’lumotlar"
+   ],
+   [
+    "🔄",
+    "обновление",
+    "yangilaniş"
+   ],
+   [
+    "🐞",
+    "сбой",
+    "nosozlik, uziliş"
+   ],
+   [
+    "🔑",
+    "учётная запись",
+    "hisob (akkaunt)"
+   ],
+   [
+    "💻",
+    "разработчик",
+    "dasturçi, işlab çiquvçi"
+   ],
+   [
+    "📲",
+    "уведомление",
+    "bildirişnoma"
+   ],
+   [
+    "☁️",
+    "хранилище",
+    "saqlaş joyi, ombor"
+   ],
+   [
+    "🧩",
+    "приложение",
+    "ilova"
+   ],
+   [
+    "🚫",
+    "заблокировать",
+    "bloklamoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Мошенники крадут личные данные» nima degani?",
+    "o": [
+     "Firibgarlar şaxsiy ma’lumotlarni öğirlaydi",
+     "Firibgarlar yangi ilova yaratadi",
+     "Dasturçilar ma’lumotlarni himoya qiladi",
+     "Firibgarlar telefon sotadi"
+    ],
+    "e": "красть — öğirlamoq"
+   },
+   {
+    "q": "«Произошёл сбой в системе» nima degani?",
+    "o": [
+     "Tizimda nosozlik yuz berdi",
+     "Tizim yangilandi",
+     "Tizim işga tuşdi",
+     "Tizimga yangi odam kirdi"
+    ],
+    "e": "сбой — nosozlik"
+   },
+   {
+    "q": "Böş joyni töldiring: «Вход в учётную ___» (hisob)",
+    "o": [
+     "запись",
+     "записи",
+     "записью",
+     "записей"
+    ],
+    "e": "вход в + tuşum: в запись"
+   },
+   {
+    "q": "«Sun’iy intellekt kundalik hayotimizga kirib keldi» — rusçasi qanday?",
+    "o": [
+     "Искусственный интеллект вошёл в нашу жизнь",
+     "Искусственный интеллект испортил нашу жизнь",
+     "Искусственный интеллект ушёл из моды",
+     "Искусственные цветы украсили наш дом"
+    ],
+    "e": "искусственный — sun’iy"
+   },
+   {
+    "q": "«Отключите уведомления» nima degani?",
+    "o": [
+     "Bildirişnomalarni öçirib qöying",
+     "Bildirişnomalarni yoqing",
+     "Yangilanişlarni yuklang",
+     "Ilovani öçirib taşlang"
+    ],
+    "e": "отключить — öçirmoq, uzmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Разработчик выпустил ___» (yangilaniş)",
+    "o": [
+     "обновление",
+     "обновления",
+     "обновлением",
+     "обновлению"
+    ],
+    "e": "выпустить + tuşum: обновление"
+   },
+   {
+    "q": "«Мою карту заблокировали» nima degani?",
+    "o": [
+     "Kartamni bloklab qöyişdi",
+     "Kartamni almaştirib berişdi",
+     "Kartamni yöqotib qöydim",
+     "Kartamga pul tuşdi"
+    ],
+    "e": "заблокировать — bloklamoq"
+   },
+   {
+    "q": "«Internetda xavfsizlik haqida unutmang» — rusçasi qanday?",
+    "o": [
+     "Не забывайте о безопасности в интернете",
+     "Не пользуйтесь интернетом ночью",
+     "Не забывайте платить за интернет",
+     "Не ищите безопасность в интернете"
+    ],
+    "e": "о + örin-payt: о безопасности"
+   },
+   {
+    "q": "«В хранилище не осталось места» nima degani?",
+    "o": [
+     "Omborda (xotirada) joy qolmadi",
+     "Omborda yangi fayl paydo böldi",
+     "Omborga kirib bölmayapti",
+     "Ombor hajmi oşirildi"
+    ],
+    "e": "хранилище — fayl saqlanadigan joy"
+   },
+   {
+    "q": "«Приложение запрашивает доступ к камере» nima degani?",
+    "o": [
+     "Ilova kameraga ruxsat sörayapti",
+     "Ilova kamerani buzib qöydi",
+     "Ilovada kamera yöq",
+     "Ilova kamerani öçirdi"
+    ],
+    "e": "доступ к + jönaliş: к камере"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "ru": "Глаголы речи",
+  "uz": "Nutq fe’llari",
+  "tag": "глаголы речи",
+  "color": "#FFFDE7",
+  "accent": "#B26A00",
+  "words": [
+   [
+    "🗣",
+    "утверждать",
+    "ta’kidlamoq, da’vo qilmoq"
+   ],
+   [
+    "🤫",
+    "шептать",
+    "şivirlamoq"
+   ],
+   [
+    "📢",
+    "объявить",
+    "e’lon qilmoq"
+   ],
+   [
+    "🙊",
+    "промолчать",
+    "indamay qolmoq"
+   ],
+   [
+    "🤔",
+    "уточнить",
+    "aniqlaştirmoq"
+   ],
+   [
+    "😠",
+    "возражать",
+    "e’tiroz bildirmoq"
+   ],
+   [
+    "🙏",
+    "умолять",
+    "yolvormoq"
+   ],
+   [
+    "💬",
+    "упомянуть",
+    "eslatib ötmoq"
+   ],
+   [
+    "🤥",
+    "солгать",
+    "yolğon gapirmoq"
+   ],
+   [
+    "🎁",
+    "пообещать",
+    "va’da bermoq"
+   ],
+   [
+    "⚠️",
+    "предупредить",
+    "ogohlantirmoq"
+   ],
+   [
+    "😏",
+    "намекнуть",
+    "şama qilmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Он утверждает, что ничего не знает» nima degani?",
+    "o": [
+     "U heç narsa bilmasligini ta’kidlayapti",
+     "U hammasini bilişini aytdi",
+     "U heç narsa söramayapti",
+     "U heç kimni tanimasligini yaşirdi"
+    ],
+    "e": "утверждать — ta’kidlamoq"
+   },
+   {
+    "q": "«Позвольте уточнить один вопрос» nima degani?",
+    "o": [
+     "Bir savolni aniqlaştirişga ruxsat bering",
+     "Bir savolga javob bering",
+     "Bir savolni unutdim",
+     "Bir savol berilmadi"
+    ],
+    "e": "уточнить — aniqlaştirmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я вас ___, но вы не слушали» (ogohlantirgan edim)",
+    "o": [
+     "предупреждал",
+     "предупредит",
+     "предупреждать",
+     "предупреждаю"
+    ],
+    "e": "ötgan zamon: предупреждал"
+   },
+   {
+    "q": "«Heç kim e’tiroz bildirmadi» — rusçasi qanday?",
+    "o": [
+     "Никто не возражал",
+     "Никто не пришёл",
+     "Никто не спрашивал",
+     "Все возражали"
+    ],
+    "e": "возражать — e’tiroz bildirmoq"
+   },
+   {
+    "q": "«Она намекнула на свой день рождения» nima degani?",
+    "o": [
+     "U tuğilgan kuniga şama qildi",
+     "U tuğilgan kunini nişonladi",
+     "U tuğilgan kunini unutdi",
+     "U tuğilgan kuniga taklif qildi"
+    ],
+    "e": "намекнуть на + tuşum"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он пообещал ___ вовремя» (kelişga)",
+    "o": [
+     "прийти",
+     "пришёл",
+     "придёт",
+     "приходит"
+    ],
+    "e": "пообещать + infinitiv: прийти"
+   },
+   {
+    "q": "«Я решил промолчать» nima degani?",
+    "o": [
+     "Indamay qolişga qaror qildim",
+     "Hammasini aytişga qaror qildim",
+     "Baland gapirişga qaror qildim",
+     "Kutib turişga qaror qildim"
+    ],
+    "e": "промолчать — indamay qolmoq"
+   },
+   {
+    "q": "«U ismingizni eslatib ötdi» — rusçasi qanday?",
+    "o": [
+     "Он упомянул ваше имя",
+     "Он забыл ваше имя",
+     "Он написал ваше имя",
+     "Он сменил своё имя"
+    ],
+    "e": "упомянуть — tilga olmoq"
+   },
+   {
+    "q": "«Дети умоляли отца остаться» nima degani?",
+    "o": [
+     "Bolalar otasiga qolişini yolvordi",
+     "Bolalar otasini kutib oldi",
+     "Bolalar otasidan qörqdi",
+     "Bolalar otasi bilan ketdi"
+    ],
+    "e": "умолять кого? — kimgadir yolvormoq"
+   },
+   {
+    "q": "«Результаты объявят завтра» nima degani?",
+    "o": [
+     "Natijalar ertaga e’lon qilinadi",
+     "Natijalar keça e’lon qilindi",
+     "Natijalar ertaga tekşiriladi",
+     "Natijalar sir saqlanadi"
+    ],
+    "e": "объявить — e’lon qilmoq"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "ru": "Глаголы мышления",
+  "uz": "Fikrlaş fe’llari",
+  "tag": "глаголы мышления",
+  "color": "#FFEBEE",
+  "accent": "#C62828",
+  "words": [
+   [
+    "🤔",
+    "размышлять",
+    "mulohaza yuritmoq"
+   ],
+   [
+    "💭",
+    "воображать",
+    "tasavvur qilmoq"
+   ],
+   [
+    "🧐",
+    "сомневаться",
+    "şubhalanmoq"
+   ],
+   [
+    "🔍",
+    "сравнивать",
+    "taqqoslamoq"
+   ],
+   [
+    "🧠",
+    "запомнить",
+    "eslab qolmoq"
+   ],
+   [
+    "💡",
+    "догадаться",
+    "fahmlab qolmoq"
+   ],
+   [
+    "📌",
+    "учитывать",
+    "hisobga olmoq"
+   ],
+   [
+    "🔮",
+    "предполагать",
+    "taxmin qilmoq"
+   ],
+   [
+    "❗",
+    "осознать",
+    "anglab yetmoq"
+   ],
+   [
+    "📊",
+    "оценивать",
+    "baholamoq"
+   ],
+   [
+    "🙃",
+    "ошибаться",
+    "adaşmoq"
+   ],
+   [
+    "🎯",
+    "сосредоточиться",
+    "diqqatni jamlamoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Я сомневаюсь в его словах» nima degani?",
+    "o": [
+     "Uning gaplariga şubha qilaman",
+     "Uning gaplarini eslayman",
+     "Uning gaplariga işonaman",
+     "Uning gaplarini tuşunmayman"
+    ],
+    "e": "сомневаться в + örin-payt: в словах"
+   },
+   {
+    "q": "«Он сразу догадался, кто звонил» nima degani?",
+    "o": [
+     "U kim qönğiroq qilganini darrov fahmladi",
+     "U kim qönğiroq qilganini söradi",
+     "U darrov qönğiroq qildi",
+     "U kim kelganini bilmadi"
+    ],
+    "e": "догадаться — fahmlamoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Надо ___ погоду» (hisobga oliş)",
+    "o": [
+     "учитывать",
+     "учитывает",
+     "учитывал",
+     "учитывая"
+    ],
+    "e": "надо + infinitiv: учитывать"
+   },
+   {
+    "q": "«Işga diqqatimni jamlay olmayapman» — rusçasi qanday?",
+    "o": [
+     "Я не могу сосредоточиться на работе",
+     "Я не могу найти работу",
+     "Я не хочу думать о работе",
+     "Я не могу опоздать на работу"
+    ],
+    "e": "сосредоточиться на + örin-payt"
+   },
+   {
+    "q": "«Он осознал свою ошибку» nima degani?",
+    "o": [
+     "U xatosini anglab yetdi",
+     "U xatosini yaşirdi",
+     "U xatoni takrorladi",
+     "U xatoni topa olmadi"
+    ],
+    "e": "осознать — anglab yetmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Не сравнивай себя с ___» (boşqalar)",
+    "o": [
+     "другими",
+     "другие",
+     "других",
+     "другим"
+    ],
+    "e": "сравнивать с + vosita: с другими"
+   },
+   {
+    "q": "«Вы глубоко ошибаетесь» nima degani?",
+    "o": [
+     "Siz qattiq adaşyapsiz",
+     "Siz juda haqsiz",
+     "Siz çuqur öylayapsiz",
+     "Siz ortiqça xavotir olyapsiz"
+    ],
+    "e": "глубоко ошибаться — qattiq adaşmoq"
+   },
+   {
+    "q": "«Taxmin qilamanki, u keçikadi» — rusçasi qanday?",
+    "o": [
+     "Я предполагаю, что он опоздает",
+     "Я уверен, что он не придёт",
+     "Я помню, что он опоздал",
+     "Я просил его не опаздывать"
+    ],
+    "e": "предполагать — taxmin qilmoq"
+   },
+   {
+    "q": "«Трудно вообразить жизнь без воды» nima degani?",
+    "o": [
+     "Suvsiz hayotni tasavvur qiliş qiyin",
+     "Suvsiz yaşaş juda qimmat",
+     "Suvni tejaş qiyin",
+     "Suv haqida öylaş qiyin"
+    ],
+    "e": "вообразить — tasavvur qilmoq"
+   },
+   {
+    "q": "«Учитель оценивает знания учеников» nima degani?",
+    "o": [
+     "Öqituvçi öquvçilar bilimini baholaydi",
+     "Öqituvçi öquvçilarga bilim beradi",
+     "Öquvçilar öqituvçini baholaydi",
+     "Öqituvçi öquvçilarni maqtaydi"
+    ],
+    "e": "оценивать — baholamoq"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "ru": "Глаголы с приставками",
+  "uz": "Old qöşimçali fe’llar",
+  "tag": "глаголы с приставками",
+  "color": "#EFEBE9",
+  "accent": "#5D4037",
+  "words": [
+   [
+    "🚪",
+    "выйти",
+    "çiqmoq"
+   ],
+   [
+    "🔑",
+    "войти",
+    "kirmoq"
+   ],
+   [
+    "🌉",
+    "перейти",
+    "kesib ötmoq"
+   ],
+   [
+    "🏠",
+    "зайти",
+    "kirib ötmoq"
+   ],
+   [
+    "👣",
+    "подойти",
+    "yaqinlaşmoq"
+   ],
+   [
+    "↩️",
+    "отойти",
+    "nari ketmoq"
+   ],
+   [
+    "🏁",
+    "дойти",
+    "yetib bormoq"
+   ],
+   [
+    "🔄",
+    "обойти",
+    "aylanib ötmoq"
+   ],
+   [
+    "⬇️",
+    "сойти",
+    "tuşmoq"
+   ],
+   [
+    "🛤",
+    "пройти",
+    "(yonidan) ötmoq"
+   ],
+   [
+    "🤝",
+    "разойтись",
+    "tarqalmoq"
+   ],
+   [
+    "👥",
+    "сойтись",
+    "bir joyga yiğilmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«По дороге я зашёл в аптеку» nima degani?",
+    "o": [
+     "Yöl-yölakay dorixonaga kirib ötdim",
+     "Yölda dorixona yonidan ötdim",
+     "Yölda dorixonani qidirdim",
+     "Dorixonadan uyga qaytdim"
+    ],
+    "e": "зайти — yöl-yölakay kirib ötmoq"
+   },
+   {
+    "q": "«Отойдите от окна» nima degani?",
+    "o": [
+     "Derazadan nari turing",
+     "Derazaga yaqinlaşing",
+     "Derazani yoping",
+     "Derazadan qarang"
+    ],
+    "e": "от- — uzoqlaşiş: отойти от чего?"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он ___ ко мне и поздоровался» (yaqinlaşdi)",
+    "o": [
+     "подошёл",
+     "отошёл",
+     "вышел",
+     "обошёл"
+    ],
+    "e": "под- + к кому? — yaqinlaşiş"
+   },
+   {
+    "q": "«Köçani ehtiyot bölib kesib öting» — rusçasi qanday?",
+    "o": [
+     "Осторожно перейдите улицу",
+     "Осторожно обойдите улицу",
+     "Быстро дойдите до улицы",
+     "Осторожно выйдите из дома"
+    ],
+    "e": "пере- — bir tomondan ikkinçisiga ötiş"
+   },
+   {
+    "q": "«Гости разошлись поздно» nima degani?",
+    "o": [
+     "Mehmonlar keç tarqaldi",
+     "Mehmonlar keç yiğildi",
+     "Mehmonlar keç uxladi",
+     "Mehmonlar keçikib keldi"
+    ],
+    "e": "раз- + -сь — har tomonga tarqaliş"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мы ___ до метро за пять минут» (yetib bordik)",
+    "o": [
+     "дошли",
+     "вошли",
+     "обошли",
+     "сошли"
+    ],
+    "e": "до- + до чего? — manzilga yetiş"
+   },
+   {
+    "q": "«Обойдите лужу» nima degani?",
+    "o": [
+     "Kölmakni aylanib öting",
+     "Kölmakdan sakrang",
+     "Kölmakka tuşing",
+     "Kölmakni quriting"
+    ],
+    "e": "об- — atrofidan aylaniş"
+   },
+   {
+    "q": "«U xonadan indamay çiqib ketdi» — rusçasi qanday?",
+    "o": [
+     "Он молча вышел из комнаты",
+     "Он молча вошёл в комнату",
+     "Он молча сидел в комнате",
+     "Он громко прошёл по комнате"
+    ],
+    "e": "вы- + из чего? — içkaridan çiqiş"
+   },
+   {
+    "q": "«Она прошла мимо и не заметила меня» nima degani?",
+    "o": [
+     "U yonimdan ötib ketdi va meni payqamadi",
+     "U yonimga keldi va salom berdi",
+     "U meni kördi va töxtadi",
+     "U yonimda ötirdi va gapirmadi"
+    ],
+    "e": "пройти мимо — yonidan ötib ketmoq"
+   },
+   {
+    "q": "«Пассажиры сошли с поезда» nima degani?",
+    "o": [
+     "Yölovçilar poyezddan tuşdi",
+     "Yölovçilar poyezdga çiqdi",
+     "Yölovçilar poyezdni kutdi",
+     "Yölovçilar poyezdga keçikdi"
+    ],
+    "e": "сойти с + qaratqiç: с поезда"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "ru": "Конфликт и примирение",
+  "uz": "Janjal va yaraşiş",
+  "tag": "конфликт и примирение",
+  "color": "#FFF0F0",
+  "accent": "#B71C1C",
+  "words": [
+   [
+    "😠",
+    "ссора",
+    "janjal, urişiş"
+   ],
+   [
+    "🕊",
+    "помириться",
+    "yaraşmoq"
+   ],
+   [
+    "🗯",
+    "упрёк",
+    "ta’na"
+   ],
+   [
+    "🙇",
+    "извиниться",
+    "uzr söramoq"
+   ],
+   [
+    "💢",
+    "обидеться",
+    "xafa bölmoq"
+   ],
+   [
+    "🧊",
+    "недоразумение",
+    "tuşunmovçilik"
+   ],
+   [
+    "🤐",
+    "сдержаться",
+    "özini tutmoq"
+   ],
+   [
+    "⚔️",
+    "спорить",
+    "bahslaşmoq"
+   ],
+   [
+    "🫂",
+    "простить",
+    "keçirmoq"
+   ],
+   [
+    "👂",
+    "выслушать",
+    "oxirigaça tinglamoq"
+   ],
+   [
+    "🎯",
+    "виноватый",
+    "aybdor"
+   ],
+   [
+    "🧯",
+    "успокоить",
+    "tinçlantirmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Ссора началась из-за пустяка» nima degani?",
+    "o": [
+     "Janjal arzimagan narsadan boşlandi",
+     "Janjal pul sababli boşlandi",
+     "Janjal tezda tugadi",
+     "Janjal eşitilmadi"
+    ],
+    "e": "пустяк — arzimagan narsa"
+   },
+   {
+    "q": "«Это просто недоразумение» nima degani?",
+    "o": [
+     "Bu şunçaki tuşunmovçilik",
+     "Bu şunçaki hazil",
+     "Bu katta jinoyat",
+     "Bu oddiy yolğon"
+    ],
+    "e": "недоразумение — tuşunmovçilik"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он обиделся на мои ___» (sözlar)",
+    "o": [
+     "слова",
+     "слов",
+     "словам",
+     "словами"
+    ],
+    "e": "обидеться на + tuşum: на слова"
+   },
+   {
+    "q": "«Ular uzoq vaqtdan keyin yaraşişdi» — rusçasi qanday?",
+    "o": [
+     "Они помирились спустя долгое время",
+     "Они поссорились спустя долгое время",
+     "Они долго искали друг друга",
+     "Они недолго спорили"
+    ],
+    "e": "спустя — ...dan keyin"
+   },
+   {
+    "q": "«Выслушай меня до конца» nima degani?",
+    "o": [
+     "Meni oxirigaça eşit",
+     "Meni oxirida çaqir",
+     "Meni kutib tur",
+     "Meni tinç qöy"
+    ],
+    "e": "до конца — oxirigaça"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я должен ___ перед тобой» (uzr söraşim)",
+    "o": [
+     "извиниться",
+     "извинился",
+     "извинюсь",
+     "извиняется"
+    ],
+    "e": "должен + infinitiv: извиниться"
+   },
+   {
+    "q": "«Он с трудом сдержался» nima degani?",
+    "o": [
+     "U özini zörğa tutib qoldi",
+     "U zörğa uyğondi",
+     "U özini yomon his qildi",
+     "U qiynalib yurib ketdi"
+    ],
+    "e": "с трудом — zörğa"
+   },
+   {
+    "q": "«Men özimni aybdor his qilyapman» — rusçasi qanday?",
+    "o": [
+     "Я чувствую себя виноватым",
+     "Я чувствую себя отлично",
+     "Я считаю тебя виноватым",
+     "Я не чувствую вины"
+    ],
+    "e": "чувствовать себя + vosita: виноватым"
+   },
+   {
+    "q": "«Мать успокоила плачущего ребёнка» nima degani?",
+    "o": [
+     "Ona yiğlayotgan bolani tinçlantirdi",
+     "Ona yiğlayotgan bolani urişdi",
+     "Bola yiğlayotgan onasini tinçlantirdi",
+     "Ona uxlayotgan bolani uyğotdi"
+    ],
+    "e": "плачущий — yiğlayotgan (sifatdoş)"
+   },
+   {
+    "q": "«Хватит спорить» nima degani?",
+    "o": [
+     "Bahslaşişni bas qiling",
+     "Bahslaşişni boşlang",
+     "Bahsda yutdingiz",
+     "Bahsga kelişdik"
+    ],
+    "e": "хватит + infinitiv — bas qiling"
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "ru": "Отношения",
+  "uz": "Munosabatlar",
+  "tag": "отношения",
+  "color": "#E0F2F1",
+  "accent": "#00695C",
+  "words": [
+   [
+    "🤝",
+    "доверие",
+    "işonç"
+   ],
+   [
+    "💞",
+    "взаимный",
+    "özaro"
+   ],
+   [
+    "🛡",
+    "поддержка",
+    "qöllab-quvvatlaş"
+   ],
+   [
+    "🙌",
+    "уважение",
+    "hurmat"
+   ],
+   [
+    "💔",
+    "предать",
+    "xiyonat qilmoq"
+   ],
+   [
+    "🧲",
+    "привязаться",
+    "boğlanib qolmoq"
+   ],
+   [
+    "👪",
+    "воспитание",
+    "tarbiya"
+   ],
+   [
+    "📞",
+    "общаться",
+    "muloqot qilmoq"
+   ],
+   [
+    "💍",
+    "верность",
+    "sadoqat"
+   ],
+   [
+    "🎁",
+    "забота",
+    "ğamxörlik"
+   ],
+   [
+    "👋",
+    "расстаться",
+    "ajralişmoq"
+   ],
+   [
+    "🌉",
+    "преодолеть",
+    "yengib ötmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Доверие легко потерять» nima degani?",
+    "o": [
+     "Işonçni yöqotiş oson",
+     "Işonçni qozoniş oson",
+     "Işonçsiz yaşaş oson",
+     "Işonçni tiklaş mumkin"
+    ],
+    "e": "доверие — işonç"
+   },
+   {
+    "q": "«Спасибо за вашу поддержку» nima degani?",
+    "o": [
+     "Qöllab-quvvatlaganingiz uçun rahmat",
+     "Kelganingiz uçun rahmat",
+     "Sovğangiz uçun rahmat",
+     "Kutganingiz uçun rahmat"
+    ],
+    "e": "поддержка — qöllab-quvvatlaş"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он никогда не ___ друга» (xiyonat qilmaydi)",
+    "o": [
+     "предаст",
+     "предать",
+     "предал",
+     "предали"
+    ],
+    "e": "kelasi zamon, он → предаст"
+   },
+   {
+    "q": "«Ular tinç ajralişdi» — rusçasi qanday?",
+    "o": [
+     "Они спокойно расстались",
+     "Они спокойно поженились",
+     "Они громко поссорились",
+     "Они долго общались"
+    ],
+    "e": "расстаться — ajralişmoq"
+   },
+   {
+    "q": "«Дети привязались к няне» nima degani?",
+    "o": [
+     "Bolalar enagaga boğlanib qoldi",
+     "Bolalar enagadan qörqdi",
+     "Bolalar enagani yöqotib qöydi",
+     "Bolalar enagaga quloq solmadi"
+    ],
+    "e": "привязаться к + jönaliş: к няне"
+   },
+   {
+    "q": "Böş joyni töldiring: «Между нами взаимное ___» (hurmat)",
+    "o": [
+     "уважение",
+     "уважения",
+     "уважением",
+     "уважению"
+    ],
+    "e": "взаимное — örta jins, boş kelişik"
+   },
+   {
+    "q": "«Вместе мы преодолеем все трудности» nima degani?",
+    "o": [
+     "Birga barça qiyinçiliklarni yengamiz",
+     "Birga barça qiyinçiliklarni unutamiz",
+     "Qiyinçiliklar bizni ajratdi",
+     "Qiyinçiliklar hali oldinda"
+    ],
+    "e": "преодолеть — yengib ötmoq"
+   },
+   {
+    "q": "«Biz ijtimoiy tarmoqda muloqot qilamiz» — rusçasi qanday?",
+    "o": [
+     "Мы общаемся в социальных сетях",
+     "Мы познакомились в социальных сетях",
+     "Мы работаем в социальных сетях",
+     "Мы не доверяем социальным сетям"
+    ],
+    "e": "общаться — muloqot qilmoq"
+   },
+   {
+    "q": "«Бабушка окружила внуков заботой» nima degani?",
+    "o": [
+     "Buvi nevaralarini ğamxörlik bilan öradi",
+     "Buvi nevaralarini urişib berdi",
+     "Buvi nevaralarini bozorga yubordi",
+     "Buvi nevaralarini kutib qoldi"
+    ],
+    "e": "окружить заботой — ğamxörlik körsatmoq"
+   },
+   {
+    "q": "«Воспитание начинается в семье» nima degani?",
+    "o": [
+     "Tarbiya oiladan boşlanadi",
+     "Tarbiya maktabda tugaydi",
+     "Tarbiya kitobda yozilgan",
+     "Oila tarbiyadan boşlanmaydi"
+    ],
+    "e": "начинаться — boşlanmoq"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "ru": "Решение и выбор",
+  "uz": "Qaror va tanlov",
+  "tag": "решение и выбор",
+  "color": "#E8EAF6",
+  "accent": "#303F9F",
+  "words": [
+   [
+    "🎯",
+    "принять решение",
+    "qaror qabul qilmoq"
+   ],
+   [
+    "🔀",
+    "выбор",
+    "tanlov"
+   ],
+   [
+    "⚖️",
+    "взвесить",
+    "yaxşilab öylab körmoq"
+   ],
+   [
+    "😵",
+    "колебаться",
+    "ikkilanmoq"
+   ],
+   [
+    "📌",
+    "окончательный",
+    "yakuniy"
+   ],
+   [
+    "🎲",
+    "рисковать",
+    "tavakkal qilmoq"
+   ],
+   [
+    "🔙",
+    "передумать",
+    "fikridan qaytmoq"
+   ],
+   [
+    "💡",
+    "совет",
+    "maslahat"
+   ],
+   [
+    "😣",
+    "сожалеть",
+    "afsuslanmoq"
+   ],
+   [
+    "📈",
+    "последствие",
+    "oqibat"
+   ],
+   [
+    "🧭",
+    "возможность",
+    "imkoniyat"
+   ],
+   [
+    "💪",
+    "решительный",
+    "qat’iyatli"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Я ещё не принял решение» nima degani?",
+    "o": [
+     "Men hali qaror qabul qilmadim",
+     "Men qarorimni özgartirdim",
+     "Men qaror qabul qildim",
+     "Men qarorni eşitmadim"
+    ],
+    "e": "принять решение — qaror qabul qilmoq"
+   },
+   {
+    "q": "«Она долго колебалась» nima degani?",
+    "o": [
+     "U uzoq ikkilandi",
+     "U uzoq uxladi",
+     "U uzoq gapirdi",
+     "U uzoq kutdi"
+    ],
+    "e": "колебаться — ikkilanmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «У вас нет другого ___» (tanlov)",
+    "o": [
+     "выбора",
+     "выбор",
+     "выбору",
+     "выбором"
+    ],
+    "e": "нет + qaratqiç: выбора"
+   },
+   {
+    "q": "«U fikridan qaytdi va uyda qoldi» — rusçasi qanday?",
+    "o": [
+     "Он передумал и остался дома",
+     "Он подумал и ушёл из дома",
+     "Он задумался и заснул дома",
+     "Он решил и построил дом"
+    ],
+    "e": "передумать — fikridan qaytmoq"
+   },
+   {
+    "q": "«Подумай о последствиях» nima degani?",
+    "o": [
+     "Oqibatlari haqida öyla",
+     "Imkoniyatlar haqida öyla",
+     "Maslahat haqida unut",
+     "Oxirgi kun haqida ayt"
+    ],
+    "e": "о + örin-payt: о последствиях"
+   },
+   {
+    "q": "Böş joyni töldiring: «Не упускай эту ___» (imkoniyat)",
+    "o": [
+     "возможность",
+     "возможности",
+     "возможностью",
+     "возможностей"
+    ],
+    "e": "упускать + tuşum: возможность"
+   },
+   {
+    "q": "«Это моё окончательное решение» nima degani?",
+    "o": [
+     "Bu mening yakuniy qarorim",
+     "Bu mening birinçi qarorim",
+     "Bu mening xato qarorim",
+     "Bu mening tez qarorim"
+    ],
+    "e": "окончательный — yakuniy"
+   },
+   {
+    "q": "«Tavakkal qilmagan yutmaydi» — rusçasi qanday?",
+    "o": [
+     "Кто не рискует, тот не выигрывает",
+     "Кто рискует, тот всегда проигрывает",
+     "Кто работает, тот отдыхает",
+     "Кто не спешит, тот опаздывает"
+    ],
+    "e": "рисковать — tavakkal qilmoq"
+   },
+   {
+    "q": "«Он сожалеет о сказанном» nima degani?",
+    "o": [
+     "U aytganlaridan afsuslanyapti",
+     "U aytganlarini takrorlayapti",
+     "U aytganlarini eslay olmaydi",
+     "U aytganlaridan xursand"
+    ],
+    "e": "сказанное — aytilgan narsa"
+   },
+   {
+    "q": "«Взвесьте все за и против» nima degani?",
+    "o": [
+     "Hamma foyda va zararni öylab köring",
+     "Hammaga qarşi çiqing",
+     "Hamma narsani tarozida torting",
+     "Hammaning fikrini rad eting"
+    ],
+    "e": "за и против — ijobiy va salbiy tomonlari"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "ru": "Наречия времени",
+  "uz": "Vaqt ravişlari",
+  "tag": "наречия времени",
+  "color": "#F3E5F5",
+  "accent": "#7B1FA2",
+  "words": [
+   [
+    "⏮",
+    "накануне",
+    "bir kun oldin, arafasida"
+   ],
+   [
+    "🔁",
+    "постоянно",
+    "doimiy ravişda"
+   ],
+   [
+    "⏱",
+    "мгновенно",
+    "bir zumda"
+   ],
+   [
+    "🕰",
+    "давным-давно",
+    "juda qadimda"
+   ],
+   [
+    "🌱",
+    "постепенно",
+    "asta-sekin"
+   ],
+   [
+    "⚡",
+    "внезапно",
+    "töstadan"
+   ],
+   [
+    "📅",
+    "своевременно",
+    "öz vaqtida"
+   ],
+   [
+    "🔜",
+    "вскоре",
+    "tez orada"
+   ],
+   [
+    "🌙",
+    "изредка",
+    "ahyon-ahyonda"
+   ],
+   [
+    "🧭",
+    "заранее",
+    "oldindan"
+   ],
+   [
+    "🔂",
+    "одновременно",
+    "bir vaqtning özida"
+   ],
+   [
+    "🛑",
+    "временно",
+    "vaqtinçalik"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Постепенно я привык к новому городу» nima degani?",
+    "o": [
+     "Asta-sekin yangi şaharga körnikdim",
+     "Töstadan yangi şaharga köçdim",
+     "Yangi şaharni darrov yoqtirdim",
+     "Yangi şaharga körnika olmadim"
+    ],
+    "e": "постепенно — asta-sekin"
+   },
+   {
+    "q": "«Внезапно погас свет» nima degani?",
+    "o": [
+     "Töstadan çiroq öçdi",
+     "Asta-sekin tong otdi",
+     "Tez orada çiroq yonadi",
+     "Çiroq doim öçadi"
+    ],
+    "e": "внезапно — töstadan, kutilmaganda"
+   },
+   {
+    "q": "Böş joyni töldiring: «Билеты лучше купить ___» (oldindan)",
+    "o": [
+     "заранее",
+     "вскоре",
+     "изредка",
+     "внезапно"
+    ],
+    "e": "заранее — oldindan"
+   },
+   {
+    "q": "«Dökon vaqtinçalik yopiq» — rusçasi qanday?",
+    "o": [
+     "Магазин временно закрыт",
+     "Магазин постоянно открыт",
+     "Магазин вскоре откроется",
+     "Магазин своевременно закрылся"
+    ],
+    "e": "временно — vaqtinçalik"
+   },
+   {
+    "q": "«Мы изредка видимся» nima degani?",
+    "o": [
+     "Biz ahyonda körişamiz",
+     "Biz har kuni körişamiz",
+     "Biz tez orada körişamiz",
+     "Biz heç qaçon körişmaganmiz"
+    ],
+    "e": "изредка — ahyonda"
+   },
+   {
+    "q": "Böş joyni töldiring: «Они заговорили ___» (bir vaqtning özida)",
+    "o": [
+     "одновременно",
+     "накануне",
+     "постепенно",
+     "заранее"
+    ],
+    "e": "одновременно — bir vaqtda"
+   },
+   {
+    "q": "«Накануне экзамена он плохо спал» nima degani?",
+    "o": [
+     "Imtihon arafasida u yomon uxladi",
+     "Imtihondan keyin u uzoq uxladi",
+     "Imtihon paytida u uxlab qoldi",
+     "Imtihon kuni u keçikdi"
+    ],
+    "e": "накануне + qaratqiç: экзамена"
+   },
+   {
+    "q": "«U doimiy ravişda keçikadi» — rusçasi qanday?",
+    "o": [
+     "Он постоянно опаздывает",
+     "Он изредка опаздывает",
+     "Он внезапно опоздал",
+     "Он вскоре опоздает"
+    ],
+    "e": "постоянно — doimiy"
+   },
+   {
+    "q": "«Новость мгновенно разлетелась» nima degani?",
+    "o": [
+     "Yangilik bir zumda tarqaldi",
+     "Yangilik asta-sekin unutildi",
+     "Yangilik öz vaqtida aytildi",
+     "Yangilik heç kimga yetmadi"
+    ],
+    "e": "мгновенно — bir zumda"
+   },
+   {
+    "q": "«Вскоре всё изменилось» nima degani?",
+    "o": [
+     "Tez orada hammasi özgardi",
+     "Köpdan beri heç narsa özgarmadi",
+     "Hammasi bir kun oldin özgardi",
+     "Hammasi avvalgidek qoldi"
+    ],
+    "e": "вскоре — tez orada"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "ru": "Связующие слова",
+  "uz": "Boğlovçi sözlar",
+  "tag": "связующие слова",
+  "color": "#E0F7FA",
+  "accent": "#006064",
+  "words": [
+   [
+    "🔗",
+    "поскольку",
+    "çunki, modomiki"
+   ],
+   [
+    "⚖️",
+    "однако",
+    "biroq"
+   ],
+   [
+    "☔",
+    "несмотря на",
+    "...ga qaramay"
+   ],
+   [
+    "➡️",
+    "поэтому",
+    "şuning uçun"
+   ],
+   [
+    "🎯",
+    "чтобы",
+    "...iş uçun"
+   ],
+   [
+    "🔀",
+    "либо",
+    "yoki"
+   ],
+   [
+    "➕",
+    "кроме того",
+    "bundan taşqari"
+   ],
+   [
+    "🔄",
+    "зато",
+    "lekin (evaziga)"
+   ],
+   [
+    "⏳",
+    "пока",
+    "...guniça, hali"
+   ],
+   [
+    "❓",
+    "хотя",
+    "...sa ham"
+   ],
+   [
+    "🙏",
+    "благодаря",
+    "tufayli (yaxşi sabab)"
+   ],
+   [
+    "⚠️",
+    "из-за",
+    "tufayli (yomon sabab)"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Несмотря на дождь, мы пошли гулять» nima degani?",
+    "o": [
+     "Yomğirga qaramay, sayrga çiqdik",
+     "Yomğir tufayli sayrga çiqmadik",
+     "Yomğir tingaç, sayrga çiqdik",
+     "Yomğir yoğmasa, sayrga çiqamiz"
+    ],
+    "e": "несмотря на + tuşum: на дождь"
+   },
+   {
+    "q": "«Квартира маленькая, зато уютная» nima degani?",
+    "o": [
+     "Kvartira kiçkina, lekin şinam",
+     "Kvartira kiçkina va qimmat",
+     "Kvartira katta, lekin sovuq",
+     "Kvartira kiçkina, çunki eski"
+    ],
+    "e": "зато — kamçilik örnini bosadigan yaxşi tomon"
+   },
+   {
+    "q": "Böş joyni töldiring: «Я учу русский, ___ работать в России» (...iş uçun)",
+    "o": [
+     "чтобы",
+     "потому что",
+     "хотя",
+     "поэтому"
+    ],
+    "e": "чтобы + infinitiv — maqsad"
+   },
+   {
+    "q": "«Çarçagan bölsa ham, işni davom ettirdi» — rusçasi qanday?",
+    "o": [
+     "Хотя он устал, он продолжал работать",
+     "Поскольку он устал, он перестал работать",
+     "Он устал, поэтому ушёл домой",
+     "Он не устал и продолжал работать"
+    ],
+    "e": "хотя — ...sa ham"
+   },
+   {
+    "q": "«Благодаря врачам он выздоровел» nima degani?",
+    "o": [
+     "Şifokorlar tufayli u tuzaldi",
+     "Şifokorlarsiz ham u tuzaldi",
+     "Şifokorlar uni davolay olmadi",
+     "U şifokorlarga rahmat aytdi"
+    ],
+    "e": "благодаря + jönaliş: врачам"
+   },
+   {
+    "q": "Böş joyni töldiring: «___ пробки мы опоздали» (tufayli)",
+    "o": [
+     "Из-за",
+     "Благодаря",
+     "Несмотря на",
+     "Кроме"
+    ],
+    "e": "yomon sabab uçun: из-за + qaratqiç"
+   },
+   {
+    "q": "«Поскольку было поздно, мы вызвали такси» nima degani?",
+    "o": [
+     "Keç bölgani uçun taksi çaqirdik",
+     "Keç bölsa ham piyoda ketdik",
+     "Keç bölmasidan taksi çaqirdik",
+     "Taksi keç kelgani uçun kutdik"
+    ],
+    "e": "поскольку — sabab"
+   },
+   {
+    "q": "«Kutib turing, men tayyor bölgunimça» — rusçasi qanday?",
+    "o": [
+     "Подождите, пока я не буду готов",
+     "Подождите, потому что я готов",
+     "Подождите, если я готов",
+     "Подождите, хотя я готов"
+    ],
+    "e": "пока не — ...guniça"
+   },
+   {
+    "q": "«План хороший, однако дорогой» nima degani?",
+    "o": [
+     "Reja yaxşi, biroq qimmat",
+     "Reja yaxşi, çunki arzon",
+     "Reja yaxşi va arzon",
+     "Reja yomon, lekin arzon"
+    ],
+    "e": "однако — biroq"
+   },
+   {
+    "q": "«Либо сейчас, либо никогда» nima degani?",
+    "o": [
+     "Yo hozir, yo heç qaçon",
+     "Hozir ham, keyin ham",
+     "Hozir emas, keyinroq",
+     "Heç qaçon hozirgidek emas"
+    ],
+    "e": "либо ... либо — yo ... yo"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "ru": "Вводные слова",
+  "uz": "Kiriş sözlar",
+  "tag": "вводные слова",
+  "color": "#FFF3E0",
+  "accent": "#D84315",
+  "words": [
+   [
+    "💬",
+    "кстати",
+    "aytgança"
+   ],
+   [
+    "🤷",
+    "кажется",
+    "şekilli, çamasi"
+   ],
+   [
+    "✅",
+    "безусловно",
+    "şubhasiz"
+   ],
+   [
+    "😞",
+    "к сожалению",
+    "afsuski"
+   ],
+   [
+    "😊",
+    "к счастью",
+    "xayriyatki, baxtimizga"
+   ],
+   [
+    "🧠",
+    "по-моему",
+    "meningça"
+   ],
+   [
+    "📋",
+    "во-первых",
+    "birinçidan"
+   ],
+   [
+    "🔚",
+    "в конце концов",
+    "nihoyat, oxir-oqibat"
+   ],
+   [
+    "🎲",
+    "вероятно",
+    "ehtimol"
+   ],
+   [
+    "🧾",
+    "например",
+    "masalan"
+   ],
+   [
+    "🗣",
+    "честно говоря",
+    "rostini aytsam"
+   ],
+   [
+    "📌",
+    "следовательно",
+    "demak, binobarin"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«К сожалению, мест больше нет» nima degani?",
+    "o": [
+     "Afsuski, boşqa joy qolmadi",
+     "Xayriyatki, joy bor ekan",
+     "Ehtimol, joy bordir",
+     "Demak, joy yetarli"
+    ],
+    "e": "к сожалению — afsuski"
+   },
+   {
+    "q": "«Честно говоря, фильм мне не понравился» nima degani?",
+    "o": [
+     "Rostini aytsam, film menga yoqmadi",
+     "Rostini aytsam, filmni körmadim",
+     "Afsuski, film tez tugadi",
+     "Birinçidan, film juda uzun"
+    ],
+    "e": "честно говоря — rostini aytsam"
+   },
+   {
+    "q": "Böş joyni töldiring: «___ , ты не знаешь, где Анна?» (aytgança)",
+    "o": [
+     "Кстати",
+     "Следовательно",
+     "Во-первых",
+     "К счастью"
+    ],
+    "e": "кстати — gap orasida mavzu qöşiş"
+   },
+   {
+    "q": "«Baxtimizga, heç kim jabrlanmadi» — rusçasi qanday?",
+    "o": [
+     "К счастью, никто не пострадал",
+     "К сожалению, все пострадали",
+     "Кажется, кто-то пострадал",
+     "Кстати, никто не приехал"
+    ],
+    "e": "к счастью — baxtimizga"
+   },
+   {
+    "q": "«Он, кажется, обиделся» nima degani?",
+    "o": [
+     "U xafa böldi şekilli",
+     "U aniq xafa böldi",
+     "U heç xafa bölmaydi",
+     "U nihoyat xafa böldi"
+    ],
+    "e": "кажется — şekilli, nazarimda"
+   },
+   {
+    "q": "Böş joyni töldiring: «По-моему, он ___» (haq)",
+    "o": [
+     "прав",
+     "права",
+     "правый",
+     "правда"
+    ],
+    "e": "он прав — u haq (qisqa sifat)"
+   },
+   {
+    "q": "«В конце концов они договорились» nima degani?",
+    "o": [
+     "Oxir-oqibat ular kelişib oldi",
+     "Boşida ular kelişib oldi",
+     "Ular oxirigaça kelişmadi",
+     "Ehtimol ular kelişar"
+    ],
+    "e": "в конце концов — oxir-oqibat"
+   },
+   {
+    "q": "«Şubhasiz, siz haqsiz» — rusçasi qanday?",
+    "o": [
+     "Безусловно, вы правы",
+     "Вероятно, вы правы",
+     "Безусловно, вы ошибаетесь",
+     "Кажется, вы не правы"
+    ],
+    "e": "безусловно — şubhasiz"
+   },
+   {
+    "q": "«Свет горит, следовательно, дома кто-то есть» nima degani?",
+    "o": [
+     "Çiroq yoniq, demak, uyda kimdir bor",
+     "Çiroq yoniq, lekin uyda heç kim yöq",
+     "Çiroq öçiq, demak, uyda heç kim yöq",
+     "Çiroq yoniq, masalan, oşxonada"
+    ],
+    "e": "следовательно — demak"
+   },
+   {
+    "q": "«Вероятно, завтра будет снег» nima degani?",
+    "o": [
+     "Ehtimol, ertaga qor yoğadi",
+     "Afsuski, ertaga qor yoğadi",
+     "Aniq, ertaga qor yoğadi",
+     "Xayriyatki, ertaga qor yoğmaydi"
+    ],
+    "e": "вероятно — ehtimol"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "ru": "Фразеологизмы",
+  "uz": "Iboralar",
+  "tag": "фразеологизмы",
+  "color": "#E8F5E9",
+  "accent": "#388E3C",
+  "words": [
+   [
+    "🐟",
+    "как рыба в воде",
+    "suvdagi baliqdek (erkin)"
+   ],
+   [
+    "👃",
+    "водить за нос",
+    "laqillatmoq"
+   ],
+   [
+    "🙌",
+    "спустя рукава",
+    "pala-partiş, xöjakörsinga"
+   ],
+   [
+    "🧊",
+    "сломя голову",
+    "boşini yöqotib (yugurmoq)"
+   ],
+   [
+    "🤐",
+    "держать язык за зубами",
+    "sir saqlamoq"
+   ],
+   [
+    "☁️",
+    "витать в облаках",
+    "xayolparastlik qilmoq"
+   ],
+   [
+    "🐘",
+    "делать из мухи слона",
+    "paşşadan fil yasamoq"
+   ],
+   [
+    "🦆",
+    "как с гуся вода",
+    "parvoyiga ham kelmaydi"
+   ],
+   [
+    "👂",
+    "пропустить мимо ушей",
+    "eşitmaganga olmoq"
+   ],
+   [
+    "🌧",
+    "льёт как из ведра",
+    "çelaklab quyyapti"
+   ],
+   [
+    "🤲",
+    "золотые руки",
+    "qöli gul"
+   ],
+   [
+    "👀",
+    "глаз да глаз",
+    "köz-quloq böliş kerak"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«У моего отца золотые руки» nima degani?",
+    "o": [
+     "Otamning qöli gul",
+     "Otamning tilla uzugi bor",
+     "Otam juda boy",
+     "Otamning qöli oğriyapti"
+    ],
+    "e": "золотые руки — har iş qölidan keladigan usta"
+   },
+   {
+    "q": "«Он работает спустя рукава» nima degani?",
+    "o": [
+     "U pala-partiş işlaydi",
+     "U juda tirişqoq işlaydi",
+     "U yengini şimarib işlaydi",
+     "U tikuvçi bölib işlaydi"
+    ],
+    "e": "спустя рукава — xöjakörsinga"
+   },
+   {
+    "q": "«Не делай из мухи слона» nima degani?",
+    "o": [
+     "Arzimagan narsani börttirma",
+     "Hayvonlarga ozor berma",
+     "Kiçik işdan qoçma",
+     "Katta narsa sotib olma"
+    ],
+    "e": "делать из мухи слона — börttirmoq"
+   },
+   {
+    "q": "«U meni laqillatyapti» — rusçasi qanday?",
+    "o": [
+     "Он водит меня за нос",
+     "Он держит меня за руку",
+     "Он ведёт меня домой",
+     "Он смотрит мне в глаза"
+    ],
+    "e": "водить за нос — aldamoq"
+   },
+   {
+    "q": "«На улице льёт как из ведра» nima degani?",
+    "o": [
+     "Köçada yomğir çelaklab quyyapti",
+     "Köçada kimdir suv sepyapti",
+     "Köçada çelak sotişyapti",
+     "Köçada qor gupillab yoğyapti"
+    ],
+    "e": "juda kuçli yomğir haqida"
+   },
+   {
+    "q": "Böş joyni töldiring: «В новой школе он как рыба в ___» (suv)",
+    "o": [
+     "воде",
+     "воду",
+     "вода",
+     "водой"
+    ],
+    "e": "как рыба в воде — özini erkin his qilmoq"
+   },
+   {
+    "q": "«Держи язык за зубами» nima degani?",
+    "o": [
+     "Sirni heç kimga aytma",
+     "Tişingni yuv",
+     "Tilingni tişlab olma",
+     "Baland gapir"
+    ],
+    "e": "держать язык за зубами — indamaslik"
+   },
+   {
+    "q": "«Она пропустила мой совет мимо ушей» nima degani?",
+    "o": [
+     "U maslahatimga quloq solmadi",
+     "U maslahatimni eslab qoldi",
+     "U maslahatimni eşitib quvondi",
+     "U mendan maslahat söradi"
+    ],
+    "e": "пропустить мимо ушей — e’tibor bermaslik"
+   },
+   {
+    "q": "«U doim xayol surib yuradi» — rusçasi qanday?",
+    "o": [
+     "Он вечно витает в облаках",
+     "Он вечно летает на самолёте",
+     "Он вечно смотрит на погоду",
+     "Он вечно спешит на работу"
+    ],
+    "e": "витать в облаках — xayolparastlik"
+   },
+   {
+    "q": "«Он помчался домой сломя голову» nima degani?",
+    "o": [
+     "U boşini yöqotib uyga çopdi",
+     "U boşi oğrib uyga ketdi",
+     "U asta-sekin uyga qaytdi",
+     "U yöldan adaşib qoldi"
+    ],
+    "e": "сломя голову — juda tez"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "ru": "Сложные прилагательные",
+  "uz": "Murakkab sifatlar",
+  "tag": "сложные прилагательные",
+  "color": "#EDE7F6",
+  "accent": "#4527A0",
+  "words": [
+   [
+    "💎",
+    "безупречный",
+    "benuqson"
+   ],
+   [
+    "🌀",
+    "запутанный",
+    "çigal"
+   ],
+   [
+    "🪶",
+    "хрупкий",
+    "mört, nozik"
+   ],
+   [
+    "🏔",
+    "величественный",
+    "uluğvor"
+   ],
+   [
+    "🧊",
+    "равнодушный",
+    "befarq"
+   ],
+   [
+    "🔥",
+    "невыносимый",
+    "çidab bölmas"
+   ],
+   [
+    "👁",
+    "очевидный",
+    "ravşan, aniq"
+   ],
+   [
+    "🎭",
+    "разнообразный",
+    "xilma-xil"
+   ],
+   [
+    "⏳",
+    "мимолётный",
+    "ötkinçi"
+   ],
+   [
+    "🌑",
+    "мрачный",
+    "qovoği soliq, zulmatli"
+   ],
+   [
+    "🧗",
+    "изнурительный",
+    "tinkani quritadigan"
+   ],
+   [
+    "🌟",
+    "выдающийся",
+    "atoqli, buyuk"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Это была изнурительная работа» nima degani?",
+    "o": [
+     "Bu tinkani quritadigan iş edi",
+     "Bu juda qiziqarli iş edi",
+     "Bu yengil iş edi",
+     "Bu tugallanmagan iş edi"
+    ],
+    "e": "изнурительный — holdan toydiradigan"
+   },
+   {
+    "q": "«Он равнодушен к чужому горю» nima degani?",
+    "o": [
+     "U özganing qayğusiga befarq",
+     "U özganing qayğusiga şerik",
+     "U öz qayğusini yaşiradi",
+     "U hammaga yordam beradi"
+    ],
+    "e": "равнодушен к + jönaliş: к горю"
+   },
+   {
+    "q": "Böş joyni töldiring: «Осторожно, ___ груз!» (mört)",
+    "o": [
+     "хрупкий",
+     "хрупкая",
+     "хрупкое",
+     "хрупкие"
+    ],
+    "e": "груз — erkak jinsi: хрупкий груз"
+   },
+   {
+    "q": "«Alişer Navoiy — buyuk şoir» — rusçasi qanday?",
+    "o": [
+     "Алишер Навои — выдающийся поэт",
+     "Алишер Навои — равнодушный поэт",
+     "Алишер Навои — молодой поэт",
+     "Алишер Навои — забытый поэт"
+    ],
+    "e": "выдающийся — atoqli"
+   },
+   {
+    "q": "«Ответ очевиден» nima degani?",
+    "o": [
+     "Javob ravşan",
+     "Javob noma’lum",
+     "Javob notöğri",
+     "Javob uzun"
+    ],
+    "e": "очевиден — aniq körinib turibdi"
+   },
+   {
+    "q": "Böş joyni töldiring: «Стояла ___ жара» (çidab bölmas)",
+    "o": [
+     "невыносимая",
+     "невыносимый",
+     "невыносимое",
+     "невыносимую"
+    ],
+    "e": "жара — ayol jinsi: невыносимая"
+   },
+   {
+    "q": "«В этом запутанном деле много вопросов» nima degani?",
+    "o": [
+     "Bu çigal işda savollar köp",
+     "Bu oddiy işda savol yöq",
+     "Bu iş tezda hal böldi",
+     "Bu eski iş yopilgan"
+    ],
+    "e": "запутанный — çigal"
+   },
+   {
+    "q": "«Uning rus tili benuqson» — rusçasi qanday?",
+    "o": [
+     "Его русский язык безупречен",
+     "Его русский язык ужасен",
+     "Его русский язык запутан",
+     "Он не знает русского языка"
+    ],
+    "e": "безупречный — benuqson"
+   },
+   {
+    "q": "«Почему ты такой мрачный сегодня?» nima degani?",
+    "o": [
+     "Nega bugun qovoğing soliq?",
+     "Nega bugun bunça xursandsan?",
+     "Nega bugun keçikding?",
+     "Nega bugun jimsan?"
+    ],
+    "e": "мрачный — qovoği soliq, tund"
+   },
+   {
+    "q": "«Меню здесь разнообразное» nima degani?",
+    "o": [
+     "Bu yerda taomlar xilma-xil",
+     "Bu yerda taomlar qimmat",
+     "Bu yerda taomlar mazasiz",
+     "Bu yerda taomnoma yöq"
+    ],
+    "e": "разнообразный — xilma-xil"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "ru": "Ремонт",
+  "uz": "Ta’mirlaş",
+  "tag": "ремонт",
+  "color": "#E8EAF6",
+  "accent": "#1A237E",
+  "words": [
+   [
+    "🎨",
+    "покрасить",
+    "böyamoq"
+   ],
+   [
+    "🧱",
+    "штукатурка",
+    "suvoq"
+   ],
+   [
+    "🪟",
+    "обои",
+    "gulqoğoz"
+   ],
+   [
+    "🔧",
+    "починить",
+    "tuzatmoq"
+   ],
+   [
+    "💧",
+    "протекать",
+    "(suv) oqmoq"
+   ],
+   [
+    "🕳",
+    "трещина",
+    "yoriq"
+   ],
+   [
+    "🔩",
+    "закрутить",
+    "burab mahkamlamoq"
+   ],
+   [
+    "🧰",
+    "мастер",
+    "usta"
+   ],
+   [
+    "📏",
+    "измерить",
+    "ölçamoq"
+   ],
+   [
+    "🪜",
+    "потолок",
+    "şift"
+   ],
+   [
+    "⚡",
+    "проводка",
+    "elektr simlari"
+   ],
+   [
+    "🧾",
+    "смета",
+    "xarajatlar hisobi"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«В ванной протекает кран» nima degani?",
+    "o": [
+     "Hammomda jömrak oqyapti",
+     "Hammomda suv yöq",
+     "Hammomda jömrak almaştirildi",
+     "Hammomda suv issiq"
+    ],
+    "e": "протекать — suv ötkazmoq, oqmoq"
+   },
+   {
+    "q": "«На стене появилась трещина» nima degani?",
+    "o": [
+     "Devorda yoriq paydo böldi",
+     "Devorda rasm osilgan",
+     "Devor qulab tuşdi",
+     "Devor böyaldi"
+    ],
+    "e": "трещина — yoriq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мастер обещал ___ стиральную машину» (tuzatişga)",
+    "o": [
+     "починить",
+     "починил",
+     "починит",
+     "чинила"
+    ],
+    "e": "обещать + infinitiv: починить"
+   },
+   {
+    "q": "«Biz şiftni oq rangga böyadik» — rusçasi qanday?",
+    "o": [
+     "Мы покрасили потолок в белый цвет",
+     "Мы помыли белый потолок",
+     "Мы покрасили стены в белый цвет",
+     "Мы сделали высокий потолок"
+    ],
+    "e": "покрасить в + tuşum: в белый цвет"
+   },
+   {
+    "q": "«Старая проводка опасна» nima degani?",
+    "o": [
+     "Eski elektr simlari xavfli",
+     "Eski quvurlar xavfli",
+     "Yangi simlar qimmat",
+     "Eski suvoq mustahkam"
+    ],
+    "e": "проводка — elektr simlari"
+   },
+   {
+    "q": "«Составьте, пожалуйста, смету» nima degani?",
+    "o": [
+     "Iltimos, xarajatlar hisobini tuzing",
+     "Iltimos, pulni qaytaring",
+     "Iltimos, şartnomani buzing",
+     "Iltimos, ustani çaqiring"
+    ],
+    "e": "составить смету — xarajatni hisoblab çiqmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Мы выбрали ___ для спальни» (gulqoğoz)",
+    "o": [
+     "обои",
+     "обоев",
+     "обоями",
+     "обоям"
+    ],
+    "e": "обои — faqat köplikda işlatiladi"
+   },
+   {
+    "q": "«Avval xonani ölçang» — rusçasi qanday?",
+    "o": [
+     "Сначала измерьте комнату",
+     "Сначала покрасьте комнату",
+     "Потом закройте комнату",
+     "Сначала выберите комнату"
+    ],
+    "e": "измерить — ölçamoq"
+   },
+   {
+    "q": "«Закрути винт покрепче» nima degani?",
+    "o": [
+     "Vintni mahkamroq bura",
+     "Vintni çiqarib ol",
+     "Vintni yöqotma",
+     "Vintni almaştir"
+    ],
+    "e": "покрепче — mahkamroq"
+   },
+   {
+    "q": "«Штукатурка ещё не высохла» nima degani?",
+    "o": [
+     "Suvoq hali qurimagan",
+     "Suvoq köçib tuşgan",
+     "Böyoq hali olinmagan",
+     "Suvoq kerak emas"
+    ],
+    "e": "высохнуть — qurimoq"
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "ru": "Проблемы в пути",
+  "uz": "Yöldagi muammolar",
+  "tag": "проблемы в пути",
+  "color": "#F5F5F5",
+  "accent": "#424242",
+  "words": [
+   [
+    "✈️",
+    "рейс задержали",
+    "reys keçiktirildi"
+   ],
+   [
+    "🧳",
+    "пропажа багажа",
+    "yuk yöqolişi"
+   ],
+   [
+    "🎫",
+    "пересадка",
+    "(transport) almaştiriş"
+   ],
+   [
+    "🚧",
+    "объезд",
+    "aylanma yöl"
+   ],
+   [
+    "🚗",
+    "пробка",
+    "tirbandlik"
+   ],
+   [
+    "🛞",
+    "проколоть шину",
+    "ğildirak teşiliş"
+   ],
+   [
+    "🗺",
+    "заблудиться",
+    "adaşib qolmoq"
+   ],
+   [
+    "🛂",
+    "таможенный досмотр",
+    "bojxona körigi"
+   ],
+   [
+    "📝",
+    "жалоба",
+    "şikoyat"
+   ],
+   [
+    "💸",
+    "возмещение",
+    "tovon, qoplab beriş"
+   ],
+   [
+    "🛑",
+    "отменить",
+    "bekor qilmoq"
+   ],
+   [
+    "⏰",
+    "опоздать",
+    "keçikmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Наш рейс задержали на три часа» nima degani?",
+    "o": [
+     "Reysimiz uç soatga keçiktirildi",
+     "Reysimiz uç soatda yetib keldi",
+     "Reysimiz bekor qilindi",
+     "Reysimizga uç soat qoldi"
+    ],
+    "e": "задержать на + tuşum: на три часа"
+   },
+   {
+    "q": "«Мы заблудились в старом городе» nima degani?",
+    "o": [
+     "Biz eski şaharda adaşib qoldik",
+     "Biz eski şaharda yaşadik",
+     "Biz eski şaharni sayr qildik",
+     "Biz eski şaharda uçraşdik"
+    ],
+    "e": "заблудиться — adaşmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Летим с ___ в Стамбуле» (almaştiriş)",
+    "o": [
+     "пересадкой",
+     "пересадка",
+     "пересадку",
+     "пересадки"
+    ],
+    "e": "с + vosita: с пересадкой"
+   },
+   {
+    "q": "«Yuk yöqolgani haqida ariza yozdim» — rusçasi qanday?",
+    "o": [
+     "Я написал заявление о пропаже багажа",
+     "Я нашёл пропавший багаж",
+     "Я сдал багаж в аэропорту",
+     "Я написал письмо о поездке"
+    ],
+    "e": "о пропаже багажа — yuk yöqoliş haqida"
+   },
+   {
+    "q": "«Из-за ремонта дороги пришлось ехать в объезд» nima degani?",
+    "o": [
+     "Yöl ta’miri sabab aylanib yurişga töğri keldi",
+     "Yöl ta’miri tugab, töğri ketdik",
+     "Yöl yomonligidan qaytib ketdik",
+     "Yöl ta’miri uçun töxtadik"
+    ],
+    "e": "в объезд — aylanma yöldan"
+   },
+   {
+    "q": "Böş joyni töldiring: «Компания выплатила ___» (tovon)",
+    "o": [
+     "возмещение",
+     "возмещения",
+     "возмещению",
+     "возмещением"
+    ],
+    "e": "выплатить + tuşum: возмещение"
+   },
+   {
+    "q": "«Концерт отменили» nima degani?",
+    "o": [
+     "Konsert bekor qilindi",
+     "Konsert keçiktirildi",
+     "Konsert boşlandi",
+     "Konsert tugadi"
+    ],
+    "e": "отменить — bekor qilmoq"
+   },
+   {
+    "q": "«Biz uç soat tirbandlikda turdik» — rusçasi qanday?",
+    "o": [
+     "Мы три часа стояли в пробке",
+     "Мы три часа ехали без пробок",
+     "Мы три часа ждали автобус",
+     "Мы стояли в очереди три часа"
+    ],
+    "e": "стоять в пробке — tirbandlikda turmoq"
+   },
+   {
+    "q": "«По дороге мы прокололи шину» nima degani?",
+    "o": [
+     "Yölda ğildiragimiz teşilib qoldi",
+     "Yölda benzinimiz tugadi",
+     "Yölda maşinamiz yondi",
+     "Yölda ğildirak sotib oldik"
+    ],
+    "e": "проколоть шину — ğildirakni teşib qöymoq"
+   },
+   {
+    "q": "«Туристы подали жалобу на гостиницу» nima degani?",
+    "o": [
+     "Turistlar mehmonxona ustidan şikoyat qildi",
+     "Turistlar mehmonxonani maqtadi",
+     "Turistlar mehmonxonani bron qildi",
+     "Turistlar mehmonxonani topolmadi"
+    ],
+    "e": "подать жалобу на + tuşum"
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "ru": "Экономика и торговля",
+  "uz": "Iqtisod va savdo",
+  "tag": "экономика и торговля",
+  "color": "#F1F8E9",
+  "accent": "#33691E",
+  "words": [
+   [
+    "📈",
+    "спрос",
+    "talab"
+   ],
+   [
+    "📦",
+    "предложение товара",
+    "tovar taklifi"
+   ],
+   [
+    "🏭",
+    "производство",
+    "işlab çiqariş"
+   ],
+   [
+    "🚢",
+    "вывоз",
+    "eksport, çetga çiqariş"
+   ],
+   [
+    "🛬",
+    "ввоз",
+    "import, olib kiriş"
+   ],
+   [
+    "🥊",
+    "конкуренция",
+    "raqobat"
+   ],
+   [
+    "👔",
+    "предприниматель",
+    "tadbirkor"
+   ],
+   [
+    "📉",
+    "спад",
+    "pasayiş"
+   ],
+   [
+    "💹",
+    "рост цен",
+    "narx oşişi"
+   ],
+   [
+    "🛒",
+    "потребитель",
+    "iste’molçi"
+   ],
+   [
+    "🏷",
+    "оптом",
+    "ulgurji"
+   ],
+   [
+    "🧍",
+    "в розницу",
+    "çakana"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Спрос на фрукты вырос» nima degani?",
+    "o": [
+     "Mevaga talab oşdi",
+     "Meva narxi tuşdi",
+     "Meva yetiştiriş kamaydi",
+     "Mevaga talab yöq"
+    ],
+    "e": "спрос на + tuşum: на фрукты"
+   },
+   {
+    "q": "«Оптом дешевле, чем в розницу» nima degani?",
+    "o": [
+     "Ulgurji olsa çakanadan arzon",
+     "Çakana olsa ulgurjidan arzon",
+     "Ulgurji va çakana narx bir xil",
+     "Ulgurji sotuv taqiqlangan"
+    ],
+    "e": "оптом — ulgurji, в розницу — çakana"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он молодой, но успешный ___» (tadbirkor)",
+    "o": [
+     "предприниматель",
+     "предпринимателя",
+     "предпринимателю",
+     "предпринимателем"
+    ],
+    "e": "ega boş kelişikda keladi"
+   },
+   {
+    "q": "«Kuçli raqobat sifatni oşiradi» — rusçasi qanday?",
+    "o": [
+     "Сильная конкуренция повышает качество",
+     "Сильная конкуренция снижает качество",
+     "Слабая реклама повышает цены",
+     "Высокое качество стоит дорого"
+    ],
+    "e": "конкуренция — raqobat"
+   },
+   {
+    "q": "«Рост цен беспокоит потребителей» nima degani?",
+    "o": [
+     "Narx oşişi iste’molçilarni xavotirga solyapti",
+     "Narx tuşişi iste’molçilarni quvontirdi",
+     "Iste’molçilar narxga e’tibor bermaydi",
+     "Narxlarni iste’molçilar belgilaydi"
+    ],
+    "e": "беспокоить + tuşum: потребителей"
+   },
+   {
+    "q": "Böş joyni töldiring: «Завод увеличил ___ машин» (işlab çiqariş)",
+    "o": [
+     "производство",
+     "производства",
+     "производству",
+     "производством"
+    ],
+    "e": "увеличить + tuşum: производство"
+   },
+   {
+    "q": "«Вывоз золота ограничен» nima degani?",
+    "o": [
+     "Oltinni çetga çiqariş çeklangan",
+     "Oltinni olib kiriş bepul",
+     "Oltin narxi belgilangan",
+     "Oltin qaziş töxtatilgan"
+    ],
+    "e": "вывоз — olib çiqiş"
+   },
+   {
+    "q": "«Iqtisodda pasayiş boşlandi» — rusçasi qanday?",
+    "o": [
+     "В экономике начался спад",
+     "В экономике начался рост",
+     "Экономика стала сильнее",
+     "В экономике нет изменений"
+    ],
+    "e": "спад — pasayiş"
+   },
+   {
+    "q": "«Ввоз этих товаров запрещён» nima degani?",
+    "o": [
+     "Bu tovarlarni olib kiriş taqiqlangan",
+     "Bu tovarlarni sotiş foydali",
+     "Bu tovarlarni olib çiqiş mumkin",
+     "Bu tovarlar tugagan"
+    ],
+    "e": "ввоз — olib kiriş"
+   },
+   {
+    "q": "«Предложение превышает спрос» nima degani?",
+    "o": [
+     "Taklif talabdan yuqori",
+     "Talab taklifdan yuqori",
+     "Talab va taklif teng",
+     "Taklif rad etildi"
+    ],
+    "e": "превышать — oşib ketmoq"
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "ru": "Успех и цели",
+  "uz": "Muvaffaqiyat va maqsadlar",
+  "tag": "успех и цели",
+  "color": "#FFF3E0",
+  "accent": "#F4511E",
+  "words": [
+   [
+    "🏆",
+    "добиться",
+    "erişmoq"
+   ],
+   [
+    "🎯",
+    "стремиться",
+    "intilmoq"
+   ],
+   [
+    "🧗",
+    "препятствие",
+    "tösiq"
+   ],
+   [
+    "💪",
+    "упорство",
+    "matonat, tirişqoqlik"
+   ],
+   [
+    "📉",
+    "неудача",
+    "omadsizlik"
+   ],
+   [
+    "🌟",
+    "вдохновение",
+    "ilhom"
+   ],
+   [
+    "🔥",
+    "сдаваться",
+    "taslim bölmoq"
+   ],
+   [
+    "📆",
+    "привычка",
+    "odat"
+   ],
+   [
+    "⚡",
+    "усилие",
+    "harakat, zör beriş"
+   ],
+   [
+    "🧭",
+    "уверенность",
+    "işonç"
+   ],
+   [
+    "🎁",
+    "вознаграждение",
+    "mukofot"
+   ],
+   [
+    "🚀",
+    "развиваться",
+    "rivojlanmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Никогда не сдавайся» nima degani?",
+    "o": [
+     "Heç qaçon taslim bölma",
+     "Heç qaçon keçikma",
+     "Heç qaçon şoşilma",
+     "Heç qaçon yolğon gapirma"
+    ],
+    "e": "сдаваться — taslim bölmoq"
+   },
+   {
+    "q": "«Он добился успеха упорным трудом» nima degani?",
+    "o": [
+     "U tinimsiz mehnat bilan muvaffaqiyatga erişdi",
+     "U omad bilan boyib ketdi",
+     "U köp işlab kasal böldi",
+     "U dangasalik tufayli mağlub böldi"
+    ],
+    "e": "добиться + qaratqiç: успеха"
+   },
+   {
+    "q": "Böş joyni töldiring: «Она стремится к ___» (maqsad)",
+    "o": [
+     "цели",
+     "цель",
+     "целью",
+     "целей"
+    ],
+    "e": "стремиться к + jönaliş: к цели"
+   },
+   {
+    "q": "«Omadsizlik uni töxtata olmadi» — rusçasi qanday?",
+    "o": [
+     "Неудача его не остановила",
+     "Неудача его сломала",
+     "Успех его не изменил",
+     "Он остановился у дома"
+    ],
+    "e": "неудача — omadsizlik"
+   },
+   {
+    "q": "«На пути к мечте много препятствий» nima degani?",
+    "o": [
+     "Orzu yölida tösiqlar köp",
+     "Orzu yölida yordamçilar köp",
+     "Orzu yöli juda qisqa",
+     "Orzuga yetiş oson"
+    ],
+    "e": "препятствие — tösiq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Книга дала мне ___» (ilhom)",
+    "o": [
+     "вдохновение",
+     "вдохновения",
+     "вдохновением",
+     "вдохновению"
+    ],
+    "e": "дать + tuşum: вдохновение"
+   },
+   {
+    "q": "«Ему не хватает уверенности в себе» nima degani?",
+    "o": [
+     "Uning öziga işonçi yetişmaydi",
+     "U öziga ortiqça işonadi",
+     "U heç kimga işonmaydi",
+     "Unga hamma işonadi"
+    ],
+    "e": "не хватает + qaratqiç: уверенности"
+   },
+   {
+    "q": "«Yaxşi odatlar hayotni özgartiradi» — rusçasi qanday?",
+    "o": [
+     "Хорошие привычки меняют жизнь",
+     "Хорошие люди меняют привычки",
+     "Плохие привычки портят жизнь",
+     "Жизнь меняет хороших людей"
+    ],
+    "e": "привычка — odat"
+   },
+   {
+    "q": "«Приложи ещё немного усилий» nima degani?",
+    "o": [
+     "Yana ozgina harakat qil",
+     "Yana ozgina dam ol",
+     "Yana ozgina kut",
+     "Yana ozgina pul qöş"
+    ],
+    "e": "приложить усилия — harakat qilmoq"
+   },
+   {
+    "q": "«Наш город быстро развивается» nima degani?",
+    "o": [
+     "Şahrimiz tez rivojlanyapti",
+     "Şahrimiz tez böşab qolyapti",
+     "Şahrimiz juda qadimiy",
+     "Şahrimiz juda tinç"
+    ],
+    "e": "развиваться — rivojlanmoq"
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "ru": "Общество",
+  "uz": "Jamiyat",
+  "tag": "общество",
+  "color": "#E1F5FE",
+  "accent": "#01579B",
+  "words": [
+   [
+    "👥",
+    "население",
+    "aholi"
+   ],
+   [
+    "🧓",
+    "пенсионер",
+    "nafaqaxör"
+   ],
+   [
+    "🤲",
+    "благотворительность",
+    "xayriya"
+   ],
+   [
+    "⚖️",
+    "равенство",
+    "tenglik"
+   ],
+   [
+    "🗳",
+    "выборы",
+    "saylov"
+   ],
+   [
+    "🏘",
+    "местный житель",
+    "mahalliy aholi vakili"
+   ],
+   [
+    "🧳",
+    "переселенец",
+    "köçib kelgan odam"
+   ],
+   [
+    "🙋",
+    "доброволец",
+    "köngilli"
+   ],
+   [
+    "🏛",
+    "государство",
+    "davlat"
+   ],
+   [
+    "📜",
+    "обычай",
+    "urf-odat"
+   ],
+   [
+    "📊",
+    "уровень жизни",
+    "turmuş darajasi"
+   ],
+   [
+    "🚯",
+    "безработица",
+    "işsizlik"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Население города растёт» nima degani?",
+    "o": [
+     "Şahar aholisi köpayyapti",
+     "Şahar aholisi kamayyapti",
+     "Şahar aholisi köçib ketdi",
+     "Şahar binolari kattalaşyapti"
+    ],
+    "e": "население — aholi (birlikda işlatiladi)"
+   },
+   {
+    "q": "«Добровольцы помогают пожилым» nima degani?",
+    "o": [
+     "Köngillilar keksalarga yordam beradi",
+     "Keksalar köngillilarga yordam beradi",
+     "Köngillilar keksalardan örganadi",
+     "Köngillilar bolalarni öqitadi"
+    ],
+    "e": "доброволец — köngilli, пожилой — keksa"
+   },
+   {
+    "q": "Böş joyni töldiring: «Он тратит деньги на ___» (xayriya)",
+    "o": [
+     "благотворительность",
+     "благотворительности",
+     "благотворительностью",
+     "благотворительный"
+    ],
+    "e": "тратить на + tuşum kelişigi"
+   },
+   {
+    "q": "«Işsizlik darajasi pasaydi» — rusçasi qanday?",
+    "o": [
+     "Уровень безработицы снизился",
+     "Уровень безработицы вырос",
+     "Уровень жизни снизился",
+     "Уровень воды поднялся"
+    ],
+    "e": "безработица — işsizlik"
+   },
+   {
+    "q": "«У каждого народа свои обычаи» nima degani?",
+    "o": [
+     "Har xalqning öz urf-odatlari bor",
+     "Har xalqning öz davlati bor",
+     "Har xalqning öz tili bor",
+     "Hamma xalqning odati bir xil"
+    ],
+    "e": "обычай — urf-odat"
+   },
+   {
+    "q": "Böş joyni töldiring: «Местные ___ очень гостеприимны» (aholi)",
+    "o": [
+     "жители",
+     "жителей",
+     "жителям",
+     "жителями"
+    ],
+    "e": "ega — boş kelişik köplik: жители"
+   },
+   {
+    "q": "«Выборы пройдут в следующем месяце» nima degani?",
+    "o": [
+     "Saylov kelasi oyda böladi",
+     "Saylov ötgan oyda böldi",
+     "Saylov bekor qilindi",
+     "Saylov natijasi kelasi oyda çiqadi"
+    ],
+    "e": "выборы — saylov (faqat köplikda)"
+   },
+   {
+    "q": "«Turmuş darajasi yildan yilga yaxşilanyapti» — rusçasi qanday?",
+    "o": [
+     "Уровень жизни улучшается из года в год",
+     "Уровень жизни не меняется годами",
+     "Уровень образования ниже с каждым годом",
+     "Жизнь становится короче с каждым годом"
+    ],
+    "e": "из года в год — yildan yilga"
+   },
+   {
+    "q": "«Все люди должны иметь равные права» nima degani?",
+    "o": [
+     "Hamma odamlar teng huquqqa ega bölişi kerak",
+     "Hamma odamlar bir xil yaşaydi",
+     "Hamma odamlar huquqini biladi",
+     "Hamma odamlar boy bölişi kerak"
+    ],
+    "e": "равный — teng"
+   },
+   {
+    "q": "«Государство поддерживает пенсионеров» nima degani?",
+    "o": [
+     "Davlat nafaqaxörlarni qöllab-quvvatlaydi",
+     "Nafaqaxörlar davlatni qöllab-quvvatlaydi",
+     "Davlat nafaqa yoşini oşirdi",
+     "Davlat tadbirkorlarni tekşiradi"
+    ],
+    "e": "поддерживать + tuşum: пенсионеров"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "ru": "Глаголы результата",
+  "uz": "Natija fe’llari",
+  "tag": "глаголы результата",
+  "color": "#FFF8E1",
+  "accent": "#E65100",
+  "words": [
+   [
+    "🏁",
+    "завершить",
+    "yakunlamoq"
+   ],
+   [
+    "🔄",
+    "восстановить",
+    "tiklamoq"
+   ],
+   [
+    "📈",
+    "увеличить",
+    "köpaytirmoq"
+   ],
+   [
+    "📉",
+    "сократить",
+    "qisqartirmoq"
+   ],
+   [
+    "🛠",
+    "улучшить",
+    "yaxşilamoq"
+   ],
+   [
+    "🚫",
+    "предотвратить",
+    "oldini olmoq"
+   ],
+   [
+    "🔍",
+    "обнаружить",
+    "topmoq, aniqlamoq"
+   ],
+   [
+    "🧩",
+    "справиться",
+    "uddasidan çiqmoq"
+   ],
+   [
+    "🗑",
+    "избавиться",
+    "qutulmoq"
+   ],
+   [
+    "🎁",
+    "обеспечить",
+    "ta’minlamoq"
+   ],
+   [
+    "🔁",
+    "заменить",
+    "almaştirmoq"
+   ],
+   [
+    "🙌",
+    "достичь",
+    "yetişmoq, erişmoq"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "«Как избавиться от вредных привычек?» nima degani?",
+    "o": [
+     "Zararli odatlardan qanday qutuliş mumkin?",
+     "Foydali odatlar qanday paydo böladi?",
+     "Zararli odatlar qayerdan keladi?",
+     "Zararli odatlarni kim biladi?"
+    ],
+    "e": "избавиться от + qaratqiç"
+   },
+   {
+    "q": "«Полиция предотвратила преступление» nima degani?",
+    "o": [
+     "Politsiya jinoyatning oldini oldi",
+     "Politsiya jinoyatni kördi",
+     "Politsiya jinoyatçini tanidi",
+     "Politsiya jinoyatga keçikdi"
+    ],
+    "e": "предотвратить — oldini olmoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Ты обязательно ___ с этой задачей» (uddalaysan)",
+    "o": [
+     "справишься",
+     "справился",
+     "справиться",
+     "справится"
+    ],
+    "e": "kelasi zamon, ты → справишься"
+   },
+   {
+    "q": "«Biz xarajatlarni qisqartirdik» — rusçasi qanday?",
+    "o": [
+     "Мы сократили расходы",
+     "Мы увеличили расходы",
+     "Мы посчитали расходы",
+     "Мы забыли о расходах"
+    ],
+    "e": "сократить — qisqartirmoq"
+   },
+   {
+    "q": "«Рабочие завершили строительство моста» nima degani?",
+    "o": [
+     "Işçilar köprik qurilişini yakunladi",
+     "Işçilar köprik qurilişini boşladi",
+     "Işçilar köprikni buzdi",
+     "Işçilar köprikni ta’mirlayapti"
+    ],
+    "e": "завершить — yakunlamoq"
+   },
+   {
+    "q": "Böş joyni töldiring: «Компания ___ сотрудников жильём» (ta’minlaydi)",
+    "o": [
+     "обеспечивает",
+     "обеспечивают",
+     "обеспечивать",
+     "обеспечивал"
+    ],
+    "e": "обеспечивать кого? чем? — ta’minlamoq"
+   },
+   {
+    "q": "«Учёные обнаружили новую планету» nima degani?",
+    "o": [
+     "Olimlar yangi sayyora topdi",
+     "Olimlar yangi sayyora qidiryapti",
+     "Olimlar yangi sayyoraga uçdi",
+     "Olimlar yangi raketa yasadi"
+    ],
+    "e": "обнаружить — topmoq, aniqlamoq"
+   },
+   {
+    "q": "«Unutilgan parolni qanday tiklaş mumkin?» — rusçasi qanday?",
+    "o": [
+     "Как восстановить забытый пароль?",
+     "Как придумать новый пароль?",
+     "Как забыть старый пароль?",
+     "Кто украл мой пароль?"
+    ],
+    "e": "восстановить — tiklamoq"
+   },
+   {
+    "q": "«Батарейку пора заменить» nima degani?",
+    "o": [
+     "Batareykani almaştiriş vaqti keldi",
+     "Batareykani zaryadlaş kerak emas",
+     "Batareykani sotib olişdi",
+     "Batareyka hali yangi"
+    ],
+    "e": "заменить — almaştirmoq"
+   },
+   {
+    "q": "«Мы достигли соглашения» nima degani?",
+    "o": [
+     "Biz kelişuvga erişdik",
+     "Biz kelişuvni buzdik",
+     "Biz kelişuvni kutyapmiz",
+     "Biz kelişuvni unutdik"
+    ],
+    "e": "достичь + qaratqiç: соглашения"
+   }
+  ]
  }
 ]

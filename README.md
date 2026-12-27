@@ -6,7 +6,7 @@ Har kuni Telegram kanalga özi post qiladi:
 - 🇷🇺 **~10:00** — Rossiya haqida rasm (Wikimedia Commons saytidan) va rusça + özbekça qisqa tavsif
 - 🌆 **~18:00** — şu mavzu böyiça 10 ta test (Telegram quiz): söz birikmalari va gaplar
 
-Hozir **90 ta mavzu** tayyor (oziq-ovqat, oila, uy, kiyim, transport...). 90-kundan keyin bot boşidan boşlaydi.
+Hozir **120 ta mavzu** tayyor: 1–90 — boşlanğiç daraja, 91–120 — qiyinroq (B1–B2). 120-mavzudan keyin bot boşidan boşlaydi.
 GitHub Actions'da bepul işlaydi, kompyuter yoqiq turişi şart emas.
 
 **Jadval qanday işlaydi:** GitHub'ning öz jadvali soatlab keçikişi mumkin (dekabrda ertalabki post keçasi çiqqan). Şuning uçun bot Toşkent vaqti bilan 08:00–23:00 oralig'ida har 15 daqiqada işga tuşadi va vaqti kelgan postni özi tanlaydi. Keçasi (23:00–08:00) hech narsa joylanmaydi. Qölda **Run workflow** qilganda `auto` ham şunday işlaydi, `words` / `russia` / `quiz` esa öşa postni darhol joylaydi.
@@ -57,7 +57,7 @@ Testlarda **birinçi variant doim töğri javob** — bot variantlarni özi aral
 Keyin rasmlarni qayta yasang:
 
 ```
-python3 tools/render.py "@kanal_nomi"
+python3 tools/render.py "@kanal_nomi" 121   # 121 — birinçi yangi mavzu raqami
 ```
 
 (Pillow kutubxonasi va Inter şrifti kerak. Buni Claude'dan sörasangiz, özi qilib beradi.)

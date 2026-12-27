@@ -1,5 +1,7 @@
 """Har bir mavzu uchun rasm yasaydi: content/topics.json -> images/<id>.png
-Ishlatish: python3 tools/render.py [kanal_nomi]
+Ishlatish: python3 tools/render.py [kanal_nomi] [birinchi_id]
+  birinchi_id berilsa, faqat shu mavzudan boshlab yasaydi (eski rasmlarga tegmaydi).
+  Linux: Inter + Noto Color Emoji. Windows: Segoe UI + Segoe UI Emoji (o'rnatish shart emas).
 """
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont
@@ -9,13 +11,27 @@ FONT_DIR = "/usr/share/fonts/opentype/inter/"
 EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 HANDLE = sys.argv[1] if len(sys.argv) > 1 else ""
 
+BIRINCHI = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+
+# Inter o'rnatilmagan Windows'da o'rniga Segoe UI
+WIN = os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts")
+SEGOE = {
+    "InterDisplay-Black.otf": "seguibl.ttf", "Inter-Bold.otf": "segoeuib.ttf", "Inter-SemiBold.otf": "seguisb.ttf",
+    "Inter-Medium.otf": "segoeui.ttf", "Inter-Regular.otf": "segoeui.ttf",
+}
+if not os.path.exists(EMOJI_FONT):
+    EMOJI_FONT = os.path.join(WIN, "seguiemj.ttf")
+
 W, H = 1080, 1350
 
 def font(name, size):
-    return ImageFont.truetype(FONT_DIR + name, size)
+    yol = FONT_DIR + name
+    return ImageFont.truetype(yol if os.path.exists(yol) else os.path.join(WIN, SEGOE[name]), size)
 
 _emoji_font = ImageFont.truetype(EMOJI_FONT, 109)
 def emoji_img(ch, size):
+    if EMOJI_FONT.endswith("seguiemj.ttf"):
+        ch = ch.replace("\ufe0f", "")  # aks holda Segoe belgini chetga surib, kesib qo'yadi
     im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     d.text((80, 80), ch, font=_emoji_font, embedded_color=True, anchor="mm")
@@ -75,8 +91,19 @@ def render(t):
             img.paste(e, (x + 22, y + (card_h - e.height) // 2), e)
         tx = x + 22 + int(card_h * 0.58) + 22
         maxw = card_w - (tx - x) - 18
-        d.text((tx, y + card_h * 0.30), ru, font=fit(d, ru, "Inter-Bold.otf", 40, maxw), fill=ink, anchor="lm")
-        d.text((tx, y + card_h * 0.70), uz, font=fit(d, uz, "Inter-Regular.otf", 32, maxw), fill=muted, anchor="lm")
+        f = fit(d, ru, "Inter-Bold.otf", 40, maxw)
+        if f.size < 30 and " " in ru and card_h >= 125:
+            # Uzun ibora: mayda yozish o'rniga ikki qatorga bo'lamiz
+            s = ru.split(" ")
+            q1, q2 = min(((" ".join(s[:k]), " ".join(s[k:])) for k in range(1, len(s))), key=lambda p: max(d.textlength(p[0], font=f), d.textlength(p[1], font=f)))
+            f = min((fit(d, q, "Inter-Bold.otf", 34, maxw) for q in (q1, q2)), key=lambda z: z.size)
+            d.text((tx, y + card_h * 0.22), q1, font=f, fill=ink, anchor="lm")
+            d.text((tx, y + card_h * 0.48), q2, font=f, fill=ink, anchor="lm")
+            uz_y = 0.78
+        else:
+            d.text((tx, y + card_h * 0.30), ru, font=f, fill=ink, anchor="lm")
+            uz_y = 0.70
+        d.text((tx, y + card_h * uz_y), uz, font=fit(d, uz, "Inter-Regular.otf", 32, maxw), fill=muted, anchor="lm")
 
     # Pastki qism
     d.rounded_rectangle((0, H - 70, W, H), radius=0, fill=accent)
@@ -90,4 +117,5 @@ def render(t):
 if __name__ == "__main__":
     topics = json.load(open(os.path.join(ROOT, "content", "topics.json"), encoding="utf-8"))
     for t in topics:
-        print(render(t))
+        if t["id"] >= BIRINCHI:
+            print(render(t))
