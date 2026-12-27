@@ -182,6 +182,8 @@ async function searchCommons(search, top) {
     prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: "1600",
   });
   const j = await getJson(`https://commons.wikimedia.org/w/api.php?${p}`);
+  // Qidiruv band bo'lsa ham javob 200 keladi, xato esa ichida bo'ladi ("Search is currently too busy")
+  if (j.error) throw new Error(`Commons qidiruvi: ${j.error.info || j.error.code}`);
   return Object.values(j.query?.pages || {})
     .sort((a, b) => a.index - b.index)
     .map((pg) => pg.imageinfo?.[0])
@@ -189,18 +191,39 @@ async function searchCommons(search, top) {
     .slice(0, top);
 }
 
+// Zaxira: Commons qidiruvi ishlamasa, joy haqidagi ruscha Vikipediya maqolasining bosh rasmi
+// (qidiruv kerak emas). Maqola nomi joy nomidan farq qilsa, russia.json da "maqola" maydoni bor.
+async function wikipediaImage(joy) {
+  const a = await getJson(`https://ru.wikipedia.org/w/api.php?${new URLSearchParams({
+    action: "query", format: "json", redirects: "1", titles: joy.maqola || joy.ru, prop: "pageimages", piprop: "name",
+  })}`);
+  const nomi = Object.values(a.query?.pages || {})[0]?.pageimage;
+  if (!nomi) return [];
+  const j = await getJson(`https://commons.wikimedia.org/w/api.php?${new URLSearchParams({
+    action: "query", format: "json", titles: `File:${nomi}`, prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: "1600",
+  })}`);
+  const ii = Object.values(j.query?.pages || {})[0]?.imageinfo?.[0];
+  return ii && ii.mime === "image/jpeg" && ii.width >= 1400 && ii.width >= ii.height * 1.2 && ii.thumburl ? [ii] : [];
+}
+
 // Commons qidiruvi ba'zan bir zumga bo'sh javob qaytaradi (17-dekabrda shunday bo'lgan,
 // ertasi kuni xuddi shu so'z bilan rasm topildi). Shuning uchun 3 marta urinib ko'ramiz.
-async function findCommonsImage(query, urinishlar = 3) {
+async function findCommonsImage(joy, urinishlar = 3) {
+  const query = joy.q;
   let good = [];
   for (let i = 1; i <= urinishlar && !good.length; i++) {
     if (i > 1) {
       console.warn(`::warning::Commons'da rasm topilmadi (${query}), ${20 * (i - 1)} soniyadan keyin qayta qidiraman.`);
       await sleep(20000 * (i - 1));
     }
-    good = await searchCommons(`${query} filetype:bitmap incategory:"Quality_images"`, 5);
-    if (!good.length) good = await searchCommons(`${query} filetype:bitmap`, 3);
+    try {
+      good = await searchCommons(`${query} filetype:bitmap incategory:"Quality_images"`, 5);
+      if (!good.length) good = await searchCommons(`${query} filetype:bitmap`, 3);
+    } catch (e) {
+      console.warn(`::warning::${e.message}`);
+    }
   }
+  if (!good.length) good = await wikipediaImage(joy);
   if (!good.length) throw new Error(`Commons'da rasm topilmadi: ${query}`);
   const ii = good[Math.floor(Math.random() * good.length)];
   const m = ii.extmetadata || {};
@@ -215,12 +238,24 @@ async function findCommonsImage(query, urinishlar = 3) {
 async function postRussia() {
   if (data.lastRussiaDate === today()) return console.log("Bugungi Rossiya rasmi allaqaçon joylangan.");
   const places = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "russia.json"), "utf8"));
-  const p = places.find((x) => x.id === data.russiaNext) || places[0];
+  // Rasm topilmasa, bot shu joyda qotib qolmasin: keyingi joyga o'tadi (ko'pi bilan 4 ta joy).
   // Har bir to'liq aylanishda (hozir 60 kun) boshqa matn: 1-aylanish — 1-matn, 2-si — 2-matn, ...
-  const round = data.russiaRound || 0;
+  let i = Math.max(0, places.findIndex((x) => x.id === data.russiaNext));
+  let round = data.russiaRound || 0;
+  let img;
+  for (let n = 1; ; n++) {
+    try {
+      img = await findCommonsImage(places[i], n === 1 ? 3 : 1);
+      break;
+    } catch (e) {
+      if (n >= 4) throw e;
+      console.warn(`::warning::№${places[i].id} o'tkazib yuborildi: ${e.message}`);
+      if (++i >= places.length) { i = 0; round++; }
+    }
+  }
+  const p = places[i];
   const m = p.matnlar[round % p.matnlar.length];
 
-  const img = await findCommonsImage(p.q);
   const imgRes = await fetch(img.url, { headers: { "User-Agent": UA } });
   if (!imgRes.ok) throw new Error(`Rasm yuklanmadi: ${imgRes.status}`);
   const bytes = await imgRes.arrayBuffer();
@@ -242,7 +277,7 @@ async function postRussia() {
 
   data.lastRussiaDate = today();
   data.russiaNext = p.id >= places.length ? 1 : p.id + 1;
-  if (p.id >= places.length) data.russiaRound = round + 1; // ro'yxat tugadi — keyingi aylanishda keyingi matn
+  data.russiaRound = p.id >= places.length ? round + 1 : round; // ro'yxat tugasa — keyingi aylanishda keyingi matn
   saveData();
   console.log(`Rossiya rasmi №${p.id} (${p.ru}), ${(round % p.matnlar.length) + 1}-matn joylandi: ${img.page}`);
 }
@@ -251,7 +286,9 @@ async function postRussia() {
 // GitHub jadvali (cron) ba'zan soatlab kechikadi: dekabrda ertalabki post kechasi 23:00–05:00
 // da chiqqan, bir kuni test ikki marta chiqib, ertasi kungi test tushib qolgan.
 // Shuning uchun workflow har 15 daqiqada ishga tushadi, bu yerda esa hozir nima
-// joylanishi kerakligi Toshkent vaqti bo'yicha hal qilinadi. Bir ishga tushishda bitta post.
+// joylanishi kerakligi Toshkent vaqti bo'yicha hal qilinadi. GitHub kuniga atigi 2–3 marta ishga
+// tushirishi mumkin, shuning uchun vaqti kelgan hamma post bir yo'la joylanadi va bittasidagi xato
+// boshqalarini to'xtatmaydi (19–27-dekabrda rasm xatosi va navbat sabab testlar chiqmay qolgan).
 const VAQT = { boshlanish: 8 * 60, sozlar: 9 * 60, russia: 10 * 60, test: 18 * 60, tugash: 23 * 60 };
 
 async function postAuto() {
@@ -259,11 +296,24 @@ async function postAuto() {
   const soat = `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
   if (m < VAQT.boshlanish || m >= VAQT.tugash) return console.log(`Hozir ${soat} (Toshkent): tunda post joylanmaydi.`);
   const bugun = today();
-  if (m >= VAQT.sozlar && data.lastWordsDate !== bugun) return postWords();
-  if (m >= VAQT.russia && data.lastRussiaDate !== bugun) return postRussia();
-  // Test faqat bugun mavzu joylangan bo'lsa chiqadi (aks holda kechagi mavzu testi takrorlanardi)
-  if (m >= VAQT.test && data.lastWordsDate === bugun && data.lastQuizDate !== bugun) return postQuiz();
-  console.log(`Hozir ${soat} (Toshkent): joylanadigan post yo'q.`);
+  const ishlar = [
+    ["Mavzu", postWords, () => m >= VAQT.sozlar && data.lastWordsDate !== bugun],
+    ["Rossiya rasmi", postRussia, () => m >= VAQT.russia && data.lastRussiaDate !== bugun],
+    // Test faqat bugun mavzu joylangan bo'lsa chiqadi (aks holda kechagi mavzu testi takrorlanardi)
+    ["Test", postQuiz, () => m >= VAQT.test && data.lastWordsDate === bugun && data.lastQuizDate !== bugun],
+  ];
+  let soni = 0;
+  for (const [nomi, joyla, vaqtiKeldi] of ishlar) {
+    if (!vaqtiKeldi()) continue;
+    if (soni++) await sleep(3000);
+    try {
+      await joyla();
+    } catch (e) {
+      console.error(`::error::${nomi} joylanmadi: ${e.message}`);
+      process.exitCode = 1;
+    }
+  }
+  if (!soni) console.log(`Hozir ${soat} (Toshkent): joylanadigan post yo'q.`);
 }
 
 (async () => {
@@ -272,7 +322,7 @@ async function postAuto() {
     const places = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "russia.json"), "utf8"));
     for (const p of places) {
       try {
-        const img = await findCommonsImage(p.q, 1);
+        const img = await findCommonsImage(p, 1);
         console.log(`✅ ${p.id}. ${p.ru} → ${img.page}`);
         await sleep(1500);
       } catch (e) {

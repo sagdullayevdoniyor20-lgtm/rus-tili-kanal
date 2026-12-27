@@ -252,6 +252,7 @@
       { "ru": "Туристы проходят по маршруту около полутора километров.", "uz": "Sayyohlar marşrut böyiça taxminan bir yarim kilometr yöl yuradi." }
     ] },
   { "id": 43, "ru": "Остров Ольхон", "uz": "Olxon oroli", "q": "Olkhon Island Baikal",
+    "maqola": "Ольхон",
     "matnlar": [
       { "ru": "Ольхон — самый большой остров на озере Байкал. Его длина — около семидесяти километров.", "uz": "Olxon — Baykal kölidagi eng katta orol. Uning uzunligi taxminan yetmiş kilometr." },
       { "ru": "На Ольхоне есть мыс Бурхан и скала Шаманка. Для местных жителей это священное место.", "uz": "Olxonda Burxan burni va Şamanka qoyasi bor. Mahalliy aholi uçun bu muqaddas joy." },
@@ -264,6 +265,7 @@
       { "ru": "Глубина озера — больше трёхсот метров.", "uz": "Kölning çuqurligi uç yuz metrdan ortiq." }
     ] },
   { "id": 45, "ru": "Гора Белуха", "uz": "Beluxa toği", "q": "Belukha mountain Altai",
+    "maqola": "Белуха (гора)",
     "matnlar": [
       { "ru": "Белуха — самая высокая гора Сибири. Её высота — 4506 метров.", "uz": "Beluxa — Sibirdagi eng baland toğ. Uning balandligi 4506 metr." },
       { "ru": "Белуха находится на Алтае. Её вершина покрыта снегом и льдом круглый год.", "uz": "Beluxa Oltoyda joylaşgan. Uning çöqqisi yil böyi qor va muz bilan qoplangan." },
@@ -282,6 +284,7 @@
       { "ru": "Название автомобиля «Жигули» произошло от этих гор.", "uz": "«Jiguli» avtomobilining nomi şu toğlardan kelib çiqqan." }
     ] },
   { "id": 48, "ru": "Домбай", "uz": "Dombay", "q": "Dombay Karachay-Cherkessia mountains",
+    "maqola": "Домбай (курортный посёлок)",
     "matnlar": [
       { "ru": "Домбай — горный курорт на Кавказе. Зимой здесь катаются на лыжах, летом ходят в походы.", "uz": "Dombay — Kavkazdagi toğ kurorti. Qişda bu yerda çanği uçişadi, yozda esa piyoda sayohatga çiqişadi." },
       { "ru": "Домбай находится в Карачаево-Черкесии. Слово «домбай» значит «зубр» на местном языке.", "uz": "Dombay Qoraçay-Çerkesiyada joylaşgan. Mahalliy tilda «dombay» sözi «zubr» degani." },
